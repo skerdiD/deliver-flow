@@ -66,6 +66,7 @@ import {
   notifyProjectFileAvailable,
 } from "@/features/projects/project-files.server";
 import { logProjectActivity } from "@/features/projects/activity";
+import type { AdminProjectFile } from "@/features/admin/projects/types";
 import { isDemoWorkspaceId } from "@/lib/demo";
 import { createSupabaseAdminClient } from "@/lib/supabase/admin";
 import { requireAdminWorkspace, requireOwnerRole } from "@/lib/supabase/auth";
@@ -74,6 +75,7 @@ export type ProjectActionResult = {
   success: boolean;
   message: string;
   projectId?: string;
+  uploadedFile?: AdminProjectFile;
 };
 
 export type ProjectApprovalRequestValues = {
@@ -1108,9 +1110,14 @@ export async function uploadProjectFileAction(
 
   let createdFile:
     | {
-        id: string;
-        fileName: string;
         category: string;
+        createdAt: Date;
+        fileName: string;
+        fileSize: number | null;
+        fileType: string | null;
+        id: string;
+        isVisibleToClient: boolean;
+        originalFileName: string;
       }
     | undefined;
 
@@ -1136,6 +1143,11 @@ export async function uploadProjectFileAction(
         id: projectFiles.id,
         fileName: projectFiles.fileName,
         category: projectFiles.category,
+        createdAt: projectFiles.createdAt,
+        fileSize: projectFiles.fileSize,
+        fileType: projectFiles.fileType,
+        isVisibleToClient: projectFiles.isVisibleToClient,
+        originalFileName: projectFiles.originalFileName,
       });
   } catch (dbError) {
     await releaseWorkspaceStorageBytes({
@@ -1197,5 +1209,11 @@ export async function uploadProjectFileAction(
     success: true,
     message: "File uploaded.",
     projectId: projectIdParsed.data,
+    uploadedFile: {
+      ...createdFile,
+      createdAt: createdFile.createdAt.toISOString(),
+      uploadedByName: getActorName(adminProfile),
+      viewedAt: null,
+    },
   };
 }

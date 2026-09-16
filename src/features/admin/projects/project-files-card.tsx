@@ -1,8 +1,7 @@
 "use client";
 
 import { Files, Loader2, Upload } from "lucide-react";
-import { useRouter } from "next/navigation";
-import { useActionState, useEffect, useState } from "react";
+import { useActionState, useMemo, useState } from "react";
 
 import { EmptyState } from "@/components/shared/empty-state";
 import { FormStatus } from "@/components/shared/form-status";
@@ -19,7 +18,10 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { uploadProjectFileAction } from "@/features/admin/projects/actions";
+import {
+  uploadProjectFileAction,
+  type ProjectActionResult,
+} from "@/features/admin/projects/actions";
 import { FileRecordActions } from "@/features/admin/operations/record-actions";
 import type { AdminProjectFile } from "@/features/admin/projects/types";
 import {
@@ -35,24 +37,26 @@ type ProjectFilesCardProps = {
   files: AdminProjectFile[];
 };
 
-const initialUploadState = {
+const initialUploadState: ProjectActionResult = {
   success: false,
   message: "",
 };
 
 export function ProjectFilesCard({ projectId, files }: ProjectFilesCardProps) {
-  const router = useRouter();
   const [uploadState, uploadAction, isUploading] = useActionState(
     uploadProjectFileAction,
     initialUploadState,
   );
   const [clientValidationMessage, setClientValidationMessage] = useState("");
+  const visibleFiles = useMemo(() => {
+    const uploadedFile = uploadState.uploadedFile;
 
-  useEffect(() => {
-    if (uploadState.success) {
-      router.refresh();
+    if (!uploadedFile || files.some((file) => file.id === uploadedFile.id)) {
+      return files;
     }
-  }, [router, uploadState.success]);
+
+    return [uploadedFile, ...files];
+  }, [files, uploadState.uploadedFile]);
 
   function validateSelectedFile(file: File | null) {
     if (!file) {
@@ -182,14 +186,14 @@ export function ProjectFilesCard({ projectId, files }: ProjectFilesCardProps) {
           </div>
         </form>
 
-        {files.length === 0 ? (
+        {visibleFiles.length === 0 ? (
           <EmptyState
             icon={Files}
             title="No files uploaded yet."
             description="Files will show here after they are uploaded to the project."
           />
         ) : (
-          files.map((file) => (
+          visibleFiles.map((file) => (
             <div
               key={file.id}
               className="rounded-lg border border-slate-200 p-4"

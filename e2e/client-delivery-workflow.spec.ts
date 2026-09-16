@@ -78,6 +78,7 @@ test.describe("client delivery workflow", () => {
     ).toBeVisible();
     await approvalNotification.getByRole("button", { name: "Open" }).click();
     await expect(page).toHaveURL(/\/client\/approvals\?projectId=/);
+    const approvalUrl = page.url();
     await expect(
       page.getByRole("button", { name: /notifications/i }),
     ).toBeVisible();
@@ -87,6 +88,8 @@ test.describe("client delivery workflow", () => {
       .locator('[data-slot="notification-row"]')
       .filter({ hasText: approvalTitle });
     await expect(readApprovalNotification.getByText("Read")).toBeVisible();
+
+    await page.goto(approvalUrl);
     await page.getByLabel("Response note").fill("Approved for final delivery.");
     await page.getByRole("button", { name: "Approve" }).click();
     await expect(page.getByText("Approved")).toBeVisible();
