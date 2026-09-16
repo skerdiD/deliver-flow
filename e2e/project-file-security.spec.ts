@@ -68,9 +68,9 @@ test.describe("project file security workflow", () => {
       name: `initial-${unique}.pdf`,
     });
     await page.getByRole("button", { name: "Upload file" }).click();
-    await expect(
-      page.getByText("File uploaded.", { exact: true }),
-    ).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByText("File uploaded.", { exact: true })).toBeVisible(
+      { timeout: 15_000 },
+    );
     await expect(
       page.getByText(initialFileName, { exact: true }),
     ).toBeVisible();
@@ -100,12 +100,10 @@ test.describe("project file security workflow", () => {
     await signIn(page, e2eAuth.owner);
     await page.goto("/admin/files");
 
-    const initialFileCard = page
-      .getByText(initialFileName, { exact: true })
-      .locator(
-        "xpath=ancestor::*[.//button[@aria-label='File actions']][1]",
-      );
-    await initialFileCard.getByLabel("File actions").click();
+    const initialFileRow = page
+      .getByRole("row")
+      .filter({ hasText: initialFileName });
+    await initialFileRow.getByLabel("File actions").click();
     await page.getByRole("menuitem", { name: "Replace file" }).click();
     await page
       .getByRole("dialog")
@@ -121,11 +119,14 @@ test.describe("project file security workflow", () => {
       });
     await page.getByRole("button", { name: "Replace file" }).click();
     await expect(
-      page.getByText(replacementFileName, { exact: true }),
+      page
+        .getByRole("row")
+        .filter({ hasText: replacementFileName })
+        .getByText(replacementFileName, { exact: true }),
     ).toBeVisible({ timeout: 15_000 });
-    await expect(
-      page.getByText(initialFileName, { exact: true }),
-    ).toHaveCount(0);
+    await expect(page.getByText(initialFileName, { exact: true })).toHaveCount(
+      0,
+    );
 
     await signOut(page);
     await signIn(page, e2eAuth.client);
@@ -133,20 +134,18 @@ test.describe("project file security workflow", () => {
     await expect(
       page.getByText(replacementFileName, { exact: true }),
     ).toBeVisible();
-    await expect(
-      page.getByText(initialFileName, { exact: true }),
-    ).toHaveCount(0);
+    await expect(page.getByText(initialFileName, { exact: true })).toHaveCount(
+      0,
+    );
 
     await signOut(page);
     await signIn(page, e2eAuth.owner);
     await page.goto("/admin/files");
 
-    const replacementFileCard = page
-      .getByText(replacementFileName, { exact: true })
-      .locator(
-        "xpath=ancestor::*[.//button[@aria-label='File actions']][1]",
-      );
-    await replacementFileCard.getByLabel("File actions").click();
+    const replacementFileRow = page
+      .getByRole("row")
+      .filter({ hasText: replacementFileName });
+    await replacementFileRow.getByLabel("File actions").click();
     await page.getByRole("menuitem", { name: "Delete file" }).click();
     await page.getByRole("button", { name: "Delete file" }).click();
     await expect(

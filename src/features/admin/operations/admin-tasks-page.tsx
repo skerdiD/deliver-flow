@@ -300,7 +300,7 @@ export function AdminTasksPage({ data }: AdminTasksPageProps) {
               </div>
 
               <div className="hidden xl:block">
-                <Table className="w-full max-w-none table-fixed">
+                <Table className="w-full max-w-none table-fixed [&_td]:overflow-hidden [&_th]:overflow-hidden">
                   <colgroup>
                     <col className="w-[39%]" />
                     <col className="w-[20%]" />

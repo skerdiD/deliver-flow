@@ -1,7 +1,8 @@
 "use client";
 
 import { Files, Loader2, Upload } from "lucide-react";
-import { useActionState, useState } from "react";
+import { useRouter } from "next/navigation";
+import { useActionState, useEffect, useState } from "react";
 
 import { EmptyState } from "@/components/shared/empty-state";
 import { FormStatus } from "@/components/shared/form-status";
@@ -40,11 +41,18 @@ const initialUploadState = {
 };
 
 export function ProjectFilesCard({ projectId, files }: ProjectFilesCardProps) {
+  const router = useRouter();
   const [uploadState, uploadAction, isUploading] = useActionState(
     uploadProjectFileAction,
     initialUploadState,
   );
   const [clientValidationMessage, setClientValidationMessage] = useState("");
+
+  useEffect(() => {
+    if (uploadState.success) {
+      router.refresh();
+    }
+  }, [router, uploadState.success]);
 
   function validateSelectedFile(file: File | null) {
     if (!file) {

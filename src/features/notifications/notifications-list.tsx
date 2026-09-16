@@ -75,6 +75,7 @@ function NotificationRow({
 
   return (
     <div
+      data-slot="notification-row"
       className={cn(
         "rounded-xl border p-3 transition-colors",
         isRead

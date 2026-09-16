@@ -69,17 +69,24 @@ test.describe("client delivery workflow", () => {
     });
     await expect(clientNotificationsButton).toBeVisible();
     await clientNotificationsButton.click();
-    await expect(page.getByText("New approval request")).toBeVisible();
-    await expect(page.getByText(approvalTitle)).toBeVisible();
-    await page.getByRole("button", { name: "Open" }).first().click();
+    const approvalNotification = page
+      .locator('[data-slot="notification-row"]')
+      .filter({ hasText: approvalTitle });
+    await expect(approvalNotification).toHaveCount(1);
+    await expect(
+      approvalNotification.getByText("New approval request"),
+    ).toBeVisible();
+    await approvalNotification.getByRole("button", { name: "Open" }).click();
     await expect(page).toHaveURL(/\/client\/approvals\?projectId=/);
     await expect(
-      page.getByRole("button", { name: /^Notifications$/ }),
+      page.getByRole("button", { name: /notifications/i }),
     ).toBeVisible();
 
     await page.goto("/client/notifications");
-    await expect(page.getByText("Read").first()).toBeVisible();
-    await expect(page.getByText(approvalTitle)).toBeVisible();
+    const readApprovalNotification = page
+      .locator('[data-slot="notification-row"]')
+      .filter({ hasText: approvalTitle });
+    await expect(readApprovalNotification.getByText("Read")).toBeVisible();
     await page.getByLabel("Response note").fill("Approved for final delivery.");
     await page.getByRole("button", { name: "Approve" }).click();
     await expect(page.getByText("Approved")).toBeVisible();
@@ -90,11 +97,19 @@ test.describe("client delivery workflow", () => {
       name: /notifications/i,
     });
     await ownerNotificationsButton.click();
-    await expect(page.getByText("Approval accepted")).toBeVisible();
-    await expect(page.getByText(approvalTitle)).toBeVisible();
+    const acceptedNotification = page
+      .locator('[data-slot="notification-row"]')
+      .filter({ hasText: approvalTitle });
+    await expect(acceptedNotification).toHaveCount(1);
+    await expect(
+      acceptedNotification.getByText("Approval accepted"),
+    ).toBeVisible();
     await page.goto("/admin/approvals");
 
-    await expect(page.getByText(approvalTitle)).toBeVisible();
-    await expect(page.getByText("Approved")).toBeVisible();
+    const approvalRow = page
+      .getByRole("row")
+      .filter({ hasText: approvalTitle });
+    await expect(approvalRow).toHaveCount(1);
+    await expect(approvalRow.getByText("Approved")).toBeVisible();
   });
 });

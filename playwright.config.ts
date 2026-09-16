@@ -8,10 +8,13 @@ const webServerCommand =
 export default defineConfig({
   testDir: "./e2e",
   fullyParallel: true,
+  // Authenticated workflow specs share the seeded users and their unread
+  // notifications. Running them concurrently makes one spec observe another
+  // spec's mutations, so CI must use a single worker until each spec has its
+  // own isolated account and workspace.
+  workers: process.env.CI ? 1 : undefined,
   retries: process.env.CI ? 2 : 0,
-  reporter: process.env.CI
-    ? [["github"], ["html", { open: "never" }]]
-    : "list",
+  reporter: process.env.CI ? [["github"], ["html", { open: "never" }]] : "list",
   use: {
     baseURL,
     screenshot: "only-on-failure",

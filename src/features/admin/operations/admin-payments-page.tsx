@@ -148,7 +148,7 @@ export function AdminPaymentsPage({ data }: AdminPaymentsPageProps) {
               </MobileRecordList>
 
               <div className="hidden lg:block">
-                <Table className="w-full table-fixed">
+                <Table className="w-full table-fixed [&_td]:overflow-hidden [&_th]:overflow-hidden">
                   <colgroup>
                     <col className="w-[31%]" />
                     <col className="w-[13%]" />

@@ -2,7 +2,7 @@ import { expect, test, type Page } from "@playwright/test";
 
 import { e2eAuth, hasCredentials, signIn } from "./support/auth";
 
-async function expectNoDesktopTableOverflow(page: Page) {
+async function expectNoDesktopTableOverflow(page: Page, route: string) {
   const overflow = await page.evaluate(() => {
     const documentElement = document.documentElement;
     const body = document.body;
@@ -26,16 +26,22 @@ async function expectNoDesktopTableOverflow(page: Page) {
     };
   });
 
-  expect(overflow.pageScrollWidth).toBeLessThanOrEqual(
-    overflow.pageClientWidth + 2,
-  );
-  expect(overflow.overflowingTables).toEqual([]);
+  expect(
+    overflow.pageScrollWidth,
+    `${route} overflows the viewport`,
+  ).toBeLessThanOrEqual(overflow.pageClientWidth + 2);
+  expect(
+    overflow.overflowingTables,
+    `${route} contains an overflowing table`,
+  ).toEqual([]);
 }
 
 async function visitAndCheck(page: Page, route: string) {
-  await page.goto(route);
+  await page.goto(route, { waitUntil: "domcontentloaded" });
+  await expect(page).toHaveURL((url) => url.pathname === route);
+  await page.evaluate(() => document.fonts.ready);
   await page.locator("main").waitFor({ state: "visible" });
-  await expectNoDesktopTableOverflow(page);
+  await expectNoDesktopTableOverflow(page, route);
 }
 
 test.describe("admin desktop table overflow", () => {
