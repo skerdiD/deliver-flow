@@ -1,30 +1,7 @@
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test } from "@playwright/test";
 
 import { e2eAuth, hasCredentials, signIn } from "./support/auth";
-
-async function expectNoHorizontalOverflow(page: Page) {
-  const overflow = await page.evaluate(() => {
-    const documentElement = document.documentElement;
-    const body = document.body;
-    const scrollWidth = Math.max(
-      documentElement.scrollWidth,
-      body?.scrollWidth ?? 0,
-    );
-
-    return {
-      clientWidth: documentElement.clientWidth,
-      scrollWidth,
-    };
-  });
-
-  expect(overflow.scrollWidth).toBeLessThanOrEqual(overflow.clientWidth + 2);
-}
-
-async function visitAndCheck(page: Page, route: string) {
-  await page.goto(route);
-  await page.locator("main").waitFor({ state: "visible" });
-  await expectNoHorizontalOverflow(page);
-}
+import { gotoAndMeasureLayout } from "./support/layout";
 
 test.describe("mobile responsive protected routes", () => {
   test.use({ viewport: { width: 390, height: 844 } });
@@ -52,10 +29,14 @@ test.describe("mobile responsive protected routes", () => {
     ];
 
     for (const route of adminRoutes) {
-      await visitAndCheck(page, route);
+      const measurement = await gotoAndMeasureLayout(page, route);
+      expect(
+        measurement.scrollWidth,
+        `${route} overflows the viewport`,
+      ).toBeLessThanOrEqual(measurement.clientWidth + 2);
     }
 
-    await page.goto("/admin/projects");
+    await gotoAndMeasureLayout(page, "/admin/projects");
     const projectHrefs = await page
       .locator('a[href^="/admin/projects/"]')
       .evaluateAll((links) =>
@@ -68,7 +49,10 @@ test.describe("mobile responsive protected routes", () => {
     );
 
     if (projectDetailHref) {
-      await visitAndCheck(page, projectDetailHref);
+      const measurement = await gotoAndMeasureLayout(page, projectDetailHref);
+      expect(measurement.scrollWidth).toBeLessThanOrEqual(
+        measurement.clientWidth + 2,
+      );
     }
   });
 
@@ -87,7 +71,11 @@ test.describe("mobile responsive protected routes", () => {
     ];
 
     for (const route of clientRoutes) {
-      await visitAndCheck(page, route);
+      const measurement = await gotoAndMeasureLayout(page, route);
+      expect(
+        measurement.scrollWidth,
+        `${route} overflows the viewport`,
+      ).toBeLessThanOrEqual(measurement.clientWidth + 2);
     }
   });
 });

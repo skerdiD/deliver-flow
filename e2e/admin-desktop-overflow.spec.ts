@@ -1,48 +1,7 @@
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test } from "@playwright/test";
 
 import { e2eAuth, hasCredentials, signIn } from "./support/auth";
-
-async function expectNoDesktopTableOverflow(page: Page, route: string) {
-  const overflow = await page.evaluate(() => {
-    const documentElement = document.documentElement;
-    const body = document.body;
-    const scrollWidth = Math.max(
-      documentElement.scrollWidth,
-      body?.scrollWidth ?? 0,
-    );
-    const tableContainers = Array.from(
-      document.querySelectorAll('[data-slot="table-container"]'),
-    ).map((element) => ({
-      clientWidth: element.clientWidth,
-      scrollWidth: element.scrollWidth,
-    }));
-
-    return {
-      pageClientWidth: documentElement.clientWidth,
-      pageScrollWidth: scrollWidth,
-      overflowingTables: tableContainers.filter(
-        (table) => table.scrollWidth > table.clientWidth + 2,
-      ),
-    };
-  });
-
-  expect(
-    overflow.pageScrollWidth,
-    `${route} overflows the viewport`,
-  ).toBeLessThanOrEqual(overflow.pageClientWidth + 2);
-  expect(
-    overflow.overflowingTables,
-    `${route} contains an overflowing table`,
-  ).toEqual([]);
-}
-
-async function visitAndCheck(page: Page, route: string) {
-  await page.goto(route, { waitUntil: "domcontentloaded" });
-  await expect(page).toHaveURL((url) => url.pathname === route);
-  await page.evaluate(() => document.fonts.ready);
-  await page.locator("main").waitFor({ state: "visible" });
-  await expectNoDesktopTableOverflow(page, route);
-}
+import { gotoAndMeasureLayout } from "./support/layout";
 
 test.describe("admin desktop table overflow", () => {
   test.use({ viewport: { width: 1440, height: 1000 } });
@@ -70,10 +29,26 @@ test.describe("admin desktop table overflow", () => {
     ];
 
     for (const route of adminRoutes) {
-      await visitAndCheck(page, route);
+      const measurement = await gotoAndMeasureLayout(page, route, {
+        includeTables: true,
+      });
+      const overflowingTables = measurement.tableContainers.filter(
+        (table) => table.scrollWidth > table.clientWidth + 2,
+      );
+
+      expect(
+        measurement.scrollWidth,
+        `${route} overflows the viewport`,
+      ).toBeLessThanOrEqual(measurement.clientWidth + 2);
+      expect(
+        overflowingTables,
+        `${route} contains an overflowing table`,
+      ).toEqual([]);
     }
 
-    await page.goto("/admin/clients");
+    await gotoAndMeasureLayout(page, "/admin/clients", {
+      includeTables: true,
+    });
     const clientHrefs = await page
       .locator('a[href^="/admin/clients/"]')
       .evaluateAll((links) =>
@@ -86,7 +61,17 @@ test.describe("admin desktop table overflow", () => {
     );
 
     if (clientDetailHref) {
-      await visitAndCheck(page, clientDetailHref);
+      const measurement = await gotoAndMeasureLayout(page, clientDetailHref, {
+        includeTables: true,
+      });
+      const overflowingTables = measurement.tableContainers.filter(
+        (table) => table.scrollWidth > table.clientWidth + 2,
+      );
+
+      expect(measurement.scrollWidth).toBeLessThanOrEqual(
+        measurement.clientWidth + 2,
+      );
+      expect(overflowingTables).toEqual([]);
     }
   });
 });

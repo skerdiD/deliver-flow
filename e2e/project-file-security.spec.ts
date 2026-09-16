@@ -67,13 +67,28 @@ test.describe("project file security workflow", () => {
       mimeType: "application/pdf",
       name: `initial-${unique}.pdf`,
     });
-    await page.getByRole("button", { name: "Upload file" }).click();
-    await expect(page.getByText("File uploaded.", { exact: true })).toBeVisible(
-      { timeout: 15_000 },
+    const uploadResponsePromise = page.waitForResponse(
+      (response) =>
+        response.request().method() === "POST" &&
+        Boolean(response.request().headers()["next-action"]),
+      { timeout: 30_000 },
     );
-    await expect(
-      page.getByText(initialFileName, { exact: true }),
-    ).toBeVisible();
+    await page.getByRole("button", { name: "Upload file" }).click();
+    const uploadResponse = await uploadResponsePromise;
+    const uploadTransportError = await uploadResponse.finished();
+
+    expect(
+      uploadResponse.ok(),
+      `Upload server action returned HTTP ${uploadResponse.status()}.`,
+    ).toBe(true);
+    expect(uploadTransportError, "Upload server action was interrupted.").toBe(
+      null,
+    );
+
+    await page.reload({ waitUntil: "domcontentloaded" });
+    await expect(page.getByText(initialFileName, { exact: true })).toBeVisible({
+      timeout: 15_000,
+    });
 
     await signOut(page);
     await signIn(page, e2eAuth.client);

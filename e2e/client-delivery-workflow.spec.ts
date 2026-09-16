@@ -113,6 +113,8 @@ test.describe("client delivery workflow", () => {
       .getByRole("row")
       .filter({ hasText: approvalTitle });
     await expect(approvalRow).toHaveCount(1);
-    await expect(approvalRow.getByText("Approved")).toBeVisible();
+    await expect(
+      approvalRow.getByText("Approved", { exact: true }),
+    ).toBeVisible();
   });
 });
