@@ -20,7 +20,7 @@ test.describe("mobile responsive protected routes", () => {
       "/admin/dashboard",
       "/admin/clients",
       "/admin/projects",
-      "/admin/tasks",
+      "/admin/milestones",
       "/admin/feedback",
       "/admin/payments",
       "/admin/files",

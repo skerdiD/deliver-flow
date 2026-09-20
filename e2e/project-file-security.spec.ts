@@ -32,8 +32,10 @@ test.describe("project file security workflow", () => {
 
     const unique = Date.now();
     const projectName = `File Security QA ${unique}`;
-    const initialFileName = `Delivery packet ${unique}.pdf`;
-    const replacementFileName = `Delivery packet revision ${unique}.pdf`;
+    const initialFileLabel = `Delivery packet ${unique}.pdf`;
+    const initialFileName = `Delivery-packet-${unique}.pdf`;
+    const replacementFileLabel = `Delivery packet revision ${unique}.pdf`;
+    const replacementFileName = `Delivery-packet-revision-${unique}.pdf`;
     const initialFileBytes = Buffer.from("%PDF-1.7 file-security-initial");
     const replacementFileBytes = Buffer.from(
       "%PDF-1.7 file-security-replacement",
@@ -61,29 +63,17 @@ test.describe("project file security workflow", () => {
       page.getByRole("heading", { name: projectName }),
     ).toBeVisible();
 
-    await page.getByLabel("Display name").fill(initialFileName);
+    await page.getByLabel("Display name").fill(initialFileLabel);
     await page.getByLabel("Deliverable file").setInputFiles({
       buffer: initialFileBytes,
       mimeType: "application/pdf",
       name: `initial-${unique}.pdf`,
     });
-    const uploadResponsePromise = page.waitForResponse(
-      (response) =>
-        response.request().method() === "POST" &&
-        Boolean(response.request().headers()["next-action"]),
-      { timeout: 30_000 },
-    );
     await page.getByRole("button", { name: "Upload file" }).click();
-    const uploadResponse = await uploadResponsePromise;
-    const uploadTransportError = await uploadResponse.finished();
-
-    expect(
-      uploadResponse.ok(),
-      `Upload server action returned HTTP ${uploadResponse.status()}.`,
-    ).toBe(true);
-    expect(uploadTransportError, "Upload server action was interrupted.").toBe(
-      null,
-    );
+    await expect(page.getByText("File uploaded.", { exact: true })).toBeVisible({
+      timeout: 30_000,
+    });
+    await expect(page.getByText(initialFileName, { exact: true })).toBeVisible();
 
     await page.reload({ waitUntil: "domcontentloaded" });
     await expect(page.getByText(initialFileName, { exact: true })).toBeVisible({
@@ -123,7 +113,7 @@ test.describe("project file security workflow", () => {
     await page
       .getByRole("dialog")
       .getByLabel("Replacement display name")
-      .fill(replacementFileName);
+      .fill(replacementFileLabel);
     await page
       .getByRole("dialog")
       .getByLabel("Replacement file")

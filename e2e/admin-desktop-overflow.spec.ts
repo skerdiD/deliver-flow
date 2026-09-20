@@ -20,7 +20,7 @@ test.describe("admin desktop table overflow", () => {
       "/admin/dashboard",
       "/admin/clients",
       "/admin/projects",
-      "/admin/tasks",
+      "/admin/milestones",
       "/admin/feedback",
       "/admin/payments",
       "/admin/files",
