@@ -6,7 +6,7 @@ export default defineConfig({
   },
   test: {
     environment: "node",
-    exclude: ["e2e/**", "tests/integration/**", "node_modules/**", ".next/**"],
+    exclude: ["tests/integration/**", "node_modules/**", ".next/**"],
     globals: false,
   },
 });

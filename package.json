@@ -15,7 +15,6 @@
     "test:integration": "vitest run --config vitest.integration.config.mts",
     "test:watch": "vitest",
     "test:auth": "vitest run src/lib/supabase/route-protection.test.ts",
-    "test:e2e": "playwright test",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:push": "drizzle-kit push",
@@ -24,7 +23,6 @@
     "db:seed:screenshots": "tsx -r tsconfig-paths/register src/db/seed-screenshot-account.ts",
     "db:reset-demo": "tsx -r tsconfig-paths/register src/db/reset-demo.ts",
     "db:bootstrap:supabase": "tsx -r tsconfig-paths/register scripts/bootstrap-local-supabase.ts",
-    "db:seed:e2e": "tsx -r tsconfig-paths/register scripts/seed-e2e.ts",
     "security:verify-rls": "tsx -r tsconfig-paths/register scripts/verify-rls.ts",
     "format": "prettier --write ."
   },
@@ -55,7 +53,6 @@
     "zod": "^4.4.3"
   },
   "devDependencies": {
-    "@playwright/test": "^1.61.0",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",

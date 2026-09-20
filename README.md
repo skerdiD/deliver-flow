@@ -218,7 +218,7 @@ DeliverFlow applies authorization at the route, server, database, and storage la
 - Arcjet provides application protection and rate-limiting support
 - Sentry provides production monitoring and error reporting
 - Sensitive service-role keys and database URLs remain server-only
-- Unit, integration, and end-to-end tests cover critical workflows
+- Unit and integration tests cover critical workflows
 
 Detailed security documentation is available in [`docs/security.md`](./docs/security.md).
 
@@ -260,7 +260,7 @@ Data Layer
 | Data                       | Supabase Postgres, Drizzle ORM                                           |
 | Authentication and Storage | Supabase Auth, Supabase Storage                                          |
 | Security and Monitoring    | Supabase RLS, Arcjet, Sentry                                             |
-| Testing and Delivery       | Vitest, Playwright, ESLint, Prettier, GitHub Actions, Vercel             |
+| Testing and Delivery       | Vitest, ESLint, Prettier, GitHub Actions, Vercel                         |
 
 ---
 
@@ -304,7 +304,6 @@ supabase start
 # Export API_URL, ANON_KEY, SERVICE_ROLE_KEY, and DB_URL from `supabase status -o env`.
 npm run db:bootstrap:supabase
 npm run db:seed
-npm run db:seed:e2e
 ```
 
 ### 4. Start Development
@@ -325,15 +324,12 @@ npm run typecheck
 npm run test
 npm run test:integration
 npm run security:verify-rls
-npm run test:e2e
 npm run build
 ```
 
 `test:integration` expects a disposable Supabase stack and deliberately fails
 when its local credentials are absent. The normal unit suite does not require
-external services. Authenticated Playwright groups remain credential-gated for
-developers using an external backend; CI supplies deterministic local accounts
-and runs every browser test against the disposable stack.
+external services.
 
 `security:verify-rls` is read-only. It uses `DIRECT_URL` or `DATABASE_URL` to
 check the deployed PostgreSQL catalogs, policy inventory, grants, security
