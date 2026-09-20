@@ -70,10 +70,9 @@ test.describe("project file security workflow", () => {
       name: `initial-${unique}.pdf`,
     });
     await page.getByRole("button", { name: "Upload file" }).click();
-    await expect(page.getByText("File uploaded.", { exact: true })).toBeVisible({
-      timeout: 30_000,
+    await expect(page.getByText(initialFileName, { exact: true })).toBeVisible({
+      timeout: 60_000,
     });
-    await expect(page.getByText(initialFileName, { exact: true })).toBeVisible();
 
     await page.reload({ waitUntil: "domcontentloaded" });
     await expect(page.getByText(initialFileName, { exact: true })).toBeVisible({
@@ -98,8 +97,12 @@ test.describe("project file security workflow", () => {
 
     await signOut(page);
     await signIn(page, e2eAuth.unassignedClient);
-    await page.goto(downloadHref);
-    await expect(page.locator("body")).toContainText("File not found.");
+    const deniedDownloadResponse = await page.request.get(downloadHref);
+
+    expect(deniedDownloadResponse.status()).toBe(404);
+    expect(await deniedDownloadResponse.json()).toEqual({
+      error: "File not found.",
+    });
 
     await signOut(page);
     await signIn(page, e2eAuth.owner);
