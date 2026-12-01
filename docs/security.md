@@ -61,6 +61,51 @@ Server code therefore authenticates first and scopes Drizzle reads and writes
 by trusted `workspace_id`, verified project assignment, and active/deleted state.
 This explicit authorization remains required even when RLS is enabled.
 
+## Project assignment tenant integrity
+
+Drizzle migration `0013_project_assignment_workspace_integrity.sql` adds unique
+keys on `(id, workspace_id)` in `projects` and `clients`, and composite foreign
+keys from `project_assignments` to both. Every assignment must share its
+workspace with its project and client, including writes by roles that bypass
+RLS. The original foreign keys, indexes, project/client uniqueness, cascading
+deletes, and assigning-profile `SET NULL` behavior remain in place. Application
+authorization and validation are still required and have not changed.
+
+Before migration, inspect inconsistent assignments with this read-only query
+using a privileged connection so RLS cannot hide records:
+
+```sql
+SELECT pa.id, pa.workspace_id AS assignment_workspace_id,
+       p.workspace_id AS project_workspace_id,
+       c.workspace_id AS client_workspace_id
+FROM public.project_assignments pa
+LEFT JOIN public.projects p ON p.id = pa.project_id
+LEFT JOIN public.clients c ON c.id = pa.client_id
+WHERE p.workspace_id IS DISTINCT FROM pa.workspace_id
+   OR c.workspace_id IS DISTINCT FROM pa.workspace_id;
+```
+
+The migration repeats this check under exclusive locks and aborts with an
+assignment ID if any mismatch exists, including archived or soft-deleted rows.
+It never repairs or deletes data. The preflight and DDL form one atomic SQL
+statement, including when run by the local bootstrap script. Lock acquisition
+times out after five seconds; schedule a maintenance window for large tables,
+since building two unique indexes and validating the foreign keys blocks reads
+and writes until the migration transaction ends. Assigned projects and clients
+can no longer be moved to another workspace while assignments reference them.
+Other tables' tenant relationships are outside this migration's scope.
+
+External PostgREST consumers using embedded project/client relationships may
+need an explicit foreign-key name because both original and composite keys now
+exist; see [PostgREST relationship disambiguation](https://docs.postgrest.org/en/v12/references/api/resource_embedding.html#foreign-key-joins-on-multiple-foreign-key-relationships).
+The application's Drizzle relations and current Supabase calls do not need this.
+
+`npm run test:integration` includes privileged SQL and real application data
+service coverage. The assignment suite requires a local PostgreSQL connection
+with `CREATEDB`, replays Drizzle history in a uniquely named disposable database,
+and removes only that test database afterward. It supplies the authenticated
+request context in service tests; the existing Supabase suite tests Auth and RLS.
+
 ## File security
 
 - `project-files` is a private Supabase Storage bucket.
@@ -98,8 +143,10 @@ an otherwise valid document or archive is harmless.
 
 1. Apply Drizzle migration `0012_majestic_mentallo.sql`.
 2. Apply Supabase migration `0008_rls_file_access_cleanup.sql`.
-3. Run `npm run security:verify-rls` against the deployed database.
-4. Run the disposable Supabase integration suite in CI.
+3. Inspect assignments with the query above, then apply Drizzle migration
+   `0013_project_assignment_workspace_integrity.sql` in a maintenance window.
+4. Run `npm run security:verify-rls` against the deployed database.
+5. Run the disposable Supabase integration suite in CI.
 
 The integration workflow starts local Supabase, applies the migration sequence,
 creates separate users and workspaces, and tests anonymous denial, owner/client

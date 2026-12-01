@@ -4,6 +4,7 @@ import {
   boolean,
   check,
   date,
+  foreignKey,
   index,
   integer,
   json,
@@ -234,6 +235,10 @@ export const clients = pgTable(
       table.workspaceId,
       table.email,
     ),
+    idWorkspaceUnique: unique("clients_id_workspace_unique").on(
+      table.id,
+      table.workspaceId,
+    ),
     statusIdx: index("clients_status_idx").on(table.status),
     archivedAtIdx: index("clients_archived_at_idx").on(table.archivedAt),
     deletedAtIdx: index("clients_deleted_at_idx").on(table.deletedAt),
@@ -323,6 +328,10 @@ export const projects = pgTable(
     ),
     createdByIdx: index("projects_created_by_idx").on(table.createdBy),
     workspaceIdIdx: index("projects_workspace_id_idx").on(table.workspaceId),
+    idWorkspaceUnique: unique("projects_id_workspace_unique").on(
+      table.id,
+      table.workspaceId,
+    ),
     statusIdx: index("projects_status_idx").on(table.status),
     archivedAtIdx: index("projects_archived_at_idx").on(table.archivedAt),
     deletedAtIdx: index("projects_deleted_at_idx").on(table.deletedAt),
@@ -359,6 +368,16 @@ export const projectAssignments = pgTable(
     workspaceIdIdx: index("project_assignments_workspace_id_idx").on(
       table.workspaceId,
     ),
+    projectWorkspaceFk: foreignKey({
+      name: "project_assignments_project_workspace_fk",
+      columns: [table.projectId, table.workspaceId],
+      foreignColumns: [projects.id, projects.workspaceId],
+    }).onDelete("cascade"),
+    clientWorkspaceFk: foreignKey({
+      name: "project_assignments_client_workspace_fk",
+      columns: [table.clientId, table.workspaceId],
+      foreignColumns: [clients.id, clients.workspaceId],
+    }).onDelete("cascade"),
     uniqueProjectClient: unique("project_assignments_project_client_unique").on(
       table.projectId,
       table.clientId,
