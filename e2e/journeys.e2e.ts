@@ -169,10 +169,6 @@ test("existing invited client accepts the invitation and accesses the assigned p
     await invited
       .getByRole("button", { name: "Accept invite", exact: true })
       .click();
-    // Revalidation renders the existing accepted-invite page; use its continuation.
-    await invited
-      .getByRole("link", { name: "Go to login", exact: true })
-      .click();
     await expect(invited).toHaveURL(/\/client\/overview(\?|$)/);
     await invited.goto(`/client/project/${project.id}`);
     await expect(invited).toHaveURL(
@@ -237,6 +233,58 @@ test("assigned client approves a deliverable milestone and the decision persists
   } finally {
     await ownerContext.close();
   }
+});
+
+test("approval controls wait for hydration before accepting a client response", async ({
+  page,
+  data,
+}) => {
+  const project = await data.project(data.client, "Hydration approval");
+  const review = await data.review(project);
+  await signIn(page, data.client);
+
+  let releaseScripts!: () => void;
+  const scriptsReady = new Promise<void>((resolve) => {
+    releaseScripts = resolve;
+  });
+  let heldScripts = 0;
+  // Simulate slow script delivery while retaining the real server-rendered UI,
+  // application scripts, authentication, and approval mutation.
+  await page.route(/\/_next\/static\/.*\.js(?:\?.*)?$/, async (route) => {
+    heldScripts += 1;
+    await scriptsReady;
+    await route.continue();
+  });
+  const approve = page.getByRole("button", { name: "Approve", exact: true });
+  const note = page.getByLabel("Response note", { exact: true });
+  try {
+    await page.goto(`/client/approvals?projectId=${project.id}`, {
+      waitUntil: "commit",
+    });
+    await expect(page.getByText(review.title, { exact: true })).toBeVisible();
+    await expect.poll(() => heldScripts).toBeGreaterThan(0);
+    await expect(
+      approve,
+      "Approval must not accept clicks before its handlers are attached",
+    ).toBeDisabled();
+    await expect(
+      note,
+      "A response entered before hydration must not be lost",
+    ).toBeDisabled();
+  } finally {
+    releaseScripts();
+    await page.unrouteAll({ behavior: "wait" });
+  }
+  await expect(approve).toBeEnabled();
+  await note.fill("Approved after the review controls are ready.");
+  await approve.click();
+  await expect(page.getByText("Approved", { exact: true })).toBeVisible();
+  const [persisted] =
+    await data.sql`select status, responded_by from public.approvals where id = ${review.approvalId}`;
+  expect(persisted).toMatchObject({
+    status: "approved",
+    responded_by: data.client.id,
+  });
 });
 
 test("client cannot expose a peer client's project or another workspace's project", async ({

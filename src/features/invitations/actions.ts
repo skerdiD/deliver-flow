@@ -1,6 +1,10 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
+import { redirect } from "next/navigation";
+
+import { routes } from "@/config/routes";
+import { createSupabaseServerClient } from "@/lib/supabase/server";
 
 import {
   acceptClientInvite,
@@ -49,12 +53,28 @@ export async function acceptInviteAction(
     password: parsed.data.password,
   });
 
-  if (result.success) {
-    revalidatePath("/client/overview");
-    revalidatePath("/admin/clients");
+  if (!result.success || !result.email) {
+    return result;
   }
 
-  return result;
+  // Finish authentication before invalidating the invite page. Its accepted
+  // state can unmount the client card before a browser sign-in effect runs.
+  const supabase = await createSupabaseServerClient();
+  const { error } = await supabase.auth.signInWithPassword({
+    email: result.email,
+    password: parsed.data.password,
+  });
+  if (error) {
+    return {
+      ...result,
+      message:
+        "Your account is ready. Sign in with the password you just created.",
+    };
+  }
+
+  revalidatePath("/client/overview");
+  revalidatePath("/admin/clients");
+  redirect(routes.client.overview);
 }
 
 export async function acceptSignedInInviteAction(
@@ -77,6 +97,7 @@ export async function acceptSignedInInviteAction(
   if (result.success) {
     revalidatePath("/client/overview");
     revalidatePath("/admin/clients");
+    redirect(routes.client.overview);
   }
 
   return result;

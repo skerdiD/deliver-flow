@@ -2,7 +2,7 @@
 
 import { AlertCircle, CheckCircle2, Loader2 } from "lucide-react";
 import Link from "next/link";
-import { useActionState, useEffect, useState } from "react";
+import { useActionState, useEffect } from "react";
 import { useRouter } from "next/navigation";
 
 import { Alert, AlertDescription } from "@/components/ui/alert";
@@ -45,8 +45,6 @@ export function AcceptInviteCard({
   );
   const [signedInState, signedInFormAction, isSignedInPending] =
     useActionState(acceptSignedInInviteAction, initialState);
-  const [password, setPassword] = useState("");
-  const [signInError, setSignInError] = useState("");
 
   useEffect(() => {
     const supabase = createSupabaseBrowserClient();
@@ -58,41 +56,7 @@ export function AcceptInviteCard({
     });
   }, [authenticatedEmail, router]);
 
-  useEffect(() => {
-    if (!state.success || !state.email) {
-      return;
-    }
-
-    const supabase = createSupabaseBrowserClient();
-
-    supabase.auth
-      .signInWithPassword({
-        email: state.email,
-        password,
-      })
-      .then(({ error }) => {
-        if (error) {
-          setSignInError(
-            "Your account is ready. Sign in with the password you just created.",
-          );
-          return;
-        }
-
-        router.push(routes.client.dashboard);
-        router.refresh();
-      });
-  }, [password, router, state.email, state.success]);
-
-  useEffect(() => {
-    if (!signedInState.success) {
-      return;
-    }
-
-    router.push(routes.client.dashboard);
-    router.refresh();
-  }, [router, signedInState.success]);
-
-  const statusMessage = signInError || signedInState.message || state.message;
+  const statusMessage = signedInState.message || state.message;
   const statusIsSuccess = signedInState.success || state.success;
 
   return (
@@ -136,7 +100,11 @@ export function AcceptInviteCard({
           </Alert>
         ) : null}
 
-        {!authenticatedEmail ? (
+        {!authenticatedEmail && state.success ? (
+          <Button asChild className="w-full" variant="outline">
+            <Link href={routes.auth.login}>Go to login</Link>
+          </Button>
+        ) : !authenticatedEmail ? (
           <form action={formAction} className="space-y-4">
             <input type="hidden" name="token" value={token} />
 
@@ -147,8 +115,6 @@ export function AcceptInviteCard({
                 name="password"
                 type="password"
                 autoComplete="new-password"
-                value={password}
-                onChange={(event) => setPassword(event.target.value)}
                 disabled={isPending || state.success}
               />
               {state.fieldErrors?.password ? (

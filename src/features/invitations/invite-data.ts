@@ -418,33 +418,58 @@ export async function acceptClientInviteWithPassword(input: {
   try {
     await db.transaction(async (tx) => {
       const [existingProfileById] = await tx
-        .select({ id: profiles.id, role: profiles.role })
+        .select({ id: profiles.id, role: profiles.role, email: profiles.email })
         .from(profiles)
         .where(eq(profiles.id, userId))
         .limit(1);
 
-      if (existingProfileById) {
+      // Supabase's new-user trigger may already have created this exact user's
+      // client profile. Never replace an owner or another email's profile.
+      if (
+        existingProfileById &&
+        (existingProfileById.role !== "client" ||
+          normalizeEmail(existingProfileById.email) !== invite.email)
+      ) {
         throw new Error("profile_exists");
       }
 
       const [existingProfileByEmail] = await tx
         .select({ id: profiles.id })
         .from(profiles)
-        .where(eq(profiles.email, invite.email))
+        .where(and(eq(profiles.email, invite.email), ne(profiles.id, userId)))
         .limit(1);
 
       if (existingProfileByEmail) {
         throw new Error("profile_exists");
       }
 
-      await tx.insert(profiles).values({
-        id: userId,
-        workspaceId: invite.workspaceId,
-        email: invite.email,
-        fullName: invitedClient.contactName,
-        avatarUrl: null,
-        role: "client",
-      });
+      const [preparedProfile] = await tx
+        .insert(profiles)
+        .values({
+          id: userId,
+          workspaceId: invite.workspaceId,
+          email: invite.email,
+          fullName: invitedClient.contactName,
+          avatarUrl: null,
+          role: "client",
+        })
+        .onConflictDoUpdate({
+          target: profiles.id,
+          set: {
+            workspaceId: invite.workspaceId,
+            fullName: invitedClient.contactName,
+            updatedAt: new Date(),
+          },
+          setWhere: and(
+            eq(profiles.role, "client"),
+            eq(profiles.email, invite.email),
+          ),
+        })
+        .returning({ id: profiles.id });
+
+      if (!preparedProfile) {
+        throw new Error("profile_exists");
+      }
 
       const [updatedClient] = await tx
         .update(clients)

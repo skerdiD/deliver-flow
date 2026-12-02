@@ -2,8 +2,7 @@
 
 import { zodResolver } from "@hookform/resolvers/zod";
 import { CheckCircle2, Clock3, Loader2, RotateCcw } from "lucide-react";
-import { useRouter } from "next/navigation";
-import { useTransition } from "react";
+import { useSyncExternalStore, useTransition } from "react";
 import { useForm } from "react-hook-form";
 
 import {
@@ -33,6 +32,10 @@ type ApprovalActionsCardProps = {
   projectId: string;
   approvals: ClientPortalApproval[];
 };
+
+function subscribeToHydration() {
+  return () => {};
+}
 
 export function ApprovalActionsCard({
   projectId,
@@ -93,7 +96,11 @@ function ApprovalRequestItem({
   projectId: string;
   approval: ClientPortalApproval;
 }) {
-  const router = useRouter();
+  const isHydrated = useSyncExternalStore(
+    subscribeToHydration,
+    () => true,
+    () => false,
+  );
   const [isPending, startTransition] = useTransition();
   const isWaitingForResponse = approval.status === "pending";
   const form = useForm<ClientApprovalResponseValues>({
@@ -116,7 +123,8 @@ function ApprovalRequestItem({
         return;
       }
 
-      router.refresh();
+      // The action revalidates this page and returns the updated review tree.
+      // A second refresh here can race that transition and leave stale controls.
     });
   }
 
@@ -132,8 +140,6 @@ function ApprovalRequestItem({
         form.setError("root", { message: result.message });
         return;
       }
-
-      router.refresh();
     });
   }
 
@@ -194,7 +200,7 @@ function ApprovalRequestItem({
                     <Textarea
                       className="min-h-28"
                       placeholder="Add a short note. This is required if you request changes."
-                      disabled={isPending}
+                      disabled={!isHydrated || isPending}
                       {...field}
                     />
                   </FormControl>
@@ -206,7 +212,7 @@ function ApprovalRequestItem({
             <div className="flex flex-col gap-3 sm:flex-row">
               <Button
                 type="button"
-                disabled={isPending}
+                disabled={!isHydrated || isPending}
                 onClick={form.handleSubmit(handleApprove)}
               >
                 {isPending ? (
@@ -220,7 +226,7 @@ function ApprovalRequestItem({
               <Button
                 type="button"
                 variant="outline"
-                disabled={isPending}
+                disabled={!isHydrated || isPending}
                 onClick={form.handleSubmit(handleRequestChanges)}
               >
                 <RotateCcw className="mr-2 size-4" />
