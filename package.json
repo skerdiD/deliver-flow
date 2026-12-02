@@ -15,6 +15,13 @@
     "test:integration": "vitest run --config vitest.integration.config.mts",
     "test:watch": "vitest",
     "test:auth": "vitest run src/lib/supabase/route-protection.test.ts",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "e2e:db": "tsx scripts/e2e.mts db",
+    "e2e:stop": "tsx scripts/e2e.mts stop",
+    "e2e:serve": "tsx scripts/e2e.mts serve",
+    "e2e:build": "tsx scripts/e2e.mts build",
+    "e2e:integration": "tsx scripts/e2e.mts integration",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:push": "drizzle-kit push",
@@ -53,6 +60,7 @@
     "zod": "^4.4.3"
   },
   "devDependencies": {
+    "@playwright/test": "^1.65.1",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",

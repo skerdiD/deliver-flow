@@ -21,6 +21,11 @@ pnpm-debug.log*
 
 # testing
 coverage/
+playwright-report/
+test-results/
+blob-report/
+e2e/supabase/.temp/
+e2e/supabase/.branches/
 
 # misc
 .DS_Store

@@ -339,6 +339,9 @@ The GitHub Actions workflow starts local Supabase, applies the current schema
 and security baseline, seeds deterministic users, and runs the full set of
 quality and security checks without production secrets.
 
+Playwright browser-test setup, isolation guarantees, supported journeys, and
+debugging commands are documented in [docs/e2e-testing.md](./docs/e2e-testing.md).
+
 ## Author
 
 Built by **Skerdi**.
