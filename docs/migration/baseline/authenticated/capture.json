@@ -1,0 +1,743 @@
+{
+  "baseline": "9da3818d20eb0671e17c7bb7b9ae467d2bcb182b",
+  "capturedAt": "2026-12-26T12:06:59.913Z",
+  "browser": "159.0.8154.6",
+  "dataset": "Dedicated local marked E2E database; fixed display names, account emails, project labels, amounts and dates; randomized resource IDs. Fixture accounts and objects removed after capture. No credentials/session state saved.",
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900
+    },
+    "tablet": {
+      "width": 768,
+      "height": 1024
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "evidence": [
+    {
+      "file": "owner-dashboard-light-desktop.png",
+      "path": "/admin/dashboard",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "file": "owner-analytics-light-desktop.png",
+      "path": "/admin/analytics?range=6m",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Analytics | DeliverFlow"
+    },
+    {
+      "file": "owner-clients-light-desktop.png",
+      "path": "/admin/clients",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "file": "owner-client-new-light-desktop.png",
+      "path": "/admin/clients/new",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Add Client | DeliverFlow"
+    },
+    {
+      "file": "owner-client-detail-light-desktop.png",
+      "path": "/admin/clients/c63a4bf1-d254-44d8-85ad-90916f1f4565",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Client Profile | DeliverFlow"
+    },
+    {
+      "file": "owner-client-edit-light-desktop.png",
+      "path": "/admin/clients/c63a4bf1-d254-44d8-85ad-90916f1f4565/edit",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Edit Client | DeliverFlow"
+    },
+    {
+      "file": "owner-projects-light-desktop.png",
+      "path": "/admin/projects",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "file": "owner-project-new-light-desktop.png",
+      "path": "/admin/projects/new",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "New Project | DeliverFlow"
+    },
+    {
+      "file": "owner-project-detail-light-desktop.png",
+      "path": "/admin/projects/ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Project Detail | DeliverFlow"
+    },
+    {
+      "file": "owner-project-edit-light-desktop.png",
+      "path": "/admin/projects/ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2/edit",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Edit Project | DeliverFlow"
+    },
+    {
+      "file": "owner-milestones-light-desktop.png",
+      "path": "/admin/milestones",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Milestones | DeliverFlow"
+    },
+    {
+      "file": "owner-feedback-light-desktop.png",
+      "path": "/admin/feedback",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "file": "owner-files-light-desktop.png",
+      "path": "/admin/files",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "file": "owner-payments-light-desktop.png",
+      "path": "/admin/payments",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "file": "owner-approvals-light-desktop.png",
+      "path": "/admin/approvals",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "file": "owner-notes-light-desktop.png",
+      "path": "/admin/notes",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Notes | DeliverFlow"
+    },
+    {
+      "file": "owner-notifications-light-desktop.png",
+      "path": "/admin/notifications",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Notifications | DeliverFlow"
+    },
+    {
+      "file": "owner-settings-light-desktop.png",
+      "path": "/admin/settings",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Settings | DeliverFlow"
+    },
+    {
+      "file": "owner-workspace-settings-light-desktop.png",
+      "path": "/admin/settings/workspace",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Workspace settings | DeliverFlow"
+    },
+    {
+      "file": "owner-team-settings-light-desktop.png",
+      "path": "/admin/settings/team",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Team settings | DeliverFlow"
+    },
+    {
+      "file": "owner-dashboard-dark-desktop.png",
+      "path": "/admin/dashboard",
+      "viewport": "desktop",
+      "state": "dark",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "file": "owner-upload-dialog-open-desktop.png",
+      "path": "/admin/dashboard",
+      "viewport": "desktop",
+      "state": "open",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "file": "owner-approval-dialog-open-desktop.png",
+      "path": "/admin/dashboard",
+      "viewport": "desktop",
+      "state": "open",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "file": "client-overview-light-desktop.png",
+      "path": "/client/overview",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Overview | DeliverFlow"
+    },
+    {
+      "file": "client-project-light-desktop.png",
+      "path": "/client/project?projectId=ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Project | DeliverFlow"
+    },
+    {
+      "file": "client-files-light-desktop.png",
+      "path": "/client/files?projectId=ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "file": "client-feedback-light-desktop.png",
+      "path": "/client/feedback?projectId=ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "file": "client-payments-light-desktop.png",
+      "path": "/client/payments?projectId=ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "file": "client-approvals-light-desktop.png",
+      "path": "/client/approvals?projectId=ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "file": "client-notifications-light-desktop.png",
+      "path": "/client/notifications",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Notifications | DeliverFlow"
+    },
+    {
+      "file": "client-settings-light-desktop.png",
+      "path": "/client/settings",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Settings | DeliverFlow"
+    },
+    {
+      "file": "client-project-dark-desktop.png",
+      "path": "/client/project?projectId=ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "desktop",
+      "state": "dark",
+      "title": "Project | DeliverFlow"
+    },
+    {
+      "file": "client-overview-empty-light-desktop.png",
+      "path": "/client/overview",
+      "viewport": "desktop",
+      "state": "light",
+      "title": "Overview | DeliverFlow"
+    },
+    {
+      "file": "owner-dashboard-light-tablet.png",
+      "path": "/admin/dashboard",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "file": "owner-analytics-light-tablet.png",
+      "path": "/admin/analytics?range=6m",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Analytics | DeliverFlow"
+    },
+    {
+      "file": "owner-clients-light-tablet.png",
+      "path": "/admin/clients",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "file": "owner-client-new-light-tablet.png",
+      "path": "/admin/clients/new",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Add Client | DeliverFlow"
+    },
+    {
+      "file": "owner-client-detail-light-tablet.png",
+      "path": "/admin/clients/c63a4bf1-d254-44d8-85ad-90916f1f4565",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Client Profile | DeliverFlow"
+    },
+    {
+      "file": "owner-client-edit-light-tablet.png",
+      "path": "/admin/clients/c63a4bf1-d254-44d8-85ad-90916f1f4565/edit",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Edit Client | DeliverFlow"
+    },
+    {
+      "file": "owner-projects-light-tablet.png",
+      "path": "/admin/projects",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "file": "owner-project-new-light-tablet.png",
+      "path": "/admin/projects/new",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "New Project | DeliverFlow"
+    },
+    {
+      "file": "owner-project-detail-light-tablet.png",
+      "path": "/admin/projects/ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Project Detail | DeliverFlow"
+    },
+    {
+      "file": "owner-project-edit-light-tablet.png",
+      "path": "/admin/projects/ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2/edit",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Edit Project | DeliverFlow"
+    },
+    {
+      "file": "owner-milestones-light-tablet.png",
+      "path": "/admin/milestones",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Milestones | DeliverFlow"
+    },
+    {
+      "file": "owner-feedback-light-tablet.png",
+      "path": "/admin/feedback",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "file": "owner-files-light-tablet.png",
+      "path": "/admin/files",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "file": "owner-payments-light-tablet.png",
+      "path": "/admin/payments",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "file": "owner-approvals-light-tablet.png",
+      "path": "/admin/approvals",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "file": "owner-notes-light-tablet.png",
+      "path": "/admin/notes",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Notes | DeliverFlow"
+    },
+    {
+      "file": "owner-notifications-light-tablet.png",
+      "path": "/admin/notifications",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Notifications | DeliverFlow"
+    },
+    {
+      "file": "owner-settings-light-tablet.png",
+      "path": "/admin/settings",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Settings | DeliverFlow"
+    },
+    {
+      "file": "owner-workspace-settings-light-tablet.png",
+      "path": "/admin/settings/workspace",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Workspace settings | DeliverFlow"
+    },
+    {
+      "file": "owner-team-settings-light-tablet.png",
+      "path": "/admin/settings/team",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Team settings | DeliverFlow"
+    },
+    {
+      "file": "owner-dashboard-dark-tablet.png",
+      "path": "/admin/dashboard",
+      "viewport": "tablet",
+      "state": "dark",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "file": "owner-upload-dialog-open-tablet.png",
+      "path": "/admin/dashboard",
+      "viewport": "tablet",
+      "state": "open",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "file": "owner-approval-dialog-open-tablet.png",
+      "path": "/admin/dashboard",
+      "viewport": "tablet",
+      "state": "open",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "file": "owner-navigation-open-tablet.png",
+      "path": "/admin/dashboard",
+      "viewport": "tablet",
+      "state": "open",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "file": "client-overview-light-tablet.png",
+      "path": "/client/overview",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Overview | DeliverFlow"
+    },
+    {
+      "file": "client-project-light-tablet.png",
+      "path": "/client/project?projectId=ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Project | DeliverFlow"
+    },
+    {
+      "file": "client-files-light-tablet.png",
+      "path": "/client/files?projectId=ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "file": "client-feedback-light-tablet.png",
+      "path": "/client/feedback?projectId=ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "file": "client-payments-light-tablet.png",
+      "path": "/client/payments?projectId=ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "file": "client-approvals-light-tablet.png",
+      "path": "/client/approvals?projectId=ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "file": "client-notifications-light-tablet.png",
+      "path": "/client/notifications",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Notifications | DeliverFlow"
+    },
+    {
+      "file": "client-settings-light-tablet.png",
+      "path": "/client/settings",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Settings | DeliverFlow"
+    },
+    {
+      "file": "client-project-dark-tablet.png",
+      "path": "/client/project?projectId=ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "tablet",
+      "state": "dark",
+      "title": "Project | DeliverFlow"
+    },
+    {
+      "file": "client-navigation-open-dark-tablet.png",
+      "path": "/client/project?projectId=ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "tablet",
+      "state": "open-dark",
+      "title": "Project | DeliverFlow"
+    },
+    {
+      "file": "client-overview-empty-light-tablet.png",
+      "path": "/client/overview",
+      "viewport": "tablet",
+      "state": "light",
+      "title": "Overview | DeliverFlow"
+    },
+    {
+      "file": "owner-dashboard-light-mobile.png",
+      "path": "/admin/dashboard",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "file": "owner-analytics-light-mobile.png",
+      "path": "/admin/analytics?range=6m",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Analytics | DeliverFlow"
+    },
+    {
+      "file": "owner-clients-light-mobile.png",
+      "path": "/admin/clients",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "file": "owner-client-new-light-mobile.png",
+      "path": "/admin/clients/new",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Add Client | DeliverFlow"
+    },
+    {
+      "file": "owner-client-detail-light-mobile.png",
+      "path": "/admin/clients/c63a4bf1-d254-44d8-85ad-90916f1f4565",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Client Profile | DeliverFlow"
+    },
+    {
+      "file": "owner-client-edit-light-mobile.png",
+      "path": "/admin/clients/c63a4bf1-d254-44d8-85ad-90916f1f4565/edit",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Edit Client | DeliverFlow"
+    },
+    {
+      "file": "owner-projects-light-mobile.png",
+      "path": "/admin/projects",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "file": "owner-project-new-light-mobile.png",
+      "path": "/admin/projects/new",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "New Project | DeliverFlow"
+    },
+    {
+      "file": "owner-project-detail-light-mobile.png",
+      "path": "/admin/projects/ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Project Detail | DeliverFlow"
+    },
+    {
+      "file": "owner-project-edit-light-mobile.png",
+      "path": "/admin/projects/ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2/edit",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Edit Project | DeliverFlow"
+    },
+    {
+      "file": "owner-milestones-light-mobile.png",
+      "path": "/admin/milestones",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Milestones | DeliverFlow"
+    },
+    {
+      "file": "owner-feedback-light-mobile.png",
+      "path": "/admin/feedback",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "file": "owner-files-light-mobile.png",
+      "path": "/admin/files",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "file": "owner-payments-light-mobile.png",
+      "path": "/admin/payments",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "file": "owner-approvals-light-mobile.png",
+      "path": "/admin/approvals",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "file": "owner-notes-light-mobile.png",
+      "path": "/admin/notes",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Notes | DeliverFlow"
+    },
+    {
+      "file": "owner-notifications-light-mobile.png",
+      "path": "/admin/notifications",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Notifications | DeliverFlow"
+    },
+    {
+      "file": "owner-settings-light-mobile.png",
+      "path": "/admin/settings",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Settings | DeliverFlow"
+    },
+    {
+      "file": "owner-workspace-settings-light-mobile.png",
+      "path": "/admin/settings/workspace",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Workspace settings | DeliverFlow"
+    },
+    {
+      "file": "owner-team-settings-light-mobile.png",
+      "path": "/admin/settings/team",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Team settings | DeliverFlow"
+    },
+    {
+      "file": "owner-dashboard-dark-mobile.png",
+      "path": "/admin/dashboard",
+      "viewport": "mobile",
+      "state": "dark",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "file": "owner-upload-dialog-open-mobile.png",
+      "path": "/admin/dashboard",
+      "viewport": "mobile",
+      "state": "open",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "file": "owner-approval-dialog-open-mobile.png",
+      "path": "/admin/dashboard",
+      "viewport": "mobile",
+      "state": "open",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "file": "owner-navigation-open-mobile.png",
+      "path": "/admin/dashboard",
+      "viewport": "mobile",
+      "state": "open",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "file": "client-overview-light-mobile.png",
+      "path": "/client/overview",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Overview | DeliverFlow"
+    },
+    {
+      "file": "client-project-light-mobile.png",
+      "path": "/client/project?projectId=ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Project | DeliverFlow"
+    },
+    {
+      "file": "client-files-light-mobile.png",
+      "path": "/client/files?projectId=ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "file": "client-feedback-light-mobile.png",
+      "path": "/client/feedback?projectId=ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "file": "client-payments-light-mobile.png",
+      "path": "/client/payments?projectId=ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "file": "client-approvals-light-mobile.png",
+      "path": "/client/approvals?projectId=ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "file": "client-notifications-light-mobile.png",
+      "path": "/client/notifications",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Notifications | DeliverFlow"
+    },
+    {
+      "file": "client-settings-light-mobile.png",
+      "path": "/client/settings",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Settings | DeliverFlow"
+    },
+    {
+      "file": "client-project-dark-mobile.png",
+      "path": "/client/project?projectId=ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "mobile",
+      "state": "dark",
+      "title": "Project | DeliverFlow"
+    },
+    {
+      "file": "client-navigation-open-dark-mobile.png",
+      "path": "/client/project?projectId=ba36c69b-6fcf-4325-b6a6-f8e1b71a01e2",
+      "viewport": "mobile",
+      "state": "open-dark",
+      "title": "Project | DeliverFlow"
+    },
+    {
+      "file": "client-overview-empty-light-mobile.png",
+      "path": "/client/overview",
+      "viewport": "mobile",
+      "state": "light",
+      "title": "Overview | DeliverFlow"
+    }
+  ]
+}

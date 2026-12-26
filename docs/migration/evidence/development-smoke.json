@@ -1,0 +1,13 @@
+{
+  "verifiedAt": "2026-12-26T11:56:17.073Z",
+  "command": "npm run dev",
+  "frontendStatus": 200,
+  "proxyHealth": {
+    "status": 200,
+    "body": {
+      "status": "ok",
+      "service": "deliverflow-api"
+    }
+  },
+  "browserErrors": []
+}

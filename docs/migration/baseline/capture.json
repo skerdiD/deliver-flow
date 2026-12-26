@@ -1,0 +1,209 @@
+{
+  "baseline": "9da3818d20eb0671e17c7bb7b9ae467d2bcb182b",
+  "capturedAt": "2026-12-26T11:41:32.621Z",
+  "browser": "159.0.8154.6",
+  "data": "Anonymous sessions only; loopback endpoints; external requests blocked.",
+  "evidence": [
+    {
+      "path": "/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "landing-desktop.png",
+      "status": 200,
+      "title": "Client delivery, made clear"
+    },
+    {
+      "path": "/login",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "login-desktop.png",
+      "status": 200,
+      "title": "Sign in | DeliverFlow"
+    },
+    {
+      "path": "/signup",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "signup-desktop.png",
+      "status": 200,
+      "title": "Create workspace | DeliverFlow"
+    },
+    {
+      "path": "/login?error=profile_missing",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "login-profile-missing-desktop.png",
+      "status": 200,
+      "title": "Sign in | DeliverFlow"
+    },
+    {
+      "path": "/login",
+      "state": "empty form validation",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "file": "login-validation-desktop.png"
+    },
+    {
+      "path": "/admin/dashboard",
+      "state": "unauthenticated redirect",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "destination": "/login?next=%2Fadmin%2Fdashboard"
+    },
+    {
+      "path": "/client/overview",
+      "state": "unauthenticated redirect",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "destination": "/login?next=%2Fclient%2Foverview"
+    },
+    {
+      "path": "/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "file": "landing-tablet.png",
+      "status": 200,
+      "title": "Client delivery, made clear"
+    },
+    {
+      "path": "/login",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "file": "login-tablet.png",
+      "status": 200,
+      "title": "Sign in | DeliverFlow"
+    },
+    {
+      "path": "/signup",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "file": "signup-tablet.png",
+      "status": 200,
+      "title": "Create workspace | DeliverFlow"
+    },
+    {
+      "path": "/login?error=profile_missing",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "file": "login-profile-missing-tablet.png",
+      "status": 200,
+      "title": "Sign in | DeliverFlow"
+    },
+    {
+      "path": "/login",
+      "state": "empty form validation",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "file": "login-validation-tablet.png"
+    },
+    {
+      "path": "/admin/dashboard",
+      "state": "unauthenticated redirect",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "destination": "/login?next=%2Fadmin%2Fdashboard"
+    },
+    {
+      "path": "/client/overview",
+      "state": "unauthenticated redirect",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "destination": "/login?next=%2Fclient%2Foverview"
+    },
+    {
+      "path": "/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "file": "landing-mobile.png",
+      "status": 200,
+      "title": "Client delivery, made clear"
+    },
+    {
+      "path": "/login",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "file": "login-mobile.png",
+      "status": 200,
+      "title": "Sign in | DeliverFlow"
+    },
+    {
+      "path": "/signup",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "file": "signup-mobile.png",
+      "status": 200,
+      "title": "Create workspace | DeliverFlow"
+    },
+    {
+      "path": "/login?error=profile_missing",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "file": "login-profile-missing-mobile.png",
+      "status": 200,
+      "title": "Sign in | DeliverFlow"
+    },
+    {
+      "path": "/login",
+      "state": "empty form validation",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "file": "login-validation-mobile.png"
+    },
+    {
+      "path": "/admin/dashboard",
+      "state": "unauthenticated redirect",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "destination": "/login?next=%2Fadmin%2Fdashboard"
+    },
+    {
+      "path": "/client/overview",
+      "state": "unauthenticated redirect",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "destination": "/login?next=%2Fclient%2Foverview"
+    }
+  ]
+}

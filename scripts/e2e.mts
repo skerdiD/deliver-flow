@@ -131,16 +131,20 @@ async function main() {
   await assertPrepared();
   const env = applicationEnvironment();
   if (command === "serve" || command === "build") {
-    await run(["run", "build"], env);
+    await run(["run", "legacy:build"], env);
     if (command === "serve")
       await run(
-        ["run", "start", "--", "--hostname", "127.0.0.1", "--port", "3210"],
+        ["run", "legacy:start", "--", "--hostname", "127.0.0.1", "--port", "3210"],
         env,
       );
     return;
   }
   if (command === "integration") {
     await run(["run", "test:integration"], env);
+    return;
+  }
+  if (command === "rls") {
+    await run(["run", "security:verify-rls"], env);
     return;
   }
   throw new Error(`Unknown E2E helper command: ${command}`);

@@ -1,0 +1,15 @@
+{
+  "verifiedAt": "2026-12-26T12:14:13.179Z",
+  "checks": [
+    "independent built Express startup",
+    "HTTP health response",
+    "independent Vite preview startup",
+    "React mount without browser errors",
+    "existing CSS token",
+    "same-origin API proxy",
+    "original logo URL",
+    "byte-identical favicon"
+  ],
+  "browser": "159.0.8154.6",
+  "shutdownLimitation": "Windows child.kill terminates without POSIX SIGTERM delivery; application shutdown callback is not verified here."
+}

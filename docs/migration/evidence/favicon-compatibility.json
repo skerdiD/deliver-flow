@@ -1,0 +1,6 @@
+{
+  "verifiedAt": "2026-12-26T12:15:40.548Z",
+  "legacyFaviconStatus": 200,
+  "byteIdentical": true,
+  "note": "Original favicon route preserved; Vite dev/build serves the same bytes without a public-file conflict."
+}

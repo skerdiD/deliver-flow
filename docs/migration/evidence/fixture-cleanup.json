@@ -1,0 +1,13 @@
+{
+  "verifiedAt": "2026-12-26T12:08:14.023Z",
+  "endpoint": "dedicated loopback E2E database",
+  "counts": {
+    "auth_users": 0,
+    "clients": 0,
+    "projects": 0,
+    "invitations": 0,
+    "file_records": 0,
+    "stored_files": 0
+  },
+  "note": "Read-only cleanup verification; no resources deleted by this script."
+}

@@ -1,5 +1,35 @@
 # DeliverFlow
 
+Phase 1 of the React/Vite + Express migration adds independent npm workspaces
+alongside the original Next.js application. Product pages and business endpoints
+remain in the legacy app until their parity migration. See
+[migration progress](docs/migration/progress.md),
+[architecture](docs/migration/architecture.md), and
+[verification](docs/migration/verification.md).
+
+Use Node 22 LTS (22.13 or newer) and `npm install`. Run `npm run dev` for Vite
+(127.0.0.1:5173) and Express (127.0.0.1:4000), or `dev:frontend` / `dev:backend`
+separately. Copy `frontend/.env.example` to `frontend/.env` and
+`backend/.env.example` to `backend/.env` when configuration is needed. The
+health-only foundation starts without external credentials; its React root is
+an empty mount point for later page migration. API health is `/api/health`.
+
+`npm run build`, `typecheck`, and `lint` cover the new workspaces. `npm test`
+runs both existing unit tests and foundation tests. `npm run verify:foundation`
+checks built servers, Chromium startup, the proxy, CSS tokens and assets (install
+Chromium with `npx playwright install chromium` first).
+
+Use `npm run legacy:dev` for the complete original application and
+`legacy:build`, `legacy:start`, `legacy:typecheck`, `legacy:lint`, and
+`legacy:test` for its preserved commands. Database, RLS, and E2E commands remain
+available and retain the guarded local Supabase workflow. `npm run baseline:build`,
+then `node scripts/migration-baseline.mjs start` and `npm run baseline:capture`
+reproduce anonymous screenshots with local-only configuration and external
+browser requests blocked. This does not require or use personal credentials.
+With Docker running, `npm run e2e:db` prepares the guarded local stack,
+`npm run baseline:capture:authenticated` captures the populated original screens,
+and `npm run e2e:verify-rls` checks its catalog without reading production data.
+
 **DeliverFlow** is a production-style client delivery portal for freelancers and small agencies.
 
 It replaces scattered delivery work across email, chat, cloud storage, spreadsheets, and task tools with one organized system for managing clients, projects, tasks, milestones, updates, files, payments, feedback, and approvals.
@@ -306,10 +336,10 @@ npm run db:bootstrap:supabase
 npm run db:seed
 ```
 
-### 4. Start Development
+### 4. Start the Original Application
 
 ```bash
-npm run dev
+npm run legacy:dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000).
@@ -321,10 +351,13 @@ Open [http://localhost:3000](http://localhost:3000).
 ```bash
 npm run lint
 npm run typecheck
+npm run legacy:lint
+npm run legacy:typecheck
 npm run test
 npm run test:integration
 npm run security:verify-rls
 npm run build
+npm run legacy:build
 ```
 
 `test:integration` expects a disposable Supabase stack and deliberately fails

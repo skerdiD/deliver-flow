@@ -61,8 +61,17 @@ jobs:
       - name: Lint
         run: npm run lint
 
+      - name: Check foundation formatting
+        run: npm run format:check
+
+      - name: Legacy lint
+        run: npm run legacy:lint
+
       - name: Typecheck
         run: npm run typecheck
+
+      - name: Legacy typecheck
+        run: npm run legacy:typecheck
 
       - name: Test
         run: npm run test
@@ -75,6 +84,15 @@ jobs:
 
       - name: Build
         run: npm run build
+
+      - name: Legacy build
+        run: npm run legacy:build
+
+      - name: Install Chromium for foundation smoke checks
+        run: npx playwright install --with-deps chromium
+
+      - name: Verify standalone frontend, API and proxy
+        run: npm run verify:foundation
 
       - name: Stop disposable Supabase
         if: always()

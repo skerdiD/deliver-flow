@@ -1,0 +1,27 @@
+{
+  "verifiedAt": "2026-12-26T11:58:15.942Z",
+  "baseline": {
+    "info": 0,
+    "low": 0,
+    "moderate": 28,
+    "high": 15,
+    "critical": 5,
+    "total": 48
+  },
+  "current": {
+    "info": 0,
+    "low": 0,
+    "moderate": 28,
+    "high": 13,
+    "critical": 4,
+    "total": 45
+  },
+  "newlyNamedPackages": [
+    {
+      "name": "@arcjet/node",
+      "severity": "moderate",
+      "via": ["@arcjet/protocol", "arcjet"]
+    }
+  ],
+  "note": "Existing dependencies retained. Patched Vite and jsdom selected for the new foundation; Node Arcjet 1.5 supports installed Node 22.14 (newer SDK releases require 22.21). No broad npm audit fix was run."
+}
