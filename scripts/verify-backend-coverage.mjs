@@ -15,7 +15,7 @@ export function sourceTarget(file) {
     "src/lib/app-url.ts": "backend/src/lib/app-url.ts",
     "src/app/login/login-form.tsx": "backend/src/services/auth/session.ts",
     "src/components/layouts/client-project-controls.tsx":
-      "frontend/src/routes (Phase 3 URL helper; no database operation)",
+      "frontend/src/components/layouts/client-project-controls.tsx",
     "src/app/api/admin/files/[fileId]/download/route.ts":
       "backend/src/services/files/admin-download.ts",
     "src/app/api/client/files/[fileId]/download/route.ts":
@@ -127,18 +127,18 @@ const queries = catalog.files
       .filter((s) => s.databaseOperations.length || queryEndpoints[s.name])
       .map((s) => {
         const target = sourceTarget(e.path);
-        if (!target || (!target.includes("(Phase 3") && !fs.existsSync(target)))
+        if (!target || !fs.existsSync(target))
           throw Error("Missing query target " + e.path + " " + s.name);
         return {
           source: e.path,
           name: s.name,
           target,
           endpoint: queryEndpoints[s.name] ?? null,
-          status: target.includes("(Phase 3") ? "Pending" : "Implemented",
+          status: "Implemented",
           note: e.path.includes("client-project-controls")
             ? "Inventory heuristic counted URLSearchParams.set; browser URL helper, no server query."
             : e.path === "src/app/login/login-form.tsx"
-              ? "Password login service implemented; original form migration remains Phase 3."
+              ? "Password login service and React form adapter implemented."
               : e.path.startsWith("src/db/")
                 ? "Retained administration CLI; no Next runtime imports."
                 : undefined,

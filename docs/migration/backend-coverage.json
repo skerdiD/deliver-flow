@@ -929,14 +929,14 @@
       "target": "backend/src/services/auth/session.ts",
       "endpoint": null,
       "status": "Implemented",
-      "note": "Password login service implemented; original form migration remains Phase 3."
+      "note": "Password login service and React form adapter implemented."
     },
     {
       "source": "src/components/layouts/client-project-controls.tsx",
       "name": "buildAllProjectsHref",
-      "target": "frontend/src/routes (Phase 3 URL helper; no database operation)",
+      "target": "frontend/src/components/layouts/client-project-controls.tsx",
       "endpoint": null,
-      "status": "Pending",
+      "status": "Implemented",
       "note": "Inventory heuristic counted URLSearchParams.set; browser URL helper, no server query."
     },
     {

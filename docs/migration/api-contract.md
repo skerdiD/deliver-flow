@@ -172,3 +172,15 @@ Download endpoints preserve owner unauthenticated 403, client unauthenticated 40
 Owner route strings accepted by the original validators but incompatible with stored UUID keys become safe 404s. Conflicting client emails return CLIENT_EMAIL_CONFLICT (409), pending invites use their documented 409 codes, and matching pending approval requests use APPROVAL_PENDING (409). Linked milestone conflicts are scoped to that milestone; standalone approval conflicts require the same pending project/title. Client duplicate decisions use APPROVAL_ALREADY_ANSWERED (409). Missing assigned resources return 404 before mutation.
 
 The original project payment-summary replacement is separate from project/assignment creation; this actual source boundary takes precedence over Phase 1 shorthand describing a single transaction. Historical paid revenue on soft-deleted projects is retained by the original analytics query. No payment processing gateway exists or was added. Browser search/filter/sort/pagination, safe-next navigation, canonical projectId redirects, theme and cache invalidation remain Phase 3 frontend responsibilities.
+
+## Phase 3 consumer integration
+
+All baseline frontend business operations consume the implemented Express contract. frontend/src/api contains feature-specific typed read/auth adapters; frontend/src/features/\*\*/actions.ts preserves the original component mutation signatures. Responses are validated against shared DTO schemas at the read boundary. Components do not query PostgreSQL or use a browser Supabase session.
+
+The default client prefix is /api; adapter paths omit that prefix. API JSON errors are converted into the original inline/form result shape, retaining user-safe messages and first field-validation messages. didMutate partial outcomes invalidate private data even when success is false. No mutation is replayed following expiry/network/validation failure. Backend middleware remains responsible for cookie refresh/concurrency.
+
+A login that authenticates an unlinked client can return CLIENT_MISSING while retaining its cookie. If the validated local next URL is an invitation, the login form opens that preview so the real matching-email acceptance workflow can finish; other cases show the original access message. Signup/invitation completion force-refresh the session cache before role navigation. No API change or authorization bypass was needed.
+
+File upload/replacement retain native FormData, limits and validators. Owner/client download controls perform native navigation to the configured /api/admin/files/:fileId/download or /api/client/files/:fileId/download URL, preserving the signed redirect and existing download activity auditing. Client detail/files/payments GETs already record views in Express; the frontend does not duplicate those side effects.
+
+Frontend filtering, sorting and pagination remain exactly where they existed in the original components; no fabricated server pagination parameters are sent. range/projectId and compatibility redirects remain browser URL behavior. Query cancellation is consumer-aware so a superseded loader cannot poison a shared request needed by the next route.

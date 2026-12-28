@@ -4,6 +4,9 @@ import postgres from "postgres";
 import { databaseMarker, getE2EConfig } from "../e2e/support/environment";
 
 const config = getE2EConfig();
+const phase = process.argv[2] ?? "phase2";
+if (phase !== "phase2" && phase !== "phase3")
+  throw new Error("Expected phase2 or phase3 evidence destination.");
 const sql = postgres(config.databaseUrl, {
   max: 1,
   prepare: false,
@@ -36,7 +39,7 @@ try {
     note: "Read-only check; pre-existing all-zero legacy workspace preserved.",
   };
   await writeFile(
-    "docs/migration/evidence/phase2-fixture-cleanup.json",
+    `docs/migration/evidence/${phase}-fixture-cleanup.json`,
     JSON.stringify(evidence, null, 2) + "\n",
   );
   console.log(JSON.stringify(evidence, null, 2));

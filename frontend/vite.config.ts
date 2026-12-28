@@ -18,6 +18,31 @@ export default defineConfig({
           );
         });
       },
+      configurePreviewServer(server) {
+        server.middlewares.use((request, _response, next) => {
+          const pathname = new URL(request.url ?? "/", "http://localhost")
+            .pathname;
+          if (
+            request.method === "GET" &&
+            /^\/(login|signup)\/?$/.test(pathname)
+          ) {
+            request.url = `${pathname.replace(/\/$/, "")}/index.html`;
+          }
+          if (
+            request.method === "GET" &&
+            request.headers.accept?.includes("text/html") &&
+            !["/", "/login", "/signup", "/login/", "/signup/"].includes(
+              pathname,
+            ) &&
+            !/\.(?:ico|svg|png|jpe?g|webp|js|css|woff2?|map|json|html)$/i.test(
+              pathname,
+            ) &&
+            !pathname.startsWith("/api/")
+          )
+            request.url = "/app.html";
+          next();
+        });
+      },
       generateBundle() {
         this.emitFile({
           type: "asset",
@@ -33,7 +58,6 @@ export default defineConfig({
   resolve: {
     alias: {
       "@": fileURLToPath(new URL("./src", import.meta.url)),
-      "@legacy": fileURLToPath(new URL("../src", import.meta.url)),
     },
   },
   server: {

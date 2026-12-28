@@ -1,4 +1,4 @@
-import { Button } from "@legacy/components/ui/button";
+import { Button } from "@/components/ui/button";
 
 // Preserve the existing root error screen's markup, copy and styling.
 export function ErrorView({ reset }: { reset: () => void }) {

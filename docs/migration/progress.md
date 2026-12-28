@@ -1,6 +1,6 @@
 # Migration progress
 
-Phase 2 backend implementation is complete. Phase 1 records below remain historical evidence; the current backend status is recorded in the Phase 2 section at the end. Frontend migration and external/production verification remain Pending.
+Phase 3 frontend implementation is complete: all 38 baseline page files have React Router equivalents, 126 original components are reused, and all 50 actions have REST adapters. Scoped checks and remaining parity/external verification are recorded in the Phase 3 section below. Earlier sections are historical phase records.
 
 ## Baseline and phase boundary
 
@@ -93,3 +93,23 @@ Source/contract discrepancies resolved at the new REST boundary: accepted legacy
 Local checks: 195 unit tests (117 legacy, 10 frontend, 68 backend); 42 real REST integration tests; 35 original DB/Auth/RLS/Storage integration tests. Typecheck, lint and standalone production build passed. RLS catalog passed: 18 tables, 33 policies, 12 functions; the local Drizzle role bypasses RLS, so service authorization remains mandatory. See verification.md for final command results, browser/startup checks and limits.
 
 No commits, pushes, deployments, production database access or schema changes. Phase 3: consume these APIs through feature adapters/TanStack Query, wire identity cache invalidation and role/query redirects, reuse existing React components, preserve metadata/prerendering, and compare against the retained screenshots. Live Arcjet/Sentry delivery, production cookie/proxy/scheduler configuration and remote CI remain external verification gaps. Invitation email and a scheduled file-cleanup worker were absent in baseline and were not invented.
+
+## Phase 3 ? complete React frontend (December 28, 2026)
+
+All 38 original page files now have equivalents: 32 rendered views and six compatibility redirects. The original Next source is retained unchanged at baseline 9da3818d20eb0671e17c7bb7b9ae467d2bcb182b. No commit, push, deployment, production database mutation or schema change was performed.
+
+The frontend reuses all **126** original feature, layout, shared and UI components. JSX class attributes match the originals by TypeScript AST comparison; global CSS/design tokens, system font stack, icons, Tailwind v4, assets, responsive layouts, theme, dialogs, forms, tables and charts are retained. The original SVG uses a dimensioned native image with eager/high-priority loading. Dashboard icon keys map to the exact original Lucide components. Original loading components and root error copy are preserved.
+
+React Router owns nested owner/client layouts, dynamic IDs, deep links, active links, projectId/range query semantics, canonical fallback redirects, role redirects, 404s and back/forward scroll restoration for both the window and the dashboard's inner scrolling main. Route modules are lazy loaded. The full route/target list is in [frontend-coverage.json](frontend-coverage.json); no representative-only replacement screens remain.
+
+Feature APIs use the centralized Fetch client and shared runtime response schemas. TanStack Query caches reads, deduplicates requests, tracks component mutations, refreshes notification page/bell state and invalidates private aggregates after mutations, including partial-success didMutate results. Query observers associate cancellable loaders with shared requests; abandoning one consumer does not abort another consumer's read. Search/filter/sort/pagination remain in their original components.
+
+Authentication uses Phase 2 backend-owned HttpOnly cookies exclusively. Login, confirmed owner registration, both demo buttons, new/existing invitation onboarding, role redirects, restoration, refresh and logout are implemented. Pending-invite clients can authenticate and open their invitation before membership exists; acceptance remains backend-authorized. Session data is force-refreshed after identity-changing operations. Private cache data is cleared on identity changes/logout; other tabs clear and hide old content while revalidating their session. The original application has no password-reset, OAuth or email-confirmation callback screens to invent.
+
+Public /, /login and /signup HTML is prerendered from the same components, including original titles/descriptions. Public auth inputs remain disabled until React attaches handlers, preventing pre-initialization input loss. Private pages use an empty noindex app shell and fetch authenticated data at runtime. Hosting must use the documented public-file and SPA fallback rules; no production hosting configuration has been deployed.
+
+Implementation and baseline coverage checks pass. Verification includes all original 117 unit tests, 68 backend unit tests, frontend boundary tests, 42 REST integration tests and 35 existing DB/Auth/Storage integration tests. Migrated Chromium journeys cover registration, demos, owner/client workflows, tenant isolation, notification cache updates, private downloads, cookie lifecycle, multi-tab logout, no-script public content and delayed script readiness. Final counts/evidence are maintained in [verification.md](verification.md).
+
+Screenshot evidence covers all original 103 authenticated baseline captures at desktop/tablet/mobile, plus public/auth captures. All authenticated dimensions match. Raw pixel comparison preserves dates and fixture IDs: the old empty-state desktop/mobile captures contain loading skeletons, and workspace IDs/slugs and creation dates differ. These limitations are recorded; universal pixel or interaction parity is not claimed.
+
+Phase 4 should perform deterministic paired captures with the same fixture IDs/time, broaden interaction/error/loading/keyboard verification, compare all state variants and run additional browser engines. Live Arcjet/Sentry, production HTTPS/cookie/proxy topology, scheduler provisioning, remote CI and POSIX shutdown remain external verification gaps. Phase 5 retains responsibility for removal of Next files/dependencies only after comparison is accepted.

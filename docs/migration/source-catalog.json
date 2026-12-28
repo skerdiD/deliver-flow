@@ -14,8 +14,12 @@
     {
       "path": ".env.example",
       "sha256": "cce0671f76e103d4be104117a1f5d37a7c4fe779a269dbeab1632dbba882bb12",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "frontend/.env.example",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": ".github/workflows/ci.yml",
@@ -468,8 +472,12 @@
     {
       "path": "eslint.config.mjs",
       "sha256": "29c9a4307f084719e5ba16c47d0dcf023b1317f519364b903afa2304eba55f46",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "frontend/eslint.config.mjs",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "instrumentation-client.ts",
@@ -628,8 +636,12 @@
     {
       "path": "package.json",
       "sha256": "059988bbcccedb3fe845eaef92c7fee2e4e4a5bf93d063dffd18202a2b002416",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "frontend/package.json",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "playwright.config.ts",
@@ -652,92 +664,152 @@
     {
       "path": "public/deliverflow-logo-concept.png",
       "sha256": "c8d1e014a9156422b7371c6b921e47c7768fbb6c7ad381ea41230d77185a639d",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "public/deliverflow-logo-concept.png reused through Vite",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "public/deliverflow-logo.svg",
       "sha256": "aee92c0382050e819a891c0f6a98f3c260d560251f7dabf42ed1d36e91d36297",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "public/deliverflow-logo.svg reused through Vite",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "public/file.svg",
       "sha256": "2b67812c325c199a02536cdbeea0c593a72f707d323b72ee3e08dbab06753bd4",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "public/file.svg reused through Vite",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "public/globe.svg",
       "sha256": "b614b9bf183925957661ac851498fe1d8029fd43a62fbfed86f9e2624a57e7cf",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "public/globe.svg reused through Vite",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "public/next.svg",
       "sha256": "55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "public/next.svg reused through Vite",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "public/screenshots/client-feedback-light.png",
       "sha256": "ece87ed78acc0139c6ae59810ef50d364c1bda17dfb3b60ddc1c6725f607bee1",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "public/screenshots/client-feedback-light.png reused through Vite",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "public/screenshots/client-overview-dark.png",
       "sha256": "ce5d372ec401ea6de82a4c0be34ea5e8d0bcb7d48ddcf2ec94275d9b52975af4",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "public/screenshots/client-overview-dark.png reused through Vite",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "public/screenshots/client-project-detail-dark.png",
       "sha256": "f3dae96efe40a0d43f1a1e9219ed2566e451cb60c93de60806e7bf10474e1a67",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "public/screenshots/client-project-detail-dark.png reused through Vite",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "public/screenshots/owner-analytics-dark.png",
       "sha256": "6cfd5efceae516e30bc44a27806d23b969b54c44e02a33aac19c63cbbabed9e7",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "public/screenshots/owner-analytics-dark.png reused through Vite",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "public/screenshots/owner-dashboard-light.png",
       "sha256": "85d65968c892ec0014bbe204aea43039ea9f5e151d3bc29dbb8db113a1d3c297",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "public/screenshots/owner-dashboard-light.png reused through Vite",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "public/screenshots/owner-milestones-dark.png",
       "sha256": "37e1df8fd47dbb70947f386e161d1c675d523e90336d53a00e3b313e4c797d7a",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "public/screenshots/owner-milestones-dark.png reused through Vite",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "public/screenshots/owner-project-health-dark.png",
       "sha256": "8c704232b34ceb4ec24bdcba38ca14423288768611662d4ce4302890a54b4057",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "public/screenshots/owner-project-health-dark.png reused through Vite",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "public/screenshots/owner-projects-light.png",
       "sha256": "02e1936150c3bf42a76bf2011cb23ae3391b53d6075dbc53bb1a9c2fccc06748",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "public/screenshots/owner-projects-light.png reused through Vite",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "public/vercel.svg",
       "sha256": "f081337b2fee635b455b63275406a3e7f39d6a014e25ad90dab5a67e62a12ac4",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "public/vercel.svg reused through Vite",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "public/window.svg",
       "sha256": "644768c4aaeb4767bce293344eeb0c125fb804a94d801440424072202d85e3a1",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "public/window.svg reused through Vite",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "scripts/bootstrap-local-supabase.ts",
@@ -1184,7 +1256,7 @@
     {
       "path": "src/app/admin/analytics/error.tsx",
       "sha256": "2e5e390cb8cf8f3cd15e26c49a99e9c5254c203646a77b894557e6a3d278952c",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -1204,12 +1276,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/analytics/error.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/analytics/loading.tsx",
       "sha256": "7286e1868e6159f218f8e7c15b661509ca60f7e2edf61d09aa8aec45baa13023",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -1229,12 +1305,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/analytics/loading.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/analytics/page.tsx",
       "sha256": "dc8f54db71be41eeed474e6ab9ed2254e8d40ac7f7a79f685963c8de54ba8ba9",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -1270,12 +1350,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/analytics/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/approvals/page.tsx",
       "sha256": "4c7b6f94d9af8ba75d2a1f286f10824f85e8451023f43e112b9e7409f5d00ef5",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -1311,12 +1395,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/approvals/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/clients/[id]/edit/page.tsx",
       "sha256": "2f699631b9e78767d201e34c406ebf94189268bdd1a7c4f599b8a08eb42b2642",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -1372,12 +1460,16 @@
           "redirects": ["notFound()"]
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/clients/[id]/edit/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/clients/[id]/page.tsx",
       "sha256": "24b7e106ce5cee8086356afcf50c71ce539d1fc45d949cc408e9eafd7e641f1e",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -1428,12 +1520,16 @@
           "redirects": ["notFound()"]
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/clients/[id]/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/clients/new/page.tsx",
       "sha256": "a5bb83b2eeedcdb50e649a38b577dfb7ab277466cbca822ee64b629fbe36c2c3",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -1469,12 +1565,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/clients/new/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/clients/page.tsx",
       "sha256": "715f32896831e4fe041243c7aad5894dc14b50b694c13bcd3f644cfa14f196a9",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -1515,24 +1615,32 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/clients/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/dashboard/page.tsx",
       "sha256": "36e847604439be5f452668e95af03ccac7c011c3e53757809e0c54ad50f7539a",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
       "imports": [],
       "environmentKeys": [],
       "symbols": [],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/dashboard/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/feedback/page.tsx",
       "sha256": "9fbb7f5f7b9e3ff9061481124afed9ade7ffee578da1f569c7af6fc09d5139eb",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -1568,12 +1676,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/feedback/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/files/page.tsx",
       "sha256": "23421823bd328cee7d07df63b9f7aefe35c2b20be5b1687b33ba0970963031da",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -1609,12 +1721,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/files/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/layout.tsx",
       "sha256": "0a6305c58782473dee3793b9878b15076e0f04f7f6c58052049a0463a3763e6a",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -1669,12 +1785,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/layouts/protected-layout.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/loading.tsx",
       "sha256": "d678f4c7fef950d1d153193573d57b9bec7b949d3d98d88afcd4dcb9e8e730d8",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -1694,12 +1814,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/loading.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/milestones/page.tsx",
       "sha256": "8142a03fe34cfcf827d6e1194b5806c78eb6b480bdad85433fc4ca540b58f2ad",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -1735,12 +1859,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/milestones/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/notes/page.tsx",
       "sha256": "777fd0cf57fea0a14d6209f1d054d1b75d26b98916640d5dc44d6ec6a3cdbcbd",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -1776,12 +1904,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/notes/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/notifications/page.tsx",
       "sha256": "f751e92b86be7a9a19b407938e6cbdce1d60dec6c9e249251c47fefdc532bd93",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -1817,12 +1949,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/notifications/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/payments/page.tsx",
       "sha256": "92e0f60f9b0db148593c87f8a600208e27f384154cb9a359c00429fac3ca5b5d",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -1858,12 +1994,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/payments/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/projects/[id]/edit/page.tsx",
       "sha256": "91d744ea5966dea2db55ab671369051486fb7b90b6689e05bbba7d6bb4d40192",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -1920,12 +2060,16 @@
           "redirects": ["notFound()"]
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/projects/[id]/edit/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/projects/[id]/page.tsx",
       "sha256": "01b1ccd17adc0f71cf1c7bdb7a922645269346764732bd329ac03d28661f5bd2",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -1988,12 +2132,16 @@
           "redirects": ["notFound()"]
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/projects/[id]/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/projects/new/page.tsx",
       "sha256": "3a17afacc58e432ca46a77ed8c88dbc56101a91ee91ab989819e7fdb78b91e4f",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -2033,12 +2181,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/projects/new/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/projects/page.tsx",
       "sha256": "05c923a0964022281c446f06c4686016e5fa2c47e6da6d7c85cb0014b01e2247",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -2077,12 +2229,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/projects/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/settings/page.tsx",
       "sha256": "19fb24e451244716fb444640a139a8af059285d86f0410f1b47a199662e058ed",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -2118,12 +2274,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/settings/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/settings/team/page.tsx",
       "sha256": "71a68e52431355164fb3fa7973d501a7f30ddd84f2666236f8866856063d6e60",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -2159,12 +2319,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/settings/team/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/settings/workspace/page.tsx",
       "sha256": "089a08c32c0003c207de3e6cf619077dfc7104da8ebce9606f47b03cda3555cf",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -2200,12 +2364,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/settings/workspace/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/admin/tasks/page.tsx",
       "sha256": "8ea56e3ad57cce737ddf6fb209ec38269ee0a27bf0c47c14e36c1a7bf98b4604",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -2236,7 +2404,11 @@
           "redirects": ["redirect(\"/admin/milestones\")"]
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/routes/router.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/api/admin/files/[fileId]/download/route.ts",
@@ -2605,7 +2777,7 @@
     {
       "path": "src/app/client/approvals/page.tsx",
       "sha256": "991e8421f2803b0d46c64f88c25a52545cfd5f9f06890712d350c3f8cc5549ff",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -2653,12 +2825,16 @@
           ]
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/client/approvals/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/client/dashboard/page.tsx",
       "sha256": "edd5c793f3c26253e6e4c0af762147e382cb8a7b2e81e97f8d87c1f22db237b4",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -2700,12 +2876,16 @@
           ]
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/routes/router.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/client/feedback/[id]/page.tsx",
       "sha256": "aae2894cc112854b0d7e960f1d035f87040d44993ebbb1b79bded284a8d2f84c",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -2738,12 +2918,16 @@
           ]
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/routes/router.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/client/feedback/page.tsx",
       "sha256": "7a11e58b29e32151d735073c3731c848b57ef6b129c1eddc1ae278311c355aea",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -2791,12 +2975,16 @@
           ]
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/client/feedback/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/client/files/[id]/page.tsx",
       "sha256": "6d45ee5f1d5963af8582ffa2ac67819d42dba7d4b44500ccb06f8123a3519d76",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -2829,12 +3017,16 @@
           ]
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/routes/router.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/client/files/page.tsx",
       "sha256": "3a7b6917ac3d2619203292e79c6c14cdad0161fc3258a8b66d4eba45d3d54799",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -2886,12 +3078,16 @@
           ]
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/client/files/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/client/layout.tsx",
       "sha256": "ff1b8e8be1b342ea2e3b2e539450236eb22e6f6df6889eafd496d215d1f9e722",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -2946,12 +3142,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/layouts/protected-layout.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/client/loading.tsx",
       "sha256": "78c78337aa3823056a1af13a84bb5cae00af3c362e1c753fd82e157aaa1fd3f6",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -2971,12 +3171,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/client/loading.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/client/notifications/page.tsx",
       "sha256": "fb6750da504d9ef6dcbaee9b17b7b3d37c5a52bd700fc43abfb2acbfccc184d8",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -3012,12 +3216,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/client/notifications/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/client/overview/page.tsx",
       "sha256": "83421217f077bd93f13e00fbbe8a04c96b643053e9760e8715398e0525b3e0d2",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -3074,12 +3282,16 @@
           "redirects": ["redirect(\"/client/overview\")"]
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/client/overview/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/client/payments/[id]/page.tsx",
       "sha256": "aa3748192e5dc232a1c59992afff26d7618708c1e268462d7f63a5f43227b554",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -3112,12 +3324,16 @@
           ]
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/routes/router.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/client/payments/page.tsx",
       "sha256": "a729764f3cfb0033936ae5bf7bf8f42a7f6ad201472a9d5a579b1682e89b7dc0",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -3169,12 +3385,16 @@
           ]
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/client/payments/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/client/project/[id]/page.tsx",
       "sha256": "a99c8aad94ccd8c35e72c0d33e659980bac67fe1e5eab0ad1573a5ccb97934ee",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -3207,12 +3427,16 @@
           ]
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/routes/router.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/client/project/page.tsx",
       "sha256": "06b5e330966c77df3184ee8fd2b366d332101e8519e6bca177ce5e37715a8098",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -3264,12 +3488,16 @@
           ]
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/client/project/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/client/settings/page.tsx",
       "sha256": "6d8fae44fce864c50a2127e8a41e894c7326b987dee51c470b888fe89572f96f",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -3305,12 +3533,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/client/settings/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/error.tsx",
       "sha256": "70d6286dfb9f336e2e144d23f4c80e28ad1cb4a569e0c0efe46fcdda88d2275a",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -3341,18 +3573,26 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/routes/root.tsx; frontend/src/components/error-view.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/favicon.ico",
       "sha256": "2b8ad2d33455a8f736fc3a8ebf8f0bdea8848ad4c0db48a2833bd0f9cd775932",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "src/app/favicon.ico reused through Vite",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/global-error.tsx",
       "sha256": "bde85179710d2525c05dc531a1cfd1b141f9596650d505b5a58a207e519a2b1d",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -3383,18 +3623,26 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/routes/root.tsx; frontend/src/components/error-view.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/globals.css",
       "sha256": "77498fab0257a82565b7d90051c5adf7f3d869060af5703819ae49fbed2065c0",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "frontend/src/styles/globals.css",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/invite/[token]/page.tsx",
       "sha256": "4000fe28a9581635b5b1bed8721889530ff8d0f43a7b2e333500762f3e6c568b",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -3457,12 +3705,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/invite/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/layout.tsx",
       "sha256": "c4969559512dd7c2d97969856e0567c9636454f1800fbb5bc7d5ea339a4da335",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -3504,12 +3756,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/main.tsx; frontend/src/routes/root.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/login/login-form.tsx",
       "sha256": "0c9a6f1cded47948eb567b95d11de6ebcf2f51c5334742124b914e07af78068b",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -3591,12 +3847,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/login/login-form.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/login/page.tsx",
       "sha256": "160d710e51865afb8d6103fd7dfe1f4e59a5499e8aa1da68939cd7359aef91d8",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -3632,12 +3892,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/login/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/page.tsx",
       "sha256": "a5afd1197d9656a13b086aeefc3c16b34a6f3a9274d34a65487acb946932c39d",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -3680,12 +3944,16 @@
           ]
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/home.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/signup/loading.tsx",
       "sha256": "4f846d05745a567e1c25a845f6f0358df4522ce4e2892a26c8fc8986a693ff62",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -3705,12 +3973,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/signup/loading.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/signup/page.tsx",
       "sha256": "9fafc168060516d89495939d4af67792b17c53238b9fbf11bfa72bc9ed2306f5",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -3746,12 +4018,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/signup/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/app/signup/signup-form.tsx",
       "sha256": "b00cbb91be8ab8dafb2d39004bdebedb7ef44a549856827279fbbf5decebdcda",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -3800,12 +4076,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/signup/signup-form.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/auth/auth-shell.tsx",
       "sha256": "e3ce2424242300cbd36ef44e9f1ec633db4da939e0bf12a171d389b668a31a4e",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -3836,12 +4116,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/auth/auth-shell.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/auth/logout-button.tsx",
       "sha256": "668a3687801a347f2b2dde0c4b823d7652a06954caa2a3bbc3ea38a477cb7bb2",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -3861,12 +4145,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/auth/logout-button.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/layouts/admin-dashboard-layout.tsx",
       "sha256": "026c9f8952753b09f8106acdec1ddb4edc30155c3e461635dc10c0118ad4fb87",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -3915,12 +4203,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/layouts/admin-dashboard-layout.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/layouts/admin-quick-actions.tsx",
       "sha256": "20910acf1ca9298ab802b8859fd25a1db339343950b48ca1252427c1e5551b12",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -4105,12 +4397,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/layouts/admin-quick-actions.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/layouts/admin-sidebar.tsx",
       "sha256": "80166a7b8a8dadbb6b3320a20f2f103139c053cb6c5086868093b5808fe029d5",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -4133,12 +4429,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/layouts/admin-sidebar.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/layouts/app-topbar.tsx",
       "sha256": "2f26ffff7990dbcec2644f1b9359dec2dd0b9d2e8a583029f58cb8289a0aec34",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -4178,12 +4478,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/layouts/app-topbar.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/layouts/client-portal-layout.tsx",
       "sha256": "10f3772fc55ed5a03536c5246c4da51df628e58c8cd17ec402ee5d312c8076ba",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -4220,12 +4524,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/layouts/client-portal-layout.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/layouts/client-project-controls.tsx",
       "sha256": "7fbb147d137740dd5ad4b4ec513b08340f6af459a1e1b6cf3e45004f09a3fd71",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -4368,12 +4676,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/layouts/client-project-controls.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/layouts/client-sidebar.tsx",
       "sha256": "ced781496f9a3ab22a133863aa2a7f9aac0d6f716f7fa09a5dca54703e341149",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -4397,12 +4709,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/layouts/client-sidebar.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/layouts/dashboard-shell.tsx",
       "sha256": "8c7aa9b5f34e64d86e2c60f347c4ea39ecf77cd9e0dc7c718a1b49f846effcb2",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -4433,12 +4749,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/layouts/dashboard-shell.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/layouts/dashboard-sidebar.tsx",
       "sha256": "0e60d442bdecf0bc3da1384cc4813d792272e806369a9f7db358d10cd44b42f2",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -4511,7 +4831,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/layouts/dashboard-sidebar.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/layouts/index.ts",
@@ -4528,7 +4852,7 @@
     {
       "path": "src/components/layouts/mobile-sidebar.tsx",
       "sha256": "63620c7656463c271d00ebc8a5d7f5a9f8527530bec88e62c92e62757629ddfe",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -4591,12 +4915,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/layouts/mobile-sidebar.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/shared/action-card.tsx",
       "sha256": "f1c93c907bb1b611280debc04305dcaf19a988b3fa873e760d7a7af595601414",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -4632,12 +4960,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/shared/action-card.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/shared/brand-logo.tsx",
       "sha256": "b7967c61f0f0d9e1abc96bbd2ea4a1ea1f31362defdef678ae9172e947ca5544",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -4668,12 +5000,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/shared/brand-logo.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/shared/empty-state.tsx",
       "sha256": "b06fb1bc1c90bdf8b2ac04bb84ddca92cc72bad72e7e50684bfb7930741b11a1",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -4704,12 +5040,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/shared/empty-state.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/shared/form-status.tsx",
       "sha256": "758468fe5fc8f33be0de8d83371f0f6e4396784afbc5dcf878c33e44503dd68d",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -4740,7 +5080,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/shared/form-status.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/shared/index.ts",
@@ -4757,7 +5101,7 @@
     {
       "path": "src/components/shared/loading-skeleton.tsx",
       "sha256": "018700483566db5c1562d5ef126c846817207a43daa50992fd8f533157f1979d",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -4788,12 +5132,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/shared/loading-skeleton.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/shared/metric-card.tsx",
       "sha256": "a3c31a9e6c8f837049c3cbf375a1c1a4170b5264fc9e2d8bc8f628dada405387",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -4824,12 +5172,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/shared/metric-card.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/shared/mobile-record.tsx",
       "sha256": "5a44c2bff04eda3fd718d9a8a18f3f4b942f17ebb0c11d3f1e9845f63e2117b1",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -4929,12 +5281,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/shared/mobile-record.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/shared/page-header.tsx",
       "sha256": "0d36bb55ad1509a80c4c7f9c85cca5eeef43597c8e5ca09f3add19957170f384",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -4965,12 +5321,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/shared/page-header.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/shared/progress-card.tsx",
       "sha256": "f2047724f08ccaae2f3fdec2a3eb995903768edef800f54be7304add40ca9e31",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -5006,12 +5366,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/shared/progress-card.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/shared/record-cell.tsx",
       "sha256": "d054a78735c4cb94dcdbb19e2bf14e21bae24d56199aad26fa854b539cfd564f",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -5088,12 +5452,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/shared/record-cell.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/shared/record-list.tsx",
       "sha256": "d60ddb6afe027332598dc4a2c8617a96a63e698b3339e0711b598d1e6eae9833",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -5262,12 +5630,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/shared/record-list.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/shared/status-badge.tsx",
       "sha256": "ad17b0b4ced60fd289c767ca01554127311e08b1e03642471efef27ebe028cb1",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -5320,12 +5692,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/shared/status-badge.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/theme/dashboard-theme.tsx",
       "sha256": "1af0668923740706270a4d68783c85f3ab6dc6c9f51d259b1dbbf2df94ea8a9a",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -5345,12 +5721,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/theme/dashboard-theme.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/theme/theme-provider.tsx",
       "sha256": "57e6c7d07a8947f7027f67c0d49fa2e5e642051652ea7d7a7eb3b46dee7a5287",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -5370,12 +5750,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/theme/theme-provider.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/theme/theme-toggle.tsx",
       "sha256": "b4ab93ca9abcd5bde9d08ff2acaa4997c01344531b22b2a6e29abe8c29ad7aa2",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -5413,12 +5797,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/theme/theme-toggle.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/theme/use-document-theme.ts",
       "sha256": "dcefe55bcc06b507bc7dadfee0295842a0f06e80291cc1f6c26f21b944b21f59",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -5462,12 +5850,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/theme/use-document-theme.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/ui/alert.tsx",
       "sha256": "81405a1d6af0f3c526a7527d88c09524203ed92d32375dee857d702b5f8b2612",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -5510,12 +5902,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/ui/alert.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/ui/avatar.tsx",
       "sha256": "a8fca2b19aaa8759ae362f9b7aa7095eca53bd3791dd71414d7d0ba0e042f195",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -5595,12 +5991,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/ui/avatar.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/ui/badge.tsx",
       "sha256": "029e80e31b632923ff3f45bb4fc9cc5b275d20c7bb5bb383706ca37636776095",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -5636,12 +6036,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/ui/badge.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/ui/button.tsx",
       "sha256": "58738b2b90b42b8898f68c0f3aef21be2a3694c918033fa79200ea8fb7c7386c",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -5716,12 +6120,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/ui/button.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/ui/card.tsx",
       "sha256": "a2e4ff3554705e592747b1224a727d4a471748dc8f71e25ee774a943d25ef305",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -5801,12 +6209,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/ui/card.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/ui/dialog.tsx",
       "sha256": "d4110810f470368e8084f2e4c446930bd6664e5292d02752997129f817d81e1e",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -5940,12 +6352,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/ui/dialog.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/ui/dropdown-menu.tsx",
       "sha256": "5ce39a69d5269547f531f43e488a2159bb828d317a4680b7c616cdfe308c58cd",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -6133,12 +6549,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/ui/dropdown-menu.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/ui/form.tsx",
       "sha256": "533accbaea6f684bf485684053315b61edecae363e8cc0762679cba2a5561ab0",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -6278,12 +6698,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/ui/form.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/ui/input.tsx",
       "sha256": "e3b03047e64c5b2f99f329761758abd6275073d3d546e828c21001f208ebb903",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -6302,12 +6726,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/ui/input.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/ui/label.tsx",
       "sha256": "9bccaba2b938c3aeefced53abb9db02ee92277501c466215a012658dd0a570f0",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -6327,12 +6755,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/ui/label.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/ui/progress.tsx",
       "sha256": "a513ca826ce7b31959832b76da68c1731880275b53362db263f92c17621edde5",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -6352,12 +6784,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/ui/progress.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/ui/select.tsx",
       "sha256": "dfd4ef68e285fab682c853b6509c578bc6ae22bb13ee4e4ba4d51ab724a61025",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -6485,12 +6921,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/ui/select.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/ui/separator.tsx",
       "sha256": "033a398c4e515bd31184cfac4a818459e598b996a149fe5754dfc9937c6485ae",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -6510,12 +6950,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/ui/separator.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/ui/sheet.tsx",
       "sha256": "05f8d4ae2abbe056c04e10084fc567f231fb5a050e6094e6e8e8a526b2c70426",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -6649,12 +7093,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/ui/sheet.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/ui/skeleton.tsx",
       "sha256": "485c6867daf193a560bc4a0c5f8eea424cb823b7eddff0e6f7768ffe79eb552b",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -6674,12 +7122,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/ui/skeleton.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/ui/sonner.tsx",
       "sha256": "e5a4353ae37d33324fb0be0970fbefb7178c01d73fc7b010c3efcb6db80758e3",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -6698,12 +7150,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/ui/sonner.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/ui/table.tsx",
       "sha256": "886cc57f0cee20b0adb090ddbd0aff259be9ce2944b21bf8029a35ed8bf07543",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -6807,12 +7263,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/ui/table.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/ui/tabs.tsx",
       "sha256": "25c9ca0f26a77edd38f083a8dd9f6debfe08ab18446e8bdc4ff5208fef243036",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -6884,12 +7344,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/ui/tabs.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/ui/textarea.tsx",
       "sha256": "ca09c1adbd8b6c9773c2e7ced7ebc618b58889cff7a61d53dc84792ff0c08449",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -6909,12 +7373,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/ui/textarea.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/components/ui/tooltip.tsx",
       "sha256": "8dceacf7b41c598355a900654f8b041a0fb9795832146d85e03a37e951ebbc17",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -6970,12 +7438,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/components/ui/tooltip.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/config/navigation.ts",
       "sha256": "f4849da087f8ae53e8f1e96e7dcd1c08423ff59a6c53c25f454b833cd6831b45",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -7005,7 +7477,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/config/navigation.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/config/routes.ts",
@@ -7031,12 +7507,16 @@
       ],
       "testCases": [],
       "target": "shared/src/domain/config/routes.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/config/routes.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/config/site.ts",
       "sha256": "302be412db258491e65a81ebb9af2f6b552b23cd8e0e6964642c5761f4475f62",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -7055,7 +7535,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/config/site.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/db/index.ts",
@@ -8929,7 +9413,11 @@
       ],
       "testCases": [],
       "target": "backend/src/services/admin/analytics/analytics-calculations.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/admin/analytics/analytics-calculations.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/analytics/analytics-data.ts",
@@ -9082,7 +9570,7 @@
     {
       "path": "src/features/admin/analytics/analytics-metrics.tsx",
       "sha256": "133465d5670c44bd91541e450271d3e853bbadd747b0e2fd328bd4d125b35cbb",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -9131,12 +9619,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/analytics/analytics-metrics.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/analytics/analytics-page.tsx",
       "sha256": "31876d0bbaacc08ea72e2943fddb2cfbd6f922b48b8d10889b11ba6aed7152dc",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -9166,12 +9658,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/analytics/analytics-page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/analytics/analytics-range-filter.tsx",
       "sha256": "593be1d63dd4065adb64e860ab048c26eefb963707b347aeac9dd03e4d963c56",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -9218,12 +9714,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/analytics/analytics-range-filter.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/analytics/client-activity-table.tsx",
       "sha256": "b6681581053d0f34b7a72b42e7cf0b522b5106e5ccbf72eb789d723e581ed33b",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -9259,12 +9759,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/analytics/client-activity-table.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/analytics/delivery-activity-chart.tsx",
       "sha256": "e4ae8803e5417ee0036becf3f4a7e05f1753052b3d2e8907eb3c30b5de8d6f94",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -9289,12 +9793,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/analytics/delivery-activity-chart.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/analytics/payment-status-breakdown.tsx",
       "sha256": "7ae13608b8de7baaa4e128baa2d76a9ef8e3a2e670c4b514a4d5a753d6625c34",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -9333,12 +9841,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/analytics/payment-status-breakdown.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/analytics/project-health-table.tsx",
       "sha256": "e4b64bbfe7f8b7a219e665e194e6aa069de55d3b4840e3e8544dcdafcdf9d837",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -9400,12 +9912,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/analytics/project-health-table.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/analytics/revenue-overview-chart.tsx",
       "sha256": "bb814b918feef4869dfda10b3fd9b6fecd94c7422574c0dfe1b5d42541bd9214",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -9450,7 +9966,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/analytics/revenue-overview-chart.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/analytics/types.ts",
@@ -9542,7 +10062,11 @@
       ],
       "testCases": [],
       "target": "shared/src/domain/features/admin/analytics/types.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/admin/analytics/types.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/clients/actions.ts",
@@ -9666,12 +10190,16 @@
       ],
       "testCases": [],
       "target": "backend/src/services/admin/clients/mutations.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/admin/clients/actions.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/clients/client-detail-card.tsx",
       "sha256": "05f053907ca5eef8418721316c9d061272c57cba687de1907b7e96ba286b81d5",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -9707,12 +10235,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/clients/client-detail-card.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/clients/client-form.tsx",
       "sha256": "047c9b39fd8c183ec73131ba209650e61a41b31ac8f9722a20e2189a0dd4a907",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -9769,12 +10301,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/clients/client-form.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/clients/client-invite-panel.tsx",
       "sha256": "e7fd82180d2c31ed7b5e62aba72c6d2f848e054e9e54066f284513dad446e365",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -9866,12 +10402,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/clients/client-invite-panel.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/clients/client-projects-table.tsx",
       "sha256": "4c3d76cc9e7bdf8b1c98413646f30502c0cf8120c206fe52f00e0642f9277ebd",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -9943,12 +10483,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/clients/client-projects-table.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/clients/client-status-badge.tsx",
       "sha256": "78bac5808b2abccaaef29e8085abc8406546ebd363d85afec77b25f27fc811aa",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -9982,7 +10526,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/clients/client-status-badge.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/clients/client-validation.test.ts",
@@ -10068,7 +10616,11 @@
       ],
       "testCases": [],
       "target": "shared/src/domain/features/admin/clients/client-validation.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/admin/clients/client-validation.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/clients/clients-data.ts",
@@ -10359,7 +10911,7 @@
     {
       "path": "src/features/admin/clients/clients-table.tsx",
       "sha256": "58de9a5b23e4f9215e34c436a9d7e74f2377d579acebc259ed3568d62d58df38",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -10469,7 +11021,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/clients/clients-table.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/clients/invite-actions.ts",
@@ -10519,7 +11075,11 @@
       ],
       "testCases": [],
       "target": "backend/src/services/admin/clients/invite-mutations.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/admin/clients/invite-actions.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/clients/invite-data.ts",
@@ -10680,7 +11240,11 @@
       ],
       "testCases": [],
       "target": "backend/src/services/admin/clients/invite-data.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/admin/clients/invite-data.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/clients/invite-validation.ts",
@@ -10717,7 +11281,11 @@
       ],
       "testCases": [],
       "target": "shared/src/domain/features/admin/clients/invite-validation.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/admin/clients/invite-validation.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/clients/types.ts",
@@ -10776,12 +11344,16 @@
       ],
       "testCases": [],
       "target": "shared/src/domain/features/admin/clients/types.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/admin/clients/types.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/dashboard/activity-timeline.tsx",
       "sha256": "53648a99792f4884a350d9182e2e29e2220a9d4da8b2301840527cb4d735397a",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -10849,7 +11421,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/dashboard/activity-timeline.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/dashboard/admin-dashboard-data.ts",
@@ -11153,7 +11729,7 @@
     {
       "path": "src/features/admin/dashboard/admin-dashboard-stats.tsx",
       "sha256": "cde7fc88a481b19d13a7c2e841040ddc21402fec07e73d142c0c1cf4d70967a1",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -11187,12 +11763,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/dashboard/admin-dashboard-stats.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/dashboard/dashboard-quick-actions.tsx",
       "sha256": "272270ceddbe15f9b97efedf288c2932e34fa9d33564703d0846dc93bb8df9a3",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -11228,12 +11808,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/dashboard/dashboard-quick-actions.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/dashboard/needs-attention-panel.tsx",
       "sha256": "68aa2d7510f1d90a51c77e77e0f6b236293cbba724a2e38c772f5613e94074d7",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -11283,12 +11867,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/dashboard/needs-attention-panel.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/dashboard/page.tsx",
       "sha256": "7cbea1973445b1f31e7e2fd43016f85ff6af1842784f9c1f2f18304d21339df0",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -11334,12 +11922,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/pages/admin/dashboard/page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/dashboard/payment-summary-card.tsx",
       "sha256": "7c3e6a37c91a05839365e49535298a2d0a4a05bd039adb3762779322cc8404a9",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -11409,12 +12001,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/dashboard/payment-summary-card.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/dashboard/project-progress-overview.tsx",
       "sha256": "d1248843705220294e440ebbebd72a6ad71a8b5213ea5027eafb373348869ec9",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -11480,12 +12076,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/dashboard/project-progress-overview.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/dashboard/recent-feedback-panel.tsx",
       "sha256": "225022c9dbba1e195c99b34c29fa18a498bd7376b93d3b18148d6c5238707a0c",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -11553,7 +12153,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/dashboard/recent-feedback-panel.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/dashboard/types.ts",
@@ -11733,7 +12337,11 @@
       ],
       "testCases": [],
       "target": "shared/src/domain/features/admin/dashboard/types.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/admin/dashboard/types.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/notes/actions.ts",
@@ -11832,12 +12440,16 @@
       ],
       "testCases": [],
       "target": "backend/src/services/admin/notes/mutations.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/admin/notes/actions.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/notes/admin-notes-page.tsx",
       "sha256": "c0c2a5f2af913f8f71eac099b934d1d524d651414c48352ea21f257e40ec3969",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -11905,7 +12517,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/notes/admin-notes-page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/notes/notes-data.ts",
@@ -11999,7 +12615,11 @@
       ],
       "testCases": [],
       "target": "shared/src/domain/features/admin/notes/types.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/admin/notes/types.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/operations/actions.ts",
@@ -12668,12 +13288,16 @@
       ],
       "testCases": [],
       "target": "backend/src/services/admin/operations/mutations.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/admin/operations/actions.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/operations/admin-approvals-page.tsx",
       "sha256": "768a78ef3f105f9ca208637aa2424b4428187f809766e588928e8d28643c766e",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -12733,12 +13357,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/operations/admin-approvals-page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/operations/admin-feedback-page.tsx",
       "sha256": "067ae41a6c703262efb9af2e945839f65f3d5f8a8e1b9edee97bd8112c2b57a9",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -12816,12 +13444,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/operations/admin-feedback-page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/operations/admin-files-page.tsx",
       "sha256": "a6da9a0ef08bcddbc97d1f7f19f0cce6e7c0c8985bf380eaba64b4b674c67276",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -12883,12 +13515,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/operations/admin-files-page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/operations/admin-milestones-page.tsx",
       "sha256": "3c76ed17b56d18e89c3016cfd3ffe37581231a8f2d7f0e728626e7063912ce0d",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -12976,7 +13612,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/operations/admin-milestones-page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/operations/admin-operations-data.ts",
@@ -13265,7 +13905,7 @@
     {
       "path": "src/features/admin/operations/admin-payments-page.tsx",
       "sha256": "7d7f6dad9ce0bcdc83e130df30d8bb534c128bc99df2bfcf79ed5dceb48bf365",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -13343,12 +13983,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/operations/admin-payments-page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/operations/admin-settings-page.tsx",
       "sha256": "20cbf874fd32c8ca64e3b110d6403f7b3a5b7534278d5d7da175717eadf3d385",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -13421,12 +14065,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/operations/admin-settings-page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/operations/admin-tasks-page.tsx",
       "sha256": "237f3ee3f7b1f1ab06a0b54d4f54c803f0c63e5ce9b05404cdfff54537d2740c",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -13536,7 +14184,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/operations/admin-tasks-page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/operations/payment-summary.test.ts",
@@ -13553,7 +14205,7 @@
     {
       "path": "src/features/admin/operations/record-actions.tsx",
       "sha256": "a2a9883cb5fead1a998430abc01e0da25d63fa78d164506a33d843d4da363141",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -13802,7 +14454,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/operations/record-actions.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/operations/types.ts",
@@ -14201,7 +14857,11 @@
       ],
       "testCases": [],
       "target": "shared/src/domain/features/admin/operations/types.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/admin/operations/types.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/projects/actions.ts",
@@ -14751,12 +15411,16 @@
       ],
       "testCases": [],
       "target": "backend/src/services/admin/projects/mutations.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/admin/projects/actions.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/projects/approval-status-card.tsx",
       "sha256": "2af644ece61df26b53e018fda706c6241b21be2337f8bde4e993c7c1f3142582",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -14828,12 +15492,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/projects/approval-status-card.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/projects/payment-status-badge.tsx",
       "sha256": "5586c39857c3eea5cd50bd36ce28898e49438bd011b78fcf58c4d30d25ccfda0",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -14867,12 +15535,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/projects/payment-status-badge.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/projects/project-activity-timeline.tsx",
       "sha256": "1e6fe919037637905397c0f764affbea0f698aed118faf5bdf74569a8089c80b",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -14966,12 +15638,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/projects/project-activity-timeline.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/projects/project-delivery-overview.tsx",
       "sha256": "781b4ea021d61647a67ee5d8521089153b671e3b78bef31ddda07ff37cb2ceb1",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -15030,12 +15706,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/projects/project-delivery-overview.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/projects/project-detail-header.tsx",
       "sha256": "ab97fbc79ce626d8ae0227e7ac84a783656a8497ed3d5b0f745f6a9729873b98",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -15072,12 +15752,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/projects/project-detail-header.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/projects/project-feedback-preview.tsx",
       "sha256": "c4c7b1cc0c3f32b079c9a5ffc11da50722ea3fc36b63fe2d3a16e1c45364dfcf",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -15116,12 +15800,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/projects/project-feedback-preview.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/projects/project-files-card.tsx",
       "sha256": "f347c9fc3f69ea527906a32f23a05f376bcd59d2c05f24dc3b233b916d092922",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -15206,12 +15894,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/projects/project-files-card.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/projects/project-form.tsx",
       "sha256": "13b2e55528581f1a69820ec89606baf7000b037160a2ab1245c1bebfbbb73bb3",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -15296,12 +15988,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/projects/project-form.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/projects/project-milestones-card.tsx",
       "sha256": "fc2361f528829f583f787df5a99c1b5fd0e536fd18f75bb5651d296d07b9c825",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -15394,12 +16090,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/projects/project-milestones-card.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/projects/project-payments-card.tsx",
       "sha256": "7ceb7db44403b69161966bc83177f6368e9dceb3a8a0b4c738f657a828186dd6",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -15490,12 +16190,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/projects/project-payments-card.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/projects/project-progress-control.tsx",
       "sha256": "df33c2b48587388bf5553cbf6ac61fd81adf1a54bd4910ffe14594d1073323e5",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -15569,12 +16273,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/projects/project-progress-control.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/projects/project-status-badge.tsx",
       "sha256": "321e13a1eed8586fa7e8c0a1f3eb9be592f809ec68610dc8abc249e7accd0cac",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -15608,12 +16316,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/projects/project-status-badge.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/projects/project-tasks-card.tsx",
       "sha256": "60add3af829b455acd62ea9c94a7d9095dd6a6ecc129b159d5c1efe5d1e3ae51",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -15707,12 +16419,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/projects/project-tasks-card.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/projects/project-updates-card.tsx",
       "sha256": "db6eab723df264e2289e9b1936fced6a3756ef988e740c30afb42223be2ee4a2",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -15778,7 +16494,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/projects/project-updates-card.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/projects/project-validation.test.ts",
@@ -16020,7 +16740,11 @@
       ],
       "testCases": [],
       "target": "shared/src/domain/features/admin/projects/project-validation.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/admin/projects/project-validation.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/projects/projects-data.ts",
@@ -16607,7 +17331,7 @@
     {
       "path": "src/features/admin/projects/projects-table.tsx",
       "sha256": "2a0ba9d669c9a1029f32980288755d0e9f63fd6c46fdac7b7491207511a37f28",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -16718,7 +17442,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/projects/projects-table.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/projects/types.ts",
@@ -16909,12 +17637,16 @@
       ],
       "testCases": [],
       "target": "shared/src/domain/features/admin/projects/types.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/admin/projects/types.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/settings/team-settings-page.tsx",
       "sha256": "91e7b3ea2120d64d89774bb8dd3efbeccbd48d7978019175997bd9686f426195",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -16963,12 +17695,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/settings/team-settings-page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/admin/settings/workspace-settings-page.tsx",
       "sha256": "19c13b0b50694aad9fedca1b2c1ee08d0985ff4564020ad75ec5ea0ebf44f165",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -17032,7 +17768,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/admin/settings/workspace-settings-page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/auth/actions.ts",
@@ -17181,7 +17921,11 @@
       ],
       "testCases": [],
       "target": "backend/src/services/auth/session.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/auth/actions.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/auth/auth-validation.test.ts",
@@ -17255,7 +17999,11 @@
       ],
       "testCases": [],
       "target": "shared/src/domain/features/auth/auth-validation.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/auth/auth-validation.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/client/portal/actions.ts",
@@ -17355,12 +18103,16 @@
       ],
       "testCases": [],
       "target": "backend/src/services/client/portal/mutations.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/client/portal/actions.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/client/portal/approval-actions-card.tsx",
       "sha256": "5c7f6387d849798fce9c3970c6ea5785e2a48609014066ce35da7ae0e3330e5c",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -17440,12 +18192,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/client/portal/approval-actions-card.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/client/portal/client-activity-card.tsx",
       "sha256": "b7ddb9431e9756c03f80b17479d546c8d9708f44e5209334c1fdb3b7f4500a70",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -17499,12 +18255,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/client/portal/client-activity-card.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/client/portal/client-dashboard-project-card.tsx",
       "sha256": "3fd1adaa1f005bd9e9ca78db5a020924da4e4a71bed033a0b83226f4df19e05e",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -17551,12 +18311,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/client/portal/client-dashboard-project-card.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/client/portal/client-files-grid.tsx",
       "sha256": "7515324d7be86dea170c9376914f74d102b28bd54aaa4b791c7bbb3820d40ac1",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -17610,12 +18374,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/client/portal/client-files-grid.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/client/portal/client-overview.tsx",
       "sha256": "518c0d0ad43bf93c298e2fc553cdaf83478701bb59dd3305ac7df8a65c7a5a7d",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -17762,12 +18530,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/client/portal/client-overview.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/client/portal/client-payment-summary.tsx",
       "sha256": "51d755576794959a00a48b75e8ca98f4bcee59523991bfdc9e05cbca007db876",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -17810,12 +18582,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/client/portal/client-payment-summary.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/client/portal/client-project-detail-view.tsx",
       "sha256": "bd70411d5d9ac4db138c6359b281377b775831b977e8289e1b59a17bbf414f7c",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -17855,12 +18631,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/client/portal/client-project-detail-view.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/client/portal/client-project-overview.tsx",
       "sha256": "57bd9d4fed05a73dbdbf2d9d30c2bea57081047753ba056b4e1657527e77571f",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -17920,12 +18700,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/client/portal/client-project-overview.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/client/portal/client-project-previews.tsx",
       "sha256": "5c0d6b614299ae55611662c90aaef10b2261bed09628ba56b7314a369e2bad57",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -17992,12 +18776,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/client/portal/client-project-previews.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/client/portal/client-project-status-badge.tsx",
       "sha256": "b1cf014de232ebeadc2cbfd56be76fbdd624f014d8aeca8891f9a5e0613d60b8",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -18068,12 +18856,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/client/portal/client-project-status-badge.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/client/portal/client-settings-page.tsx",
       "sha256": "a7d99f48937e415d3ca6d812c10e7f3144183f029b745732705956a7fad8f0f4",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -18120,12 +18912,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/client/portal/client-settings-page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/client/portal/client-tasks-card.tsx",
       "sha256": "cc708d473b51077ee45b9f6e67b1d97a188ee6b295e39ba42f6a27e9427c6f37",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -18179,12 +18975,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/client/portal/client-tasks-card.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/client/portal/client-timeline-card.tsx",
       "sha256": "001b7b44703b501d49ab33827c905eb79acec76e9efd8d1573d3fc5abeedd17a",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -18222,12 +19022,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/client/portal/client-timeline-card.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/client/portal/client-updates-card.tsx",
       "sha256": "c74bfb91476db9b9f1ac545498e30ad636fb1a85904e7a57c88bf4733fcfc730",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -18264,12 +19068,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/client/portal/client-updates-card.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/client/portal/feedback-form.tsx",
       "sha256": "730f429d74b9ee8ea503c9104cf0bfc2b9e36d9b8092e050ebc19f820789fb10",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -18359,7 +19167,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/client/portal/feedback-form.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/client/portal/portal-data-access.test.ts",
@@ -19264,7 +20076,11 @@
       ],
       "testCases": [],
       "target": "backend/src/services/client/portal/portal-data.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/client/portal/portal-data.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/client/portal/portal-validation.test.ts",
@@ -19399,7 +20215,11 @@
       ],
       "testCases": [],
       "target": "shared/src/domain/features/client/portal/portal-validation.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/client/portal/portal-validation.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/client/portal/types.ts",
@@ -19579,12 +20399,16 @@
       ],
       "testCases": [],
       "target": "shared/src/domain/features/client/portal/types.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/client/portal/types.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/invitations/accept-invite-card.tsx",
       "sha256": "62344ba37e04c3a511bcbedad0cf169bdd19593dbe9bde66f49dac053ee27191",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -19646,7 +20470,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/invitations/accept-invite-card.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/invitations/actions.test.ts",
@@ -19800,7 +20628,11 @@
       ],
       "testCases": [],
       "target": "backend/src/services/invitations/api.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/invitations/actions.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/invitations/invite-data.ts",
@@ -20006,7 +20838,11 @@
       ],
       "testCases": [],
       "target": "backend/src/services/invitations/invite-data.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/invitations/invite-data.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/invitations/token.test.ts",
@@ -20142,12 +20978,16 @@
       ],
       "testCases": [],
       "target": "shared/src/domain/features/invitations/validation.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/invitations/validation.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/marketing/final-cta-section.tsx",
       "sha256": "990cc2eb6df245b6711b2c1756a50e4ad5b361b2a1e945295ec379a7017b0d49",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -20195,12 +21035,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/marketing/final-cta-section.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/marketing/hero-section.tsx",
       "sha256": "bb3b46438de198b78cd2bebabbefa57d70d4c73eba184cc22d44f52061ff7acc",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -20246,12 +21090,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/marketing/hero-section.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/marketing/how-it-works-section.tsx",
       "sha256": "61db930afd21b97a70f1c3f777d2380d2c3e52d4415c94ef6c41d47a90c1b53e",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -20310,12 +21158,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/marketing/how-it-works-section.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/marketing/landing-page.tsx",
       "sha256": "827379ab967284c43bcf7febc29231d1a1281a02c6ffc90b168c14f70ead5e4a",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -20344,12 +21196,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/marketing/landing-page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/marketing/marketing-experience-tabs.tsx",
       "sha256": "013602c389ea542cbc1066bf34380302767e9ca4e5779cb9f300e2810883d927",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -20380,12 +21236,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/marketing/marketing-experience-tabs.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/marketing/marketing-footer.tsx",
       "sha256": "e9d347c833455143cde77972cb5fd1c20934de64068e558d266074f5588a5735",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -20435,12 +21295,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/marketing/marketing-footer.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/marketing/marketing-header.tsx",
       "sha256": "35289561d6c21324f1bfc73ce85df68128d454684ca87982709b8a156d2148a1",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -20489,12 +21353,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/marketing/marketing-header.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/marketing/marketing-reveal.tsx",
       "sha256": "9d2ba647671342066182104912676c872c64585c7dcecd8403b77960619aaacb",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -20546,12 +21414,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/marketing/marketing-reveal.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/marketing/marketing-shared.tsx",
       "sha256": "c9844dbe41d6eafa0c5b4430d9b7b86a253f7adfffe27a6fbb44198821f6dc39",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -20637,12 +21509,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/marketing/marketing-shared.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/marketing/product-capability-strip.tsx",
       "sha256": "7f331f74dab6ecd8ed0794d9e3197e4b162a9515b4082f5216ce745768569148",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -20677,12 +21553,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/marketing/product-capability-strip.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/marketing/product-experience-section.tsx",
       "sha256": "a914957a08ac51b4780fcd5f4f05a7527d3d52957f2fa982ad6dbb7470cbf373",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -20754,12 +21634,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/marketing/product-experience-section.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/marketing/workspace-comparison-section.tsx",
       "sha256": "ab1247d764e152633fd7f94ef7ca07a4186269b843b1f646e68c148f41648d37",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -20867,7 +21751,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/marketing/workspace-comparison-section.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/notifications/actions.ts",
@@ -20954,12 +21842,16 @@
       ],
       "testCases": [],
       "target": "backend/src/services/notifications/mutations.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/notifications/actions.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/notifications/notification-center.tsx",
       "sha256": "662d9d64213067f0a461bfdfcc882e25c98b721594ac997a2eb54f4619617f1c",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -21033,7 +21925,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/notifications/notification-center.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/notifications/notification-links.test.ts",
@@ -21164,7 +22060,7 @@
     {
       "path": "src/features/notifications/notification-meta.tsx",
       "sha256": "d4017d48823a4ae2bbe52567c583648873ba42342bafcd59fb05765a793ee1f4",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -21206,7 +22102,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/notifications/notification-meta.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/notifications/notification-recipient-resolution.test.ts",
@@ -21645,7 +22545,11 @@
       ],
       "testCases": [],
       "target": "backend/src/services/notifications/notification-service.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/notifications/notification-service.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/notifications/notification-ui.test.ts",
@@ -21677,7 +22581,7 @@
     {
       "path": "src/features/notifications/notifications-list.tsx",
       "sha256": "924fef2b13a0478de22723f7aa54bdf7bb88ca67462101d915b3c1b973d2ca95",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -21770,12 +22674,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/notifications/notifications-list.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/notifications/notifications-page.tsx",
       "sha256": "ee03dd2fd1f6ee8b6134a0c456b191bc1c66bb5aca4d5fafa1f6d902f5550abd",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": true,
       "serverActions": false,
@@ -21832,7 +22740,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/features/notifications/notifications-page.tsx",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/notifications/payment-notifications.test.ts",
@@ -22118,7 +23030,11 @@
       ],
       "testCases": [],
       "target": "shared/src/domain/features/notifications/types.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/notifications/types.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/projects/activity.test.ts",
@@ -22901,7 +23817,11 @@
       ],
       "testCases": ["."],
       "target": "shared/src/domain/features/projects/file-security.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/features/projects/file-security.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/features/projects/file-storage.test.ts",
@@ -23305,12 +24225,16 @@
       ],
       "testCases": [],
       "target": "backend/src/lib/demo.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/lib/demo.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/lib/env.ts",
       "sha256": "06fbf6cf25787aa854c02527c99de983fef4d471f9ec6db12802b32a1fe67ac3",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -23403,7 +24327,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/lib/env.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/lib/format.ts",
@@ -23460,7 +24388,11 @@
       ],
       "testCases": [],
       "target": "backend/src/lib/format.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/lib/format.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/lib/sentry-privacy.ts",
@@ -24237,7 +25169,11 @@
       ],
       "testCases": [],
       "target": "shared/src/domain/lib/supabase/route-protection.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/lib/supabase/route-protection.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/lib/supabase/security-boundary.test.ts",
@@ -24411,7 +25347,7 @@
     {
       "path": "src/lib/theme.ts",
       "sha256": "8d8813dfddcf5a1aa5496610e15fda8b7775c7e1b04c5c36ab0fba5785492335",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -24453,12 +25389,16 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/lib/theme.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/lib/utils.ts",
       "sha256": "96f34eb8732c7640ff8aca2845c95ce91a6df4bb76d9a8e1f28b28cbffc2a9e3",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -24478,7 +25418,11 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "frontendTarget": "frontend/src/lib/utils.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/lib/validations/index.ts",
@@ -24902,7 +25846,11 @@
       ],
       "testCases": [],
       "target": "shared/src/domain/types/database.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/types/database.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "src/types/domain.ts",
@@ -25030,7 +25978,11 @@
       ],
       "testCases": [],
       "target": "shared/src/domain/types/roles.ts",
-      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)",
+      "frontendTarget": "frontend/src/types/roles.ts",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "supabase/config.toml",
@@ -25816,8 +26768,12 @@
     {
       "path": "tsconfig.json",
       "sha256": "0117bb3be6a6f716e8b950e2711c1d76dd4879df3dfa614f8e6dc4240ce0d3f7",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "frontendTarget": "frontend/tsconfig.json",
+      "frontendMigrationStatus": "Implemented",
+      "frontendVerificationStatus": "Pending",
+      "frontendEvidence": "frontend-coverage.json; verification.md Phase 3 (scoped checks, not exhaustive parity)"
     },
     {
       "path": "vercel.json",

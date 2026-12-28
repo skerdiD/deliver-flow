@@ -1,0 +1,11 @@
+{
+  "cleanedAt": "2026-12-28T15:48:07.823Z",
+  "scope": "Two interrupted Phase 3 local test runs, exact disposable marker and fixture name/identity guards",
+  "interruptedFixtureRuns": [
+    "706f6e76-91e6-4ac2-8fdb-1bdaea8ca2dc",
+    "4340fa6a-20d9-4e9d-b233-d001a3f5358d"
+  ],
+  "removedAuthUsers": 5,
+  "removedWorkspaces": 11,
+  "storageFiles": 0
+}

@@ -1,6 +1,6 @@
-import { apiErrorSchema } from "@deliverflow/shared";
-import type { FieldErrors } from "@deliverflow/shared";
 import { env } from "@/lib/env";
+import type { FieldErrors } from "@deliverflow/shared";
+import { apiErrorSchema } from "@deliverflow/shared";
 
 export class ApiError extends Error {
   constructor(
@@ -98,3 +98,15 @@ export function createApiClient(
 export const api = createApiClient(env.VITE_API_BASE_URL, () =>
   window.dispatchEvent(new Event("deliverflow:session-expired")),
 );
+
+// Native download navigation must reach Express rather than the SPA router.
+export function apiHref(path: string) {
+  if (
+    !path.startsWith("/") ||
+    path.startsWith("//") ||
+    path.includes("\\") ||
+    path.includes("..")
+  )
+    throw new Error("API paths must be local paths.");
+  return `${env.VITE_API_BASE_URL.replace(/\/$/, "")}${path}`;
+}

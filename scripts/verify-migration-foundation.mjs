@@ -24,6 +24,10 @@ const backendEnv = {
   RATE_LIMIT_MAX: "120",
   TRUST_PROXY_HOPS: "0",
   FRONTEND_ORIGINS: "http://127.0.0.1:5173",
+  // Public session restoration requires configuration but no network call when
+  // there is no cookie. These deliberately unusable local values grant no access.
+  SUPABASE_URL: "http://127.0.0.1:55421",
+  SUPABASE_ANON_KEY: "foundation-anonymous-no-access",
 };
 const children = [];
 let browser;
@@ -101,7 +105,7 @@ try {
       : route.abort();
   });
   await page.goto("http://127.0.0.1:5173", { waitUntil: "networkidle" });
-  assert.equal(await page.title(), "DeliverFlow");
+  assert.equal(await page.title(), "Client delivery, made clear | DeliverFlow");
   assert.equal(await page.locator("#root").count(), 1);
   assert.equal(
     await page.evaluate(() =>
@@ -158,7 +162,7 @@ try {
       "Windows child.kill terminates without POSIX SIGTERM delivery; application shutdown callback is not verified here.";
   mkdirSync("docs/migration/evidence", { recursive: true });
   writeFileSync(
-    "docs/migration/evidence/foundation-smoke.json",
+    "docs/migration/evidence/phase3-foundation-smoke.json",
     JSON.stringify(result, null, 2) + "\n",
   );
   console.log(JSON.stringify(result, null, 2));

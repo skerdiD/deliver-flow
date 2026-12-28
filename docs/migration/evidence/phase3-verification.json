@@ -1,0 +1,67 @@
+{
+  "baseline": "9da3818d20eb0671e17c7bb7b9ae467d2bcb182b",
+  "recordedAt": "2026-12-28T15:40:07.422Z",
+  "implementationStatus": "Implemented",
+  "fullParityVerification": "Pending",
+  "results": {
+    "unit": {
+      "legacy": 117,
+      "frontend": 17,
+      "backend": 68,
+      "total": 202
+    },
+    "integration": {
+      "rest": 42,
+      "original": 35
+    },
+    "reactBrowser": {
+      "passed": 13,
+      "retries": 0
+    },
+    "captures": {
+      "scenarios": 2,
+      "pngs": 118,
+      "matchingDimensions": 118,
+      "identicalAtRgbThreshold16": 73,
+      "publicCapturesAtThreshold": 15
+    },
+    "pages": 38,
+    "reusedComponents": 126,
+    "actionAdapters": 50,
+    "frameworkStates": 12,
+    "preservedOriginalFiles": 325,
+    "originalBrowser": {
+      "suite": {
+        "passed": 5,
+        "failed": 1
+      },
+      "isolatedDelayedHydrationRecheck": {
+        "passed": 1,
+        "failed": 0
+      },
+      "note": "Original delayed-hydration UI update timed out once, then passed unchanged in isolation. No assertion or original source was modified."
+    },
+    "fixtureCleanup": {
+      "passed": true,
+      "allTestResourceCounts": 0,
+      "evidence": "phase3-fixture-cleanup.json",
+      "interruptedRunCleanup": "phase3-interrupted-fixture-cleanup.json"
+    }
+  },
+  "environmentRestoration": {
+    "disposableSupabaseStopped": true,
+    "backupVolumesRetained": true,
+    "originalE2eEnvironmentRestored": true,
+    "temporaryLogsAndCleanupScriptsRemoved": true
+  },
+  "externalGaps": [
+    "deterministic exhaustive parity",
+    "Firefox/WebKit",
+    "production HTTPS/proxy/cookies",
+    "live Arcjet/Sentry",
+    "scheduler provisioning",
+    "remote CI",
+    "POSIX SIGTERM on Windows",
+    "intermittent original-Next delayed-hydration test"
+  ]
+}

@@ -1,8 +1,6 @@
 # DeliverFlow
 
-Phase 2 of the React/Vite + Express migration implements the standalone backend
-alongside the preserved Next.js application: 82 REST endpoints cover every
-original backend operation. React product pages are next in Phase 3. See
+Phase 3 implements the complete React/Vite interface alongside the standalone Express backend: all 38 original page files have React Router equivalents and all 50 actions use REST adapters. The original Next.js application remains available for comparison. See
 [migration progress](docs/migration/progress.md),
 [architecture](docs/migration/architecture.md), and
 [verification](docs/migration/verification.md).
@@ -12,8 +10,7 @@ Use Node 22 LTS (22.13 or newer) and `npm install`. Run `npm run dev` for Vite
 separately. Copy `frontend/.env.example` to `frontend/.env` and
 `backend/.env.example` to `backend/.env` when configuration is needed. The
 backend starts without external credentials for `/api/health`; business endpoints
-require the configured PostgreSQL and Supabase services. The React root remains
-an empty mount point for Phase 3. The [API contract](docs/migration/api-contract.md)
+require the configured PostgreSQL and Supabase services. The React frontend renders the preserved DeliverFlow interface. The [API contract](docs/migration/api-contract.md)
 describes cookie authentication, inputs, responses and authorization.
 
 `npm run build`, `typecheck`, and `lint` cover the new workspaces. `npm test`
@@ -38,13 +35,19 @@ With Docker running, `npm run e2e:db` prepares the guarded local stack,
 `npm run baseline:capture:authenticated` captures the populated original screens,
 and `npm run e2e:verify-rls` checks its catalog without reading production data.
 
+`npm run verify:frontend` checks route/component/action coverage and original source hashes.
+`npm run test:e2e:react` runs migrated browser journeys against built Vite/Express
+using the guarded local stack. `npm run capture:react` captures original-equivalent
+public/auth/owner/client screens at three viewports. Build first with `npm run build`.
+See the migration architecture for public prerendering and SPA hosting rules.
+
 **DeliverFlow** is a production-style client delivery portal for freelancers and small agencies.
 
 It replaces scattered delivery work across email, chat, cloud storage, spreadsheets, and task tools with one organized system for managing clients, projects, tasks, milestones, updates, files, payments, feedback, and approvals.
 
 Owners work from a private delivery dashboard, while each client gets a secure portal that only shows the projects and information assigned to them.
 
-Built with **Next.js**, **React**, **TypeScript**, **Supabase Auth**, **Supabase Postgres**, **Supabase Storage**, **Drizzle ORM**, **Tailwind CSS**, and **shadcn/ui**.
+Built with **React 19**, **Vite**, **Express 5**, **TypeScript**, **Supabase Auth**, **Supabase Postgres**, **Supabase Storage**, **Drizzle ORM**, **Tailwind CSS**, and **shadcn/ui**.
 
 [Live Demo](https://deliver-flow.vercel.app) | [Repository](https://github.com/skerdiD/deliver-flow)
 

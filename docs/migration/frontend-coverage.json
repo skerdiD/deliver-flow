@@ -1,0 +1,1566 @@
+{
+  "baseline": "9da3818d20eb0671e17c7bb7b9ae467d2bcb182b",
+  "verifiedAt": "2026-12-28T15:49:02.781Z",
+  "counts": {
+    "pages": 38,
+    "reusedComponents": 126,
+    "actions": 50,
+    "browserFiles": 240,
+    "preservedOriginalFiles": 325,
+    "frameworkStates": 12
+  },
+  "routes": [
+    {
+      "source": "src/app/admin/analytics/page.tsx",
+      "route": "/admin/analytics",
+      "target": "frontend/src/pages/admin/analytics/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/admin/approvals/page.tsx",
+      "route": "/admin/approvals",
+      "target": "frontend/src/pages/admin/approvals/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/admin/clients/new/page.tsx",
+      "route": "/admin/clients/new",
+      "target": "frontend/src/pages/admin/clients/new/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/admin/clients/page.tsx",
+      "route": "/admin/clients",
+      "target": "frontend/src/pages/admin/clients/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/admin/clients/[id]/edit/page.tsx",
+      "route": "/admin/clients/:id/edit",
+      "target": "frontend/src/pages/admin/clients/[id]/edit/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/admin/clients/[id]/page.tsx",
+      "route": "/admin/clients/:id",
+      "target": "frontend/src/pages/admin/clients/[id]/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/admin/dashboard/page.tsx",
+      "route": "/admin/dashboard",
+      "target": "frontend/src/pages/admin/dashboard/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/admin/feedback/page.tsx",
+      "route": "/admin/feedback",
+      "target": "frontend/src/pages/admin/feedback/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/admin/files/page.tsx",
+      "route": "/admin/files",
+      "target": "frontend/src/pages/admin/files/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/admin/milestones/page.tsx",
+      "route": "/admin/milestones",
+      "target": "frontend/src/pages/admin/milestones/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/admin/notes/page.tsx",
+      "route": "/admin/notes",
+      "target": "frontend/src/pages/admin/notes/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/admin/notifications/page.tsx",
+      "route": "/admin/notifications",
+      "target": "frontend/src/pages/admin/notifications/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/admin/payments/page.tsx",
+      "route": "/admin/payments",
+      "target": "frontend/src/pages/admin/payments/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/admin/projects/new/page.tsx",
+      "route": "/admin/projects/new",
+      "target": "frontend/src/pages/admin/projects/new/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/admin/projects/page.tsx",
+      "route": "/admin/projects",
+      "target": "frontend/src/pages/admin/projects/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/admin/projects/[id]/edit/page.tsx",
+      "route": "/admin/projects/:id/edit",
+      "target": "frontend/src/pages/admin/projects/[id]/edit/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/admin/projects/[id]/page.tsx",
+      "route": "/admin/projects/:id",
+      "target": "frontend/src/pages/admin/projects/[id]/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/admin/settings/page.tsx",
+      "route": "/admin/settings",
+      "target": "frontend/src/pages/admin/settings/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/admin/settings/team/page.tsx",
+      "route": "/admin/settings/team",
+      "target": "frontend/src/pages/admin/settings/team/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/admin/settings/workspace/page.tsx",
+      "route": "/admin/settings/workspace",
+      "target": "frontend/src/pages/admin/settings/workspace/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/admin/tasks/page.tsx",
+      "route": "/admin/tasks",
+      "target": "frontend/src/routes/router.tsx",
+      "redirect": "/admin/milestones",
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/client/approvals/page.tsx",
+      "route": "/client/approvals",
+      "target": "frontend/src/pages/client/approvals/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/client/dashboard/page.tsx",
+      "route": "/client/dashboard",
+      "target": "frontend/src/routes/router.tsx",
+      "redirect": "/client/overview",
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/client/feedback/page.tsx",
+      "route": "/client/feedback",
+      "target": "frontend/src/pages/client/feedback/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/client/feedback/[id]/page.tsx",
+      "route": "/client/feedback/:id",
+      "target": "frontend/src/routes/router.tsx",
+      "redirect": "/client/feedback?projectId=:id",
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/client/files/page.tsx",
+      "route": "/client/files",
+      "target": "frontend/src/pages/client/files/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/client/files/[id]/page.tsx",
+      "route": "/client/files/:id",
+      "target": "frontend/src/routes/router.tsx",
+      "redirect": "/client/files?projectId=:id",
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/client/notifications/page.tsx",
+      "route": "/client/notifications",
+      "target": "frontend/src/pages/client/notifications/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/client/overview/page.tsx",
+      "route": "/client/overview",
+      "target": "frontend/src/pages/client/overview/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/client/payments/page.tsx",
+      "route": "/client/payments",
+      "target": "frontend/src/pages/client/payments/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/client/payments/[id]/page.tsx",
+      "route": "/client/payments/:id",
+      "target": "frontend/src/routes/router.tsx",
+      "redirect": "/client/payments?projectId=:id",
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/client/project/page.tsx",
+      "route": "/client/project",
+      "target": "frontend/src/pages/client/project/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/client/project/[id]/page.tsx",
+      "route": "/client/project/:id",
+      "target": "frontend/src/routes/router.tsx",
+      "redirect": "/client/project?projectId=:id",
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/client/settings/page.tsx",
+      "route": "/client/settings",
+      "target": "frontend/src/pages/client/settings/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/invite/[token]/page.tsx",
+      "route": "/invite/:token",
+      "target": "frontend/src/pages/invite/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/login/page.tsx",
+      "route": "/login",
+      "target": "frontend/src/pages/login/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/page.tsx",
+      "route": "/",
+      "target": "frontend/src/pages/home.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    },
+    {
+      "source": "src/app/signup/page.tsx",
+      "route": "/signup",
+      "target": "frontend/src/pages/signup/page.tsx",
+      "redirect": null,
+      "status": "Implemented",
+      "verification": "Route/capture and journey coverage recorded separately; exhaustive parity Pending"
+    }
+  ],
+  "components": [
+    {
+      "source": "src/components/auth/auth-shell.tsx",
+      "target": "frontend/src/components/auth/auth-shell.tsx",
+      "status": "Implemented",
+      "classAttributes": 6,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/auth/logout-button.tsx",
+      "target": "frontend/src/components/auth/logout-button.tsx",
+      "status": "Implemented",
+      "classAttributes": 0,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/layouts/admin-dashboard-layout.tsx",
+      "target": "frontend/src/components/layouts/admin-dashboard-layout.tsx",
+      "status": "Implemented",
+      "classAttributes": 5,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/layouts/admin-quick-actions.tsx",
+      "target": "frontend/src/components/layouts/admin-quick-actions.tsx",
+      "status": "Implemented",
+      "classAttributes": 61,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/layouts/admin-sidebar.tsx",
+      "target": "frontend/src/components/layouts/admin-sidebar.tsx",
+      "status": "Implemented",
+      "classAttributes": 0,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/layouts/app-topbar.tsx",
+      "target": "frontend/src/components/layouts/app-topbar.tsx",
+      "status": "Implemented",
+      "classAttributes": 12,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/layouts/client-portal-layout.tsx",
+      "target": "frontend/src/components/layouts/client-portal-layout.tsx",
+      "status": "Implemented",
+      "classAttributes": 5,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/layouts/client-project-controls.tsx",
+      "target": "frontend/src/components/layouts/client-project-controls.tsx",
+      "status": "Implemented",
+      "classAttributes": 33,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/layouts/client-sidebar.tsx",
+      "target": "frontend/src/components/layouts/client-sidebar.tsx",
+      "status": "Implemented",
+      "classAttributes": 0,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/layouts/dashboard-shell.tsx",
+      "target": "frontend/src/components/layouts/dashboard-shell.tsx",
+      "status": "Implemented",
+      "classAttributes": 6,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/layouts/dashboard-sidebar.tsx",
+      "target": "frontend/src/components/layouts/dashboard-sidebar.tsx",
+      "status": "Implemented",
+      "classAttributes": 16,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/layouts/mobile-sidebar.tsx",
+      "target": "frontend/src/components/layouts/mobile-sidebar.tsx",
+      "status": "Implemented",
+      "classAttributes": 9,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/shared/action-card.tsx",
+      "target": "frontend/src/components/shared/action-card.tsx",
+      "status": "Implemented",
+      "classAttributes": 10,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/shared/brand-logo.tsx",
+      "target": "frontend/src/components/shared/brand-logo.tsx",
+      "status": "Implemented",
+      "classAttributes": 6,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/shared/empty-state.tsx",
+      "target": "frontend/src/components/shared/empty-state.tsx",
+      "status": "Implemented",
+      "classAttributes": 6,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/shared/form-status.tsx",
+      "target": "frontend/src/components/shared/form-status.tsx",
+      "status": "Implemented",
+      "classAttributes": 1,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/shared/loading-skeleton.tsx",
+      "target": "frontend/src/components/shared/loading-skeleton.tsx",
+      "status": "Implemented",
+      "classAttributes": 9,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/shared/metric-card.tsx",
+      "target": "frontend/src/components/shared/metric-card.tsx",
+      "status": "Implemented",
+      "classAttributes": 11,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/shared/mobile-record.tsx",
+      "target": "frontend/src/components/shared/mobile-record.tsx",
+      "status": "Implemented",
+      "classAttributes": 6,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/shared/page-header.tsx",
+      "target": "frontend/src/components/shared/page-header.tsx",
+      "status": "Implemented",
+      "classAttributes": 6,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/shared/progress-card.tsx",
+      "target": "frontend/src/components/shared/progress-card.tsx",
+      "status": "Implemented",
+      "classAttributes": 12,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/shared/record-cell.tsx",
+      "target": "frontend/src/components/shared/record-cell.tsx",
+      "status": "Implemented",
+      "classAttributes": 8,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/shared/record-list.tsx",
+      "target": "frontend/src/components/shared/record-list.tsx",
+      "status": "Implemented",
+      "classAttributes": 16,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/shared/status-badge.tsx",
+      "target": "frontend/src/components/shared/status-badge.tsx",
+      "status": "Implemented",
+      "classAttributes": 1,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/theme/dashboard-theme.tsx",
+      "target": "frontend/src/components/theme/dashboard-theme.tsx",
+      "status": "Implemented",
+      "classAttributes": 1,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/theme/theme-provider.tsx",
+      "target": "frontend/src/components/theme/theme-provider.tsx",
+      "status": "Implemented",
+      "classAttributes": 0,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/theme/theme-toggle.tsx",
+      "target": "frontend/src/components/theme/theme-toggle.tsx",
+      "status": "Implemented",
+      "classAttributes": 4,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/ui/alert.tsx",
+      "target": "frontend/src/components/ui/alert.tsx",
+      "status": "Implemented",
+      "classAttributes": 2,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/ui/avatar.tsx",
+      "target": "frontend/src/components/ui/avatar.tsx",
+      "status": "Implemented",
+      "classAttributes": 6,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/ui/badge.tsx",
+      "target": "frontend/src/components/ui/badge.tsx",
+      "status": "Implemented",
+      "classAttributes": 1,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/ui/button.tsx",
+      "target": "frontend/src/components/ui/button.tsx",
+      "status": "Implemented",
+      "classAttributes": 1,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/ui/card.tsx",
+      "target": "frontend/src/components/ui/card.tsx",
+      "status": "Implemented",
+      "classAttributes": 6,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/ui/dialog.tsx",
+      "target": "frontend/src/components/ui/dialog.tsx",
+      "status": "Implemented",
+      "classAttributes": 8,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/ui/dropdown-menu.tsx",
+      "target": "frontend/src/components/ui/dropdown-menu.tsx",
+      "status": "Implemented",
+      "classAttributes": 12,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/ui/form.tsx",
+      "target": "frontend/src/components/ui/form.tsx",
+      "status": "Implemented",
+      "classAttributes": 4,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/ui/input.tsx",
+      "target": "frontend/src/components/ui/input.tsx",
+      "status": "Implemented",
+      "classAttributes": 1,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/ui/label.tsx",
+      "target": "frontend/src/components/ui/label.tsx",
+      "status": "Implemented",
+      "classAttributes": 1,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/ui/progress.tsx",
+      "target": "frontend/src/components/ui/progress.tsx",
+      "status": "Implemented",
+      "classAttributes": 2,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/ui/select.tsx",
+      "target": "frontend/src/components/ui/select.tsx",
+      "status": "Implemented",
+      "classAttributes": 12,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/ui/separator.tsx",
+      "target": "frontend/src/components/ui/separator.tsx",
+      "status": "Implemented",
+      "classAttributes": 1,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/ui/sheet.tsx",
+      "target": "frontend/src/components/ui/sheet.tsx",
+      "status": "Implemented",
+      "classAttributes": 8,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/ui/skeleton.tsx",
+      "target": "frontend/src/components/ui/skeleton.tsx",
+      "status": "Implemented",
+      "classAttributes": 1,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/ui/sonner.tsx",
+      "target": "frontend/src/components/ui/sonner.tsx",
+      "status": "Implemented",
+      "classAttributes": 6,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/ui/table.tsx",
+      "target": "frontend/src/components/ui/table.tsx",
+      "status": "Implemented",
+      "classAttributes": 9,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/ui/tabs.tsx",
+      "target": "frontend/src/components/ui/tabs.tsx",
+      "status": "Implemented",
+      "classAttributes": 4,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/ui/textarea.tsx",
+      "target": "frontend/src/components/ui/textarea.tsx",
+      "status": "Implemented",
+      "classAttributes": 1,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/components/ui/tooltip.tsx",
+      "target": "frontend/src/components/ui/tooltip.tsx",
+      "status": "Implemented",
+      "classAttributes": 1,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/analytics/analytics-metrics.tsx",
+      "target": "frontend/src/features/admin/analytics/analytics-metrics.tsx",
+      "status": "Implemented",
+      "classAttributes": 4,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/analytics/analytics-page.tsx",
+      "target": "frontend/src/features/admin/analytics/analytics-page.tsx",
+      "status": "Implemented",
+      "classAttributes": 2,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/analytics/analytics-range-filter.tsx",
+      "target": "frontend/src/features/admin/analytics/analytics-range-filter.tsx",
+      "status": "Implemented",
+      "classAttributes": 2,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/analytics/client-activity-table.tsx",
+      "target": "frontend/src/features/admin/analytics/client-activity-table.tsx",
+      "status": "Implemented",
+      "classAttributes": 12,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/analytics/delivery-activity-chart.tsx",
+      "target": "frontend/src/features/admin/analytics/delivery-activity-chart.tsx",
+      "status": "Implemented",
+      "classAttributes": 3,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/analytics/payment-status-breakdown.tsx",
+      "target": "frontend/src/features/admin/analytics/payment-status-breakdown.tsx",
+      "status": "Implemented",
+      "classAttributes": 9,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/analytics/project-health-table.tsx",
+      "target": "frontend/src/features/admin/analytics/project-health-table.tsx",
+      "status": "Implemented",
+      "classAttributes": 16,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/analytics/revenue-overview-chart.tsx",
+      "target": "frontend/src/features/admin/analytics/revenue-overview-chart.tsx",
+      "status": "Implemented",
+      "classAttributes": 6,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/clients/client-detail-card.tsx",
+      "target": "frontend/src/features/admin/clients/client-detail-card.tsx",
+      "status": "Implemented",
+      "classAttributes": 28,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/clients/client-form.tsx",
+      "target": "frontend/src/features/admin/clients/client-form.tsx",
+      "status": "Implemented",
+      "classAttributes": 6,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/clients/client-invite-panel.tsx",
+      "target": "frontend/src/features/admin/clients/client-invite-panel.tsx",
+      "status": "Implemented",
+      "classAttributes": 43,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/clients/client-projects-table.tsx",
+      "target": "frontend/src/features/admin/clients/client-projects-table.tsx",
+      "status": "Implemented",
+      "classAttributes": 26,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/clients/client-status-badge.tsx",
+      "target": "frontend/src/features/admin/clients/client-status-badge.tsx",
+      "status": "Implemented",
+      "classAttributes": 0,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/clients/clients-table.tsx",
+      "target": "frontend/src/features/admin/clients/clients-table.tsx",
+      "status": "Implemented",
+      "classAttributes": 37,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/dashboard/activity-timeline.tsx",
+      "target": "frontend/src/features/admin/dashboard/activity-timeline.tsx",
+      "status": "Implemented",
+      "classAttributes": 12,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/dashboard/admin-dashboard-stats.tsx",
+      "target": "frontend/src/features/admin/dashboard/admin-dashboard-stats.tsx",
+      "status": "Implemented",
+      "classAttributes": 1,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/dashboard/dashboard-quick-actions.tsx",
+      "target": "frontend/src/features/admin/dashboard/dashboard-quick-actions.tsx",
+      "status": "Implemented",
+      "classAttributes": 11,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/dashboard/needs-attention-panel.tsx",
+      "target": "frontend/src/features/admin/dashboard/needs-attention-panel.tsx",
+      "status": "Implemented",
+      "classAttributes": 19,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/dashboard/payment-summary-card.tsx",
+      "target": "frontend/src/features/admin/dashboard/payment-summary-card.tsx",
+      "status": "Implemented",
+      "classAttributes": 15,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/dashboard/project-progress-overview.tsx",
+      "target": "frontend/src/features/admin/dashboard/project-progress-overview.tsx",
+      "status": "Implemented",
+      "classAttributes": 12,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/dashboard/recent-feedback-panel.tsx",
+      "target": "frontend/src/features/admin/dashboard/recent-feedback-panel.tsx",
+      "status": "Implemented",
+      "classAttributes": 13,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/notes/admin-notes-page.tsx",
+      "target": "frontend/src/features/admin/notes/admin-notes-page.tsx",
+      "status": "Implemented",
+      "classAttributes": 17,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/operations/admin-approvals-page.tsx",
+      "target": "frontend/src/features/admin/operations/admin-approvals-page.tsx",
+      "status": "Implemented",
+      "classAttributes": 40,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/operations/admin-feedback-page.tsx",
+      "target": "frontend/src/features/admin/operations/admin-feedback-page.tsx",
+      "status": "Implemented",
+      "classAttributes": 44,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/operations/admin-files-page.tsx",
+      "target": "frontend/src/features/admin/operations/admin-files-page.tsx",
+      "status": "Implemented",
+      "classAttributes": 38,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/operations/admin-milestones-page.tsx",
+      "target": "frontend/src/features/admin/operations/admin-milestones-page.tsx",
+      "status": "Implemented",
+      "classAttributes": 46,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/operations/admin-payments-page.tsx",
+      "target": "frontend/src/features/admin/operations/admin-payments-page.tsx",
+      "status": "Implemented",
+      "classAttributes": 38,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/operations/admin-settings-page.tsx",
+      "target": "frontend/src/features/admin/operations/admin-settings-page.tsx",
+      "status": "Implemented",
+      "classAttributes": 23,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/operations/admin-tasks-page.tsx",
+      "target": "frontend/src/features/admin/operations/admin-tasks-page.tsx",
+      "status": "Implemented",
+      "classAttributes": 60,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/operations/record-actions.tsx",
+      "target": "frontend/src/features/admin/operations/record-actions.tsx",
+      "status": "Implemented",
+      "classAttributes": 63,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/projects/approval-status-card.tsx",
+      "target": "frontend/src/features/admin/projects/approval-status-card.tsx",
+      "status": "Implemented",
+      "classAttributes": 32,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/projects/payment-status-badge.tsx",
+      "target": "frontend/src/features/admin/projects/payment-status-badge.tsx",
+      "status": "Implemented",
+      "classAttributes": 0,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/projects/project-activity-timeline.tsx",
+      "target": "frontend/src/features/admin/projects/project-activity-timeline.tsx",
+      "status": "Implemented",
+      "classAttributes": 12,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/projects/project-delivery-overview.tsx",
+      "target": "frontend/src/features/admin/projects/project-delivery-overview.tsx",
+      "status": "Implemented",
+      "classAttributes": 16,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/projects/project-detail-header.tsx",
+      "target": "frontend/src/features/admin/projects/project-detail-header.tsx",
+      "status": "Implemented",
+      "classAttributes": 2,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/projects/project-feedback-preview.tsx",
+      "target": "frontend/src/features/admin/projects/project-feedback-preview.tsx",
+      "status": "Implemented",
+      "classAttributes": 16,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/projects/project-files-card.tsx",
+      "target": "frontend/src/features/admin/projects/project-files-card.tsx",
+      "status": "Implemented",
+      "classAttributes": 28,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/projects/project-form.tsx",
+      "target": "frontend/src/features/admin/projects/project-form.tsx",
+      "status": "Implemented",
+      "classAttributes": 10,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/projects/project-milestones-card.tsx",
+      "target": "frontend/src/features/admin/projects/project-milestones-card.tsx",
+      "status": "Implemented",
+      "classAttributes": 26,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/projects/project-payments-card.tsx",
+      "target": "frontend/src/features/admin/projects/project-payments-card.tsx",
+      "status": "Implemented",
+      "classAttributes": 28,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/projects/project-progress-control.tsx",
+      "target": "frontend/src/features/admin/projects/project-progress-control.tsx",
+      "status": "Implemented",
+      "classAttributes": 11,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/projects/project-status-badge.tsx",
+      "target": "frontend/src/features/admin/projects/project-status-badge.tsx",
+      "status": "Implemented",
+      "classAttributes": 0,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/projects/project-tasks-card.tsx",
+      "target": "frontend/src/features/admin/projects/project-tasks-card.tsx",
+      "status": "Implemented",
+      "classAttributes": 26,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/projects/project-updates-card.tsx",
+      "target": "frontend/src/features/admin/projects/project-updates-card.tsx",
+      "status": "Implemented",
+      "classAttributes": 19,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/projects/projects-table.tsx",
+      "target": "frontend/src/features/admin/projects/projects-table.tsx",
+      "status": "Implemented",
+      "classAttributes": 35,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/settings/team-settings-page.tsx",
+      "target": "frontend/src/features/admin/settings/team-settings-page.tsx",
+      "status": "Implemented",
+      "classAttributes": 22,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/admin/settings/workspace-settings-page.tsx",
+      "target": "frontend/src/features/admin/settings/workspace-settings-page.tsx",
+      "status": "Implemented",
+      "classAttributes": 19,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/client/portal/approval-actions-card.tsx",
+      "target": "frontend/src/features/client/portal/approval-actions-card.tsx",
+      "status": "Implemented",
+      "classAttributes": 26,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/client/portal/client-activity-card.tsx",
+      "target": "frontend/src/features/client/portal/client-activity-card.tsx",
+      "status": "Implemented",
+      "classAttributes": 10,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/client/portal/client-dashboard-project-card.tsx",
+      "target": "frontend/src/features/client/portal/client-dashboard-project-card.tsx",
+      "status": "Implemented",
+      "classAttributes": 53,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/client/portal/client-files-grid.tsx",
+      "target": "frontend/src/features/client/portal/client-files-grid.tsx",
+      "status": "Implemented",
+      "classAttributes": 12,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/client/portal/client-overview.tsx",
+      "target": "frontend/src/features/client/portal/client-overview.tsx",
+      "status": "Implemented",
+      "classAttributes": 47,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/client/portal/client-payment-summary.tsx",
+      "target": "frontend/src/features/client/portal/client-payment-summary.tsx",
+      "status": "Implemented",
+      "classAttributes": 15,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/client/portal/client-project-detail-view.tsx",
+      "target": "frontend/src/features/client/portal/client-project-detail-view.tsx",
+      "status": "Implemented",
+      "classAttributes": 7,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/client/portal/client-project-overview.tsx",
+      "target": "frontend/src/features/client/portal/client-project-overview.tsx",
+      "status": "Implemented",
+      "classAttributes": 32,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/client/portal/client-project-previews.tsx",
+      "target": "frontend/src/features/client/portal/client-project-previews.tsx",
+      "status": "Implemented",
+      "classAttributes": 29,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/client/portal/client-project-status-badge.tsx",
+      "target": "frontend/src/features/client/portal/client-project-status-badge.tsx",
+      "status": "Implemented",
+      "classAttributes": 0,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/client/portal/client-settings-page.tsx",
+      "target": "frontend/src/features/client/portal/client-settings-page.tsx",
+      "status": "Implemented",
+      "classAttributes": 11,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/client/portal/client-tasks-card.tsx",
+      "target": "frontend/src/features/client/portal/client-tasks-card.tsx",
+      "status": "Implemented",
+      "classAttributes": 33,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/client/portal/client-timeline-card.tsx",
+      "target": "frontend/src/features/client/portal/client-timeline-card.tsx",
+      "status": "Implemented",
+      "classAttributes": 20,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/client/portal/client-updates-card.tsx",
+      "target": "frontend/src/features/client/portal/client-updates-card.tsx",
+      "status": "Implemented",
+      "classAttributes": 13,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/client/portal/feedback-form.tsx",
+      "target": "frontend/src/features/client/portal/feedback-form.tsx",
+      "status": "Implemented",
+      "classAttributes": 20,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/invitations/accept-invite-card.tsx",
+      "target": "frontend/src/features/invitations/accept-invite-card.tsx",
+      "status": "Implemented",
+      "classAttributes": 21,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/marketing/final-cta-section.tsx",
+      "target": "frontend/src/features/marketing/final-cta-section.tsx",
+      "status": "Implemented",
+      "classAttributes": 39,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/marketing/hero-section.tsx",
+      "target": "frontend/src/features/marketing/hero-section.tsx",
+      "status": "Implemented",
+      "classAttributes": 70,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/marketing/how-it-works-section.tsx",
+      "target": "frontend/src/features/marketing/how-it-works-section.tsx",
+      "status": "Implemented",
+      "classAttributes": 36,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/marketing/landing-page.tsx",
+      "target": "frontend/src/features/marketing/landing-page.tsx",
+      "status": "Implemented",
+      "classAttributes": 1,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/marketing/marketing-experience-tabs.tsx",
+      "target": "frontend/src/features/marketing/marketing-experience-tabs.tsx",
+      "status": "Implemented",
+      "classAttributes": 6,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/marketing/marketing-footer.tsx",
+      "target": "frontend/src/features/marketing/marketing-footer.tsx",
+      "status": "Implemented",
+      "classAttributes": 19,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/marketing/marketing-header.tsx",
+      "target": "frontend/src/features/marketing/marketing-header.tsx",
+      "status": "Implemented",
+      "classAttributes": 15,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/marketing/marketing-reveal.tsx",
+      "target": "frontend/src/features/marketing/marketing-reveal.tsx",
+      "status": "Implemented",
+      "classAttributes": 1,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/marketing/marketing-shared.tsx",
+      "target": "frontend/src/features/marketing/marketing-shared.tsx",
+      "status": "Implemented",
+      "classAttributes": 22,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/marketing/product-capability-strip.tsx",
+      "target": "frontend/src/features/marketing/product-capability-strip.tsx",
+      "status": "Implemented",
+      "classAttributes": 5,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/marketing/product-experience-section.tsx",
+      "target": "frontend/src/features/marketing/product-experience-section.tsx",
+      "status": "Implemented",
+      "classAttributes": 78,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/marketing/workspace-comparison-section.tsx",
+      "target": "frontend/src/features/marketing/workspace-comparison-section.tsx",
+      "status": "Implemented",
+      "classAttributes": 51,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/notifications/notification-center.tsx",
+      "target": "frontend/src/features/notifications/notification-center.tsx",
+      "status": "Implemented",
+      "classAttributes": 12,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/notifications/notification-meta.tsx",
+      "target": "frontend/src/features/notifications/notification-meta.tsx",
+      "status": "Implemented",
+      "classAttributes": 0,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/notifications/notifications-list.tsx",
+      "target": "frontend/src/features/notifications/notifications-list.tsx",
+      "status": "Implemented",
+      "classAttributes": 16,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    },
+    {
+      "source": "src/features/notifications/notifications-page.tsx",
+      "target": "frontend/src/features/notifications/notifications-page.tsx",
+      "status": "Implemented",
+      "classAttributes": 5,
+      "classParity": "Verified by AST comparison; runtime visual verification scoped to captures"
+    }
+  ],
+  "actions": [
+    {
+      "name": "signOutAction",
+      "endpoint": "POST /api/auth/logout",
+      "target": "frontend/src/features/auth/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "demoLoginAction",
+      "endpoint": "POST /api/auth/demo",
+      "target": "frontend/src/features/auth/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "createOwnerSignupAction",
+      "endpoint": "POST /api/auth/signup",
+      "target": "frontend/src/api/auth.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "createClientAction",
+      "endpoint": "POST /api/admin/clients",
+      "target": "frontend/src/features/admin/clients/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "updateClientAction",
+      "endpoint": "PATCH /api/admin/clients/:clientId",
+      "target": "frontend/src/features/admin/clients/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "archiveClientAction",
+      "endpoint": "POST /api/admin/clients/:clientId/archive",
+      "target": "frontend/src/features/admin/clients/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "deleteClientAction",
+      "endpoint": "DELETE /api/admin/clients/:clientId",
+      "target": "frontend/src/features/admin/clients/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "inviteClientAction",
+      "endpoint": "POST /api/admin/invitations",
+      "target": "frontend/src/features/admin/clients/invite-actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "createProjectAction",
+      "endpoint": "POST /api/admin/projects",
+      "target": "frontend/src/features/admin/projects/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "updateProjectAction",
+      "endpoint": "PATCH /api/admin/projects/:projectId",
+      "target": "frontend/src/features/admin/projects/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "archiveProjectAction",
+      "endpoint": "POST /api/admin/projects/:projectId/archive",
+      "target": "frontend/src/features/admin/projects/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "deleteProjectAction",
+      "endpoint": "DELETE /api/admin/projects/:projectId",
+      "target": "frontend/src/features/admin/projects/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "updateProjectProgressAction",
+      "endpoint": "PATCH /api/admin/projects/:projectId/progress",
+      "target": "frontend/src/features/admin/projects/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "addTaskAction",
+      "endpoint": "POST /api/admin/projects/:projectId/tasks",
+      "target": "frontend/src/features/admin/projects/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "markTaskCompleteAction",
+      "endpoint": "POST /api/admin/projects/:projectId/tasks/:taskId/complete",
+      "target": "frontend/src/features/admin/projects/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "addMilestoneAction",
+      "endpoint": "POST /api/admin/projects/:projectId/milestones",
+      "target": "frontend/src/features/admin/projects/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "markMilestoneCompleteAction",
+      "endpoint": "POST /api/admin/projects/:projectId/milestones/:milestoneId/complete",
+      "target": "frontend/src/features/admin/projects/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "addUpdateAction",
+      "endpoint": "POST /api/admin/projects/:projectId/updates",
+      "target": "frontend/src/features/admin/projects/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "requestProjectApprovalAction",
+      "endpoint": "POST /api/admin/projects/:projectId/approvals",
+      "target": "frontend/src/features/admin/projects/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "addProjectPaymentAction",
+      "endpoint": "POST /api/admin/projects/:projectId/payments",
+      "target": "frontend/src/features/admin/projects/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "updateProjectPaymentStatusAction",
+      "endpoint": "PATCH /api/admin/projects/:projectId/payments/:paymentId/status",
+      "target": "frontend/src/features/admin/projects/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "uploadProjectFileAction",
+      "endpoint": "POST /api/admin/projects/:projectId/files",
+      "target": "frontend/src/features/admin/projects/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "updateWorkspaceNameAction",
+      "endpoint": "PATCH /api/admin/settings/workspace",
+      "target": "frontend/src/features/admin/operations/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "markAdminTaskCompleteAction",
+      "endpoint": "POST /api/admin/projects/:projectId/tasks/:taskId/complete",
+      "target": "frontend/src/features/admin/operations/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "deleteTaskAction",
+      "endpoint": "DELETE /api/admin/tasks/:taskId",
+      "target": "frontend/src/features/admin/operations/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "updateTaskAction",
+      "endpoint": "PATCH /api/admin/tasks/:taskId",
+      "target": "frontend/src/features/admin/operations/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "deleteFileAction",
+      "endpoint": "DELETE /api/admin/files/:fileId",
+      "target": "frontend/src/features/admin/operations/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "replaceFileAction",
+      "endpoint": "PUT /api/admin/files/:fileId/content",
+      "target": "frontend/src/features/admin/operations/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "renameFileAction",
+      "endpoint": "PATCH /api/admin/files/:fileId",
+      "target": "frontend/src/features/admin/operations/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "voidPaymentAction",
+      "endpoint": "POST /api/admin/payments/:paymentId/void",
+      "target": "frontend/src/features/admin/operations/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "deletePaymentAction",
+      "endpoint": "DELETE /api/admin/payments/:paymentId",
+      "target": "frontend/src/features/admin/operations/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "updateAdminFeedbackStatusAction",
+      "endpoint": "PATCH /api/admin/feedback/:feedbackId/status",
+      "target": "frontend/src/features/admin/operations/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "respondToFeedbackAction",
+      "endpoint": "POST /api/admin/feedback/:feedbackId/response",
+      "target": "frontend/src/features/admin/operations/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "archiveFeedbackAction",
+      "endpoint": "POST /api/admin/feedback/:feedbackId/archive",
+      "target": "frontend/src/features/admin/operations/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "resolveFeedbackAction",
+      "endpoint": "PATCH /api/admin/feedback/:feedbackId/status",
+      "target": "frontend/src/features/admin/operations/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "deleteFeedbackAction",
+      "endpoint": "DELETE /api/admin/feedback/:feedbackId",
+      "target": "frontend/src/features/admin/operations/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "cancelApprovalAction",
+      "endpoint": "POST /api/admin/approvals/:approvalId/cancel",
+      "target": "frontend/src/features/admin/operations/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "updateApprovalStatusAction",
+      "endpoint": "PATCH /api/admin/approvals/:approvalId/status",
+      "target": "frontend/src/features/admin/operations/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "approveApprovalAction",
+      "endpoint": "PATCH /api/admin/approvals/:approvalId/status",
+      "target": "frontend/src/features/admin/operations/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "rejectApprovalAction",
+      "endpoint": "PATCH /api/admin/approvals/:approvalId/status",
+      "target": "frontend/src/features/admin/operations/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "deleteApprovalAction",
+      "endpoint": "DELETE /api/admin/approvals/:approvalId",
+      "target": "frontend/src/features/admin/operations/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "createAdminNoteAction",
+      "endpoint": "POST /api/admin/notes",
+      "target": "frontend/src/features/admin/notes/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "deleteAdminNoteAction",
+      "endpoint": "DELETE /api/admin/notes/:noteId",
+      "target": "frontend/src/features/admin/notes/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "sendClientFeedbackAction",
+      "endpoint": "POST /api/client/projects/:projectId/feedback",
+      "target": "frontend/src/features/client/portal/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "approveMilestoneAction",
+      "endpoint": "POST /api/client/projects/:projectId/approvals/:approvalId/response",
+      "target": "frontend/src/features/client/portal/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "requestChangesAction",
+      "endpoint": "POST /api/client/projects/:projectId/approvals/:approvalId/response",
+      "target": "frontend/src/features/client/portal/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "markNotificationAsReadAction",
+      "endpoint": "POST /api/notifications/:notificationId/read",
+      "target": "frontend/src/features/notifications/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "markAllNotificationsAsReadAction",
+      "endpoint": "POST /api/notifications/read-all",
+      "target": "frontend/src/features/notifications/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "acceptInviteAction",
+      "endpoint": "POST /api/invitations/:token/register",
+      "target": "frontend/src/features/invitations/actions.ts",
+      "status": "Implemented"
+    },
+    {
+      "name": "acceptSignedInInviteAction",
+      "endpoint": "POST /api/invitations/:token/accept",
+      "target": "frontend/src/features/invitations/actions.ts",
+      "status": "Implemented"
+    }
+  ],
+  "states": [
+    {
+      "source": "src/app/admin/analytics/error.tsx",
+      "target": "frontend/src/pages/admin/analytics/error.tsx",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/app/admin/analytics/loading.tsx",
+      "target": "frontend/src/pages/admin/analytics/loading.tsx",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/app/admin/layout.tsx",
+      "target": "frontend/src/layouts/protected-layout.tsx",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/app/admin/loading.tsx",
+      "target": "frontend/src/pages/admin/loading.tsx",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/app/client/layout.tsx",
+      "target": "frontend/src/layouts/protected-layout.tsx",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/app/client/loading.tsx",
+      "target": "frontend/src/pages/client/loading.tsx",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/app/error.tsx",
+      "target": "frontend/src/components/error-view.tsx",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/app/global-error.tsx",
+      "target": "frontend/src/components/error-view.tsx",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/app/layout.tsx",
+      "target": "frontend/src/routes/root.tsx",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/app/login/login-form.tsx",
+      "target": "frontend/src/pages/login/login-form.tsx",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/app/signup/loading.tsx",
+      "target": "frontend/src/pages/signup/loading.tsx",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/app/signup/signup-form.tsx",
+      "target": "frontend/src/pages/signup/signup-form.tsx",
+      "status": "Implemented"
+    }
+  ]
+}

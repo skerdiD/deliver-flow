@@ -1,3 +1,492 @@
-@import "../../../src/app/globals.css";
-@source "../../../src";
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dashboard-theme.dark *));
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --color-sidebar: hsl(var(--sidebar));
+  --color-sidebar-foreground: hsl(var(--sidebar-foreground));
+  --color-sidebar-border: hsl(var(--sidebar-border));
+  --color-sidebar-accent: hsl(var(--sidebar-accent));
+  --color-sidebar-accent-foreground: hsl(var(--sidebar-accent-foreground));
+  --color-chart-1: hsl(var(--chart-1));
+  --color-chart-2: hsl(var(--chart-2));
+  --color-chart-3: hsl(var(--chart-3));
+  --color-chart-4: hsl(var(--chart-4));
+  --color-chart-5: hsl(var(--chart-5));
+}
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 222.2 84% 4.9%;
+
+  --card: 0 0% 100%;
+  --card-foreground: 222.2 84% 4.9%;
+
+  --popover: 0 0% 100%;
+  --popover-foreground: 222.2 84% 4.9%;
+
+  --primary: 221.2 83.2% 53.3%;
+  --primary-foreground: 210 40% 98%;
+
+  --secondary: 210 40% 96.1%;
+  --secondary-foreground: 222.2 47.4% 11.2%;
+
+  --muted: 210 40% 96.1%;
+  --muted-foreground: 215.4 16.3% 46.9%;
+
+  --accent: 210 40% 96.1%;
+  --accent-foreground: 222.2 47.4% 11.2%;
+
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 210 40% 98%;
+
+  --border: 214.3 31.8% 91.4%;
+  --input: 214.3 31.8% 91.4%;
+  --ring: 221.2 83.2% 53.3%;
+
+  --radius: 0.875rem;
+
+  --sidebar: 0 0% 100%;
+  --sidebar-foreground: 222.2 47.4% 11.2%;
+  --sidebar-border: 214.3 31.8% 91.4%;
+  --sidebar-accent: 221.2 83.2% 53.3%;
+  --sidebar-accent-foreground: 210 40% 98%;
+
+  --chart-1: 221.2 83.2% 53.3%;
+  --chart-2: 160 84% 39%;
+  --chart-3: 38 92% 50%;
+  --chart-4: 262 83% 58%;
+  --chart-5: 0 72% 51%;
+
+  --marketing-page: 216 33% 97%;
+  --marketing-card: 0 0% 100%;
+  --marketing-muted: 216 100% 97%;
+  --marketing-navy: 222 74% 9%;
+  --marketing-text: 222 43% 8%;
+  --marketing-muted-text: 215 20% 42%;
+  --marketing-border: 214 32% 88%;
+}
+
+.dashboard-theme.dark {
+  --background: 222 29% 10%;
+  --foreground: 210 40% 96%;
+  --card: 222 26% 13%;
+  --card-foreground: 210 40% 96%;
+  --popover: 222 25% 15%;
+  --popover-foreground: 210 40% 96%;
+  --primary: 217 91% 65%;
+  --primary-foreground: 222 47% 11%;
+  --secondary: 217 22% 19%;
+  --secondary-foreground: 210 30% 92%;
+  --muted: 217 22% 18%;
+  --muted-foreground: 215 20% 70%;
+  --accent: 217 24% 22%;
+  --accent-foreground: 210 40% 96%;
+  --destructive: 0 72% 58%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 217 21% 23%;
+  --input: 217 21% 25%;
+  --ring: 217 91% 65%;
+  --sidebar: 222 29% 11%;
+  --sidebar-foreground: 215 25% 88%;
+  --sidebar-border: 217 21% 22%;
+  --sidebar-accent: 217 91% 65%;
+  --sidebar-accent-foreground: 222 47% 11%;
+  --chart-1: 217 91% 65%;
+  --chart-2: 160 70% 50%;
+  --chart-3: 38 92% 58%;
+  --chart-4: 262 83% 72%;
+  --chart-5: 0 72% 65%;
+  --marketing-page: 222 29% 10%;
+  --marketing-card: 222 26% 13%;
+  --marketing-muted: 217 22% 18%;
+  --marketing-navy: 222 34% 7%;
+  --marketing-text: 210 40% 96%;
+  --marketing-muted-text: 215 20% 70%;
+  --marketing-border: 217 21% 23%;
+  --color-slate-50: hsl(222 29% 10%);
+  --color-slate-100: hsl(217 22% 16%);
+  --color-slate-200: hsl(217 21% 23%);
+  --color-slate-300: hsl(217 18% 32%);
+  --color-slate-400: hsl(215 16% 55%);
+  --color-slate-500: hsl(215 20% 70%);
+  --color-slate-600: hsl(215 24% 77%);
+  --color-slate-700: hsl(215 27% 84%);
+  --color-slate-800: hsl(217 33% 17%);
+  --color-slate-900: hsl(222 47% 11%);
+  --color-slate-950: hsl(222.2 84% 4.9%);
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100dvh;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-feature-settings:
+    "rlig" 1,
+    "calt" 1;
+}
+
+.dashboard-theme.dark .bg-white {
+  background-color: hsl(var(--card));
+}
+
+.dashboard-theme.dark .bg-white\/80 {
+  background-color: hsl(var(--card) / 0.8);
+}
+
+.dashboard-theme.dark .bg-white\/90 {
+  background-color: hsl(var(--card) / 0.9);
+}
+
+.dashboard-theme.dark .bg-white\/95 {
+  background-color: hsl(var(--card) / 0.95);
+}
+
+.dashboard-theme.dark [class*="text-slate-800"],
+.dashboard-theme.dark [class*="text-slate-900"],
+.dashboard-theme.dark [class*="text-slate-950"] {
+  color: hsl(var(--foreground));
+}
+
+@keyframes marketing-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes marketing-progress {
+  from {
+    width: 0;
+  }
+  to {
+    width: 82%;
+  }
+}
+
+@keyframes marketing-float-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.marketing-reveal {
+  animation: marketing-fade-up 600ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.marketing-delay-2 {
+  animation-delay: 140ms;
+}
+
+.marketing-delay-3 {
+  animation-delay: 230ms;
+}
+
+.marketing-grid {
+  background-image:
+    linear-gradient(hsl(214 32% 91% / 0.5) 1px, transparent 1px),
+    linear-gradient(90deg, hsl(214 32% 91% / 0.5) 1px, transparent 1px);
+  background-size: 46px 46px;
+  mask-image: linear-gradient(to bottom, black, transparent 90%);
+}
+
+.marketing-surface-page {
+  background-color: hsl(var(--marketing-page));
+}
+
+.marketing-surface-muted {
+  background-color: hsl(var(--marketing-muted));
+}
+
+.marketing-surface-dark {
+  background-color: hsl(var(--marketing-navy));
+}
+
+.marketing-panel-shadow {
+  box-shadow:
+    0 1px 2px rgb(15 23 42 / 0.04),
+    0 22px 60px -36px rgb(15 23 42 / 0.34);
+}
+
+.marketing-dark-grid::before {
+  position: absolute;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgb(255 255 255 / 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 0.035) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: linear-gradient(to right, transparent, black 55%, transparent);
+}
+
+.marketing-cta-panel {
+  background-color: hsl(var(--marketing-navy));
+  background-image:
+    radial-gradient(circle at 84% 16%, rgb(37 99 235 / 0.28), transparent 34%),
+    linear-gradient(135deg, hsl(222 74% 8%), hsl(220 68% 13%));
+}
+
+.marketing-progress {
+  animation: marketing-progress 900ms 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.marketing-float-card {
+  animation: marketing-float-in 550ms 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.marketing-scroll-reveal {
+  opacity: 0;
+  transform: translate3d(0, 20px, 0);
+  transition:
+    opacity 600ms cubic-bezier(0.22, 1, 0.36, 1)
+      var(--marketing-reveal-delay, 0ms),
+    transform 600ms cubic-bezier(0.22, 1, 0.36, 1)
+      var(--marketing-reveal-delay, 0ms);
+}
+
+.marketing-scroll-reveal.reveal-fade-left {
+  transform: translate3d(-22px, 0, 0);
+}
+
+.marketing-scroll-reveal.reveal-fade-right {
+  transform: translate3d(22px, 0, 0);
+}
+
+.marketing-scroll-reveal.reveal-scale-fade {
+  transform: translate3d(0, 14px, 0) scale(0.985);
+}
+
+.marketing-scroll-reveal.is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+.marketing-scroll-reveal .marketing-card-group .marketing-card {
+  opacity: 0;
+  transform: translateY(18px);
+}
+
+.marketing-scroll-reveal.is-revealed .marketing-card-group .marketing-card {
+  animation: marketing-fade-up 600ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.marketing-scroll-reveal.is-revealed
+  .marketing-card-group
+  .marketing-card:nth-child(2) {
+  animation-delay: 80ms;
+}
+
+.marketing-scroll-reveal.is-revealed
+  .marketing-card-group
+  .marketing-card:nth-child(3) {
+  animation-delay: 160ms;
+}
+
+.marketing-scroll-reveal.is-revealed
+  .marketing-card-group
+  .marketing-card:nth-child(4) {
+  animation-delay: 240ms;
+}
+
+@keyframes marketing-tab-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.marketing-tab-panel {
+  animation: marketing-tab-in 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.marketing-card {
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease,
+    border-color 220ms ease;
+}
+
+.marketing-card > :last-child {
+  transition: transform 220ms ease;
+}
+
+.marketing-card-icon {
+  transition:
+    transform 220ms ease,
+    background-color 220ms ease,
+    color 220ms ease;
+}
+
+.marketing-cta {
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease,
+    background-color 220ms ease,
+    border-color 220ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .marketing-card:hover {
+    transform: translateY(-3px);
+    border-color: hsl(214 32% 84%);
+    box-shadow: 0 24px 60px -42px rgb(15 23 42 / 0.5);
+  }
+
+  .marketing-card:hover > :last-child {
+    transform: translateY(-2px);
+  }
+
+  .marketing-card:hover .marketing-card-icon {
+    transform: translateY(-1px) scale(1.03);
+  }
+
+  .marketing-cta:hover {
+    transform: translateY(-2px);
+  }
+}
+
+.marketing-footer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border-radius: 0.25rem;
+  padding-block: 0.125rem;
+  color: hsl(215 25% 34%);
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition:
+    color 160ms ease,
+    background-color 160ms ease;
+}
+
+.marketing-footer-link:hover {
+  color: hsl(221 83% 40%);
+}
+
+.marketing-footer-link:focus-visible {
+  color: hsl(221 83% 36%);
+  background-color: hsl(214 100% 96%);
+  outline: 2px solid hsl(221 83% 53%);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .marketing-reveal,
+  .marketing-progress,
+  .marketing-float-card,
+  .marketing-tab-panel {
+    animation: none;
+  }
+
+  .marketing-scroll-reveal,
+  .marketing-scroll-reveal.reveal-fade-left,
+  .marketing-scroll-reveal.reveal-fade-right,
+  .marketing-scroll-reveal.reveal-scale-fade {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .marketing-scroll-reveal .marketing-card-group .marketing-card {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+
+  .marketing-card,
+  .marketing-card-icon,
+  .marketing-footer-link,
+  .marketing-cta,
+  .marketing-card > :last-child {
+    transition: none;
+  }
+
+  .marketing-card:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 639px) and (prefers-reduced-motion: no-preference) {
+  .marketing-scroll-reveal {
+    transform: translate3d(0, 14px, 0);
+  }
+
+  .marketing-scroll-reveal.reveal-fade-left {
+    transform: translate3d(-14px, 0, 0);
+  }
+
+  .marketing-scroll-reveal.reveal-fade-right {
+    transform: translate3d(14px, 0, 0);
+  }
+}
+
+::selection {
+  background: hsl(221.2 83.2% 53.3% / 0.16);
+}
+
+.dashboard-sidebar-shell {
+  display: none;
+}
+
+.dashboard-mobile-nav {
+  display: block;
+}
+
+@media (min-width: 80rem) {
+  .dashboard-sidebar-shell {
+    display: flex;
+  }
+
+  .dashboard-mobile-nav {
+    display: none;
+  }
+}
+
 @source "../";

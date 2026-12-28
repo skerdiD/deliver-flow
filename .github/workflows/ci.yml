@@ -114,6 +114,12 @@ jobs:
         run: npm run e2e:db
       - name: Verify Express API against real local Auth, PostgreSQL and Storage
         run: npm run e2e:backend
+      - name: Build standalone React and Express applications
+        run: npm run build
+      - name: Verify frontend route, component and source preservation coverage
+        run: npm run verify:frontend
+      - name: Run migrated React browser journeys
+        run: npm run test:e2e:react
       - name: Run browser journeys against a fresh production build
         run: npm run test:e2e
       - name: Save browser failure artifacts
