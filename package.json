@@ -44,11 +44,13 @@
     "baseline:dev": "node scripts/migration-baseline.mjs dev",
     "baseline:build": "node scripts/migration-baseline.mjs build",
     "baseline:capture": "node scripts/capture-migration-baseline.mjs",
-    "migration:inventory": "node scripts/migration-inventory.mjs",
+    "migration:inventory": "node scripts/migration-inventory.mjs && node scripts/update-backend-inventory.mjs",
     "format:check": "prettier --check frontend backend shared docs/migration scripts/*migration*.* scripts/baseline playwright.baseline.config.ts eslint.workspaces.mjs",
     "verify:foundation": "node scripts/verify-migration-foundation.mjs",
     "baseline:capture:authenticated": "playwright test --config playwright.baseline.config.ts",
-    "e2e:verify-rls": "tsx scripts/e2e.mts rls"
+    "e2e:verify-rls": "tsx scripts/e2e.mts rls",
+    "e2e:backend": "tsx scripts/e2e.mts backend-integration",
+    "verify:backend": "node scripts/verify-backend-coverage.mjs"
   },
   "dependencies": {
     "@arcjet/next": "^1.4.0",

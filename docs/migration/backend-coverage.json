@@ -1,0 +1,1597 @@
+{
+  "baseline": "9da3818d20eb0671e17c7bb7b9ae467d2bcb182b",
+  "counts": {
+    "endpoints": 82,
+    "methods": {
+      "GET": 35,
+      "POST": 29,
+      "PATCH": 9,
+      "PUT": 1,
+      "DELETE": 8
+    },
+    "actions": 50,
+    "queryEntries": 97
+  },
+  "endpoints": [
+    {
+      "method": "POST",
+      "path": "/api/admin/clients",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.createClient"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/admin/clients/:clientId",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.updateClient"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/clients/:clientId/archive",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.archiveClient"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/admin/clients/:clientId",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.deleteClient"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/invitations",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.inviteClient"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/projects",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.createProject"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/admin/projects/:projectId",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.updateProject"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/projects/:projectId/archive",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.archiveProject"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/admin/projects/:projectId",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.deleteProject"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/admin/projects/:projectId/progress",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.updateProgress"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/projects/:projectId/tasks",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.addTask"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/projects/:projectId/tasks/:taskId/complete",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.completeTask"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/admin/tasks/:taskId",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.updateTask"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/admin/tasks/:taskId",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.deleteTask"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/projects/:projectId/milestones",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.addMilestone"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/projects/:projectId/milestones/:milestoneId/complete",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.completeMilestone"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/projects/:projectId/updates",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.addUpdate"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/projects/:projectId/approvals",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.requestApproval"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/projects/:projectId/payments",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.addPayment"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/admin/projects/:projectId/payments/:paymentId/status",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.updatePaymentStatus"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/admin/approvals/:approvalId/status",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.updateApproval"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/approvals/:approvalId/cancel",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.cancelApproval"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/admin/approvals/:approvalId",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.deleteApproval"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/payments/:paymentId/void",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.voidPayment"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/admin/payments/:paymentId",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.deletePayment"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/admin/files/:fileId",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.renameFile"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/admin/files/:fileId",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.deleteFile"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/admin/feedback/:feedbackId/status",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.updateFeedbackStatus"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/feedback/:feedbackId/response",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.respondFeedback"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/feedback/:feedbackId/archive",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.archiveFeedback"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/admin/feedback/:feedbackId",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.deleteFeedback"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/notes",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.createNote"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/admin/notes/:noteId",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.deleteNote"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/admin/settings/workspace",
+      "routeFile": "backend/src/routes/admin-mutations.ts",
+      "controller": "c.updateWorkspace"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/clients",
+      "routeFile": "backend/src/routes/admin-reads.ts",
+      "controller": "c.clients"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/clients/:clientId",
+      "routeFile": "backend/src/routes/admin-reads.ts",
+      "controller": "c.client"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/invitations",
+      "routeFile": "backend/src/routes/admin-reads.ts",
+      "controller": "c.invitations"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/projects",
+      "routeFile": "backend/src/routes/admin-reads.ts",
+      "controller": "c.projects"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/projects/client-options",
+      "routeFile": "backend/src/routes/admin-reads.ts",
+      "controller": "c.projectClientOptions"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/projects/quick-actions",
+      "routeFile": "backend/src/routes/admin-reads.ts",
+      "controller": "c.quickProjects"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/projects/:projectId",
+      "routeFile": "backend/src/routes/admin-reads.ts",
+      "controller": "c.project"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/dashboard",
+      "routeFile": "backend/src/routes/admin-reads.ts",
+      "controller": "c.dashboard"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/analytics",
+      "routeFile": "backend/src/routes/admin-reads.ts",
+      "controller": "c.analytics"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/notes",
+      "routeFile": "backend/src/routes/admin-reads.ts",
+      "controller": "c.notes"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/milestones",
+      "routeFile": "backend/src/routes/admin-reads.ts",
+      "controller": "c.milestones"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/tasks",
+      "routeFile": "backend/src/routes/admin-reads.ts",
+      "controller": "c.tasks"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/feedback",
+      "routeFile": "backend/src/routes/admin-reads.ts",
+      "controller": "c.feedback"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/payments",
+      "routeFile": "backend/src/routes/admin-reads.ts",
+      "controller": "c.payments"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/files",
+      "routeFile": "backend/src/routes/admin-reads.ts",
+      "controller": "c.files"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/approvals",
+      "routeFile": "backend/src/routes/admin-reads.ts",
+      "controller": "c.approvals"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/settings",
+      "routeFile": "backend/src/routes/admin-reads.ts",
+      "controller": "c.settings"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/settings/workspace",
+      "routeFile": "backend/src/routes/admin-reads.ts",
+      "controller": "c.workspaceSettings"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/settings/team",
+      "routeFile": "backend/src/routes/admin-reads.ts",
+      "controller": "c.teamSettings"
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/session",
+      "routeFile": "backend/src/routes/auth.ts",
+      "controller": "c.session"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "routeFile": "backend/src/routes/auth.ts",
+      "controller": "c.login"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/signup",
+      "routeFile": "backend/src/routes/auth.ts",
+      "controller": "c.signup"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/demo",
+      "routeFile": "backend/src/routes/auth.ts",
+      "controller": "c.demo"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "routeFile": "backend/src/routes/auth.ts",
+      "controller": "c.logout"
+    },
+    {
+      "method": "GET",
+      "path": "/api/invitations/:token",
+      "routeFile": "backend/src/routes/auth.ts",
+      "controller": "c.preview"
+    },
+    {
+      "method": "POST",
+      "path": "/api/invitations/:token/register",
+      "routeFile": "backend/src/routes/auth.ts",
+      "controller": "c.registerInvite"
+    },
+    {
+      "method": "POST",
+      "path": "/api/invitations/:token/accept",
+      "routeFile": "backend/src/routes/auth.ts",
+      "controller": "c.acceptInvite"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/files/:fileId/download",
+      "routeFile": "backend/src/routes/files.ts",
+      "controller": "c.adminDownload"
+    },
+    {
+      "method": "GET",
+      "path": "/api/client/files/:fileId/download",
+      "routeFile": "backend/src/routes/files.ts",
+      "controller": "c.clientDownload"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/projects/:projectId/files",
+      "routeFile": "backend/src/routes/files.ts",
+      "controller": "c.uploadFile"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/files/:fileId/content",
+      "routeFile": "backend/src/routes/files.ts",
+      "controller": "c.replaceFile"
+    },
+    {
+      "method": "GET",
+      "path": "/api/health",
+      "routeFile": "backend/src/routes/index.ts",
+      "controller": "health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/internal/notifications/payments",
+      "routeFile": "backend/src/routes/index.ts",
+      "controller": "paymentNotifications"
+    },
+    {
+      "method": "POST",
+      "path": "/api/internal/notifications/payments",
+      "routeFile": "backend/src/routes/index.ts",
+      "controller": "paymentNotifications"
+    },
+    {
+      "method": "GET",
+      "path": "/api/client/overview",
+      "routeFile": "backend/src/routes/portal.ts",
+      "controller": "c.overview"
+    },
+    {
+      "method": "GET",
+      "path": "/api/client/projects",
+      "routeFile": "backend/src/routes/portal.ts",
+      "controller": "c.projects"
+    },
+    {
+      "method": "GET",
+      "path": "/api/client/projects/:projectId",
+      "routeFile": "backend/src/routes/portal.ts",
+      "controller": "c.project"
+    },
+    {
+      "method": "GET",
+      "path": "/api/client/projects/:projectId/files",
+      "routeFile": "backend/src/routes/portal.ts",
+      "controller": "c.files"
+    },
+    {
+      "method": "GET",
+      "path": "/api/client/projects/:projectId/feedback",
+      "routeFile": "backend/src/routes/portal.ts",
+      "controller": "c.feedback"
+    },
+    {
+      "method": "GET",
+      "path": "/api/client/projects/:projectId/payments",
+      "routeFile": "backend/src/routes/portal.ts",
+      "controller": "c.payments"
+    },
+    {
+      "method": "GET",
+      "path": "/api/client/projects/:projectId/approvals",
+      "routeFile": "backend/src/routes/portal.ts",
+      "controller": "c.approvals"
+    },
+    {
+      "method": "POST",
+      "path": "/api/client/projects/:projectId/feedback",
+      "routeFile": "backend/src/routes/portal.ts",
+      "controller": "c.sendFeedback"
+    },
+    {
+      "method": "POST",
+      "path": "/api/client/projects/:projectId/approvals/:approvalId/response",
+      "routeFile": "backend/src/routes/portal.ts",
+      "controller": "c.respondApproval"
+    },
+    {
+      "method": "GET",
+      "path": "/api/notifications",
+      "routeFile": "backend/src/routes/portal.ts",
+      "controller": "c.listNotifications"
+    },
+    {
+      "method": "GET",
+      "path": "/api/notifications/count",
+      "routeFile": "backend/src/routes/portal.ts",
+      "controller": "c.unreadCount"
+    },
+    {
+      "method": "GET",
+      "path": "/api/notifications/center",
+      "routeFile": "backend/src/routes/portal.ts",
+      "controller": "c.notificationCenter"
+    },
+    {
+      "method": "POST",
+      "path": "/api/notifications/:notificationId/read",
+      "routeFile": "backend/src/routes/portal.ts",
+      "controller": "c.readNotification"
+    },
+    {
+      "method": "POST",
+      "path": "/api/notifications/read-all",
+      "routeFile": "backend/src/routes/portal.ts",
+      "controller": "c.readAll"
+    }
+  ],
+  "actions": [
+    {
+      "source": "src/features/admin/clients/actions.ts",
+      "name": "createClientAction",
+      "target": "backend/src/services/admin/clients/mutations.ts",
+      "symbol": "createClientAction",
+      "endpoint": "POST /api/admin/clients",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/clients/actions.ts",
+      "name": "updateClientAction",
+      "target": "backend/src/services/admin/clients/mutations.ts",
+      "symbol": "updateClientAction",
+      "endpoint": "PATCH /api/admin/clients/:clientId",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/clients/actions.ts",
+      "name": "archiveClientAction",
+      "target": "backend/src/services/admin/clients/mutations.ts",
+      "symbol": "archiveClientAction",
+      "endpoint": "POST /api/admin/clients/:clientId/archive",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/clients/actions.ts",
+      "name": "deleteClientAction",
+      "target": "backend/src/services/admin/clients/mutations.ts",
+      "symbol": "deleteClientAction",
+      "endpoint": "DELETE /api/admin/clients/:clientId",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/clients/invite-actions.ts",
+      "name": "inviteClientAction",
+      "target": "backend/src/services/admin/clients/invite-mutations.ts",
+      "symbol": "inviteClientAction",
+      "endpoint": "POST /api/admin/invitations",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/notes/actions.ts",
+      "name": "createAdminNoteAction",
+      "target": "backend/src/services/admin/notes/mutations.ts",
+      "symbol": "createAdminNoteAction",
+      "endpoint": "POST /api/admin/notes",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/notes/actions.ts",
+      "name": "deleteAdminNoteAction",
+      "target": "backend/src/services/admin/notes/mutations.ts",
+      "symbol": "deleteAdminNoteAction",
+      "endpoint": "DELETE /api/admin/notes/:noteId",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/actions.ts",
+      "name": "updateWorkspaceNameAction",
+      "target": "backend/src/services/admin/operations/mutations.ts",
+      "symbol": "updateWorkspaceNameAction",
+      "endpoint": "PATCH /api/admin/settings/workspace",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/actions.ts",
+      "name": "markAdminTaskCompleteAction",
+      "target": "backend/src/services/admin/operations/mutations.ts",
+      "symbol": "markAdminTaskCompleteAction",
+      "endpoint": "POST /api/admin/projects/:projectId/tasks/:taskId/complete",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/actions.ts",
+      "name": "deleteTaskAction",
+      "target": "backend/src/services/admin/operations/mutations.ts",
+      "symbol": "deleteTaskAction",
+      "endpoint": "DELETE /api/admin/tasks/:taskId",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/actions.ts",
+      "name": "updateTaskAction",
+      "target": "backend/src/services/admin/operations/mutations.ts",
+      "symbol": "updateTaskAction",
+      "endpoint": "PATCH /api/admin/tasks/:taskId",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/actions.ts",
+      "name": "deleteFileAction",
+      "target": "backend/src/services/admin/operations/mutations.ts",
+      "symbol": "deleteFileAction",
+      "endpoint": "DELETE /api/admin/files/:fileId",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/actions.ts",
+      "name": "replaceFileAction",
+      "target": "backend/src/services/admin/operations/mutations.ts",
+      "symbol": "replaceFileAction",
+      "endpoint": "PUT /api/admin/files/:fileId/content",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/actions.ts",
+      "name": "renameFileAction",
+      "target": "backend/src/services/admin/operations/mutations.ts",
+      "symbol": "renameFileAction",
+      "endpoint": "PATCH /api/admin/files/:fileId",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/actions.ts",
+      "name": "voidPaymentAction",
+      "target": "backend/src/services/admin/operations/mutations.ts",
+      "symbol": "voidPaymentAction",
+      "endpoint": "POST /api/admin/payments/:paymentId/void",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/actions.ts",
+      "name": "deletePaymentAction",
+      "target": "backend/src/services/admin/operations/mutations.ts",
+      "symbol": "deletePaymentAction",
+      "endpoint": "DELETE /api/admin/payments/:paymentId",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/actions.ts",
+      "name": "updateAdminFeedbackStatusAction",
+      "target": "backend/src/services/admin/operations/mutations.ts",
+      "symbol": "updateAdminFeedbackStatusAction",
+      "endpoint": "PATCH /api/admin/feedback/:feedbackId/status",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/actions.ts",
+      "name": "respondToFeedbackAction",
+      "target": "backend/src/services/admin/operations/mutations.ts",
+      "symbol": "respondToFeedbackAction",
+      "endpoint": "POST /api/admin/feedback/:feedbackId/response",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/actions.ts",
+      "name": "archiveFeedbackAction",
+      "target": "backend/src/services/admin/operations/mutations.ts",
+      "symbol": "archiveFeedbackAction",
+      "endpoint": "POST /api/admin/feedback/:feedbackId/archive",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/actions.ts",
+      "name": "resolveFeedbackAction",
+      "target": "backend/src/services/admin/operations/mutations.ts",
+      "symbol": "resolveFeedbackAction",
+      "endpoint": "PATCH /api/admin/feedback/:feedbackId/status",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/actions.ts",
+      "name": "deleteFeedbackAction",
+      "target": "backend/src/services/admin/operations/mutations.ts",
+      "symbol": "deleteFeedbackAction",
+      "endpoint": "DELETE /api/admin/feedback/:feedbackId",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/actions.ts",
+      "name": "cancelApprovalAction",
+      "target": "backend/src/services/admin/operations/mutations.ts",
+      "symbol": "cancelApprovalAction",
+      "endpoint": "POST /api/admin/approvals/:approvalId/cancel",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/actions.ts",
+      "name": "updateApprovalStatusAction",
+      "target": "backend/src/services/admin/operations/mutations.ts",
+      "symbol": "updateApprovalStatusAction",
+      "endpoint": "PATCH /api/admin/approvals/:approvalId/status",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/actions.ts",
+      "name": "approveApprovalAction",
+      "target": "backend/src/services/admin/operations/mutations.ts",
+      "symbol": "approveApprovalAction",
+      "endpoint": "PATCH /api/admin/approvals/:approvalId/status",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/actions.ts",
+      "name": "rejectApprovalAction",
+      "target": "backend/src/services/admin/operations/mutations.ts",
+      "symbol": "rejectApprovalAction",
+      "endpoint": "PATCH /api/admin/approvals/:approvalId/status",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/actions.ts",
+      "name": "deleteApprovalAction",
+      "target": "backend/src/services/admin/operations/mutations.ts",
+      "symbol": "deleteApprovalAction",
+      "endpoint": "DELETE /api/admin/approvals/:approvalId",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/actions.ts",
+      "name": "createProjectAction",
+      "target": "backend/src/services/admin/projects/mutations.ts",
+      "symbol": "createProjectAction",
+      "endpoint": "POST /api/admin/projects",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/actions.ts",
+      "name": "updateProjectAction",
+      "target": "backend/src/services/admin/projects/mutations.ts",
+      "symbol": "updateProjectAction",
+      "endpoint": "PATCH /api/admin/projects/:projectId",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/actions.ts",
+      "name": "archiveProjectAction",
+      "target": "backend/src/services/admin/projects/mutations.ts",
+      "symbol": "archiveProjectAction",
+      "endpoint": "POST /api/admin/projects/:projectId/archive",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/actions.ts",
+      "name": "deleteProjectAction",
+      "target": "backend/src/services/admin/projects/mutations.ts",
+      "symbol": "deleteProjectAction",
+      "endpoint": "DELETE /api/admin/projects/:projectId",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/actions.ts",
+      "name": "updateProjectProgressAction",
+      "target": "backend/src/services/admin/projects/mutations.ts",
+      "symbol": "updateProjectProgressAction",
+      "endpoint": "PATCH /api/admin/projects/:projectId/progress",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/actions.ts",
+      "name": "addTaskAction",
+      "target": "backend/src/services/admin/projects/mutations.ts",
+      "symbol": "addTaskAction",
+      "endpoint": "POST /api/admin/projects/:projectId/tasks",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/actions.ts",
+      "name": "markTaskCompleteAction",
+      "target": "backend/src/services/admin/projects/mutations.ts",
+      "symbol": "markTaskCompleteAction",
+      "endpoint": "POST /api/admin/projects/:projectId/tasks/:taskId/complete",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/actions.ts",
+      "name": "addMilestoneAction",
+      "target": "backend/src/services/admin/projects/mutations.ts",
+      "symbol": "addMilestoneAction",
+      "endpoint": "POST /api/admin/projects/:projectId/milestones",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/actions.ts",
+      "name": "markMilestoneCompleteAction",
+      "target": "backend/src/services/admin/projects/mutations.ts",
+      "symbol": "markMilestoneCompleteAction",
+      "endpoint": "POST /api/admin/projects/:projectId/milestones/:milestoneId/complete",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/actions.ts",
+      "name": "addUpdateAction",
+      "target": "backend/src/services/admin/projects/mutations.ts",
+      "symbol": "addUpdateAction",
+      "endpoint": "POST /api/admin/projects/:projectId/updates",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/actions.ts",
+      "name": "requestProjectApprovalAction",
+      "target": "backend/src/services/admin/projects/mutations.ts",
+      "symbol": "requestProjectApprovalAction",
+      "endpoint": "POST /api/admin/projects/:projectId/approvals",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/actions.ts",
+      "name": "addProjectPaymentAction",
+      "target": "backend/src/services/admin/projects/mutations.ts",
+      "symbol": "addProjectPaymentAction",
+      "endpoint": "POST /api/admin/projects/:projectId/payments",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/actions.ts",
+      "name": "updateProjectPaymentStatusAction",
+      "target": "backend/src/services/admin/projects/mutations.ts",
+      "symbol": "updateProjectPaymentStatusAction",
+      "endpoint": "PATCH /api/admin/projects/:projectId/payments/:paymentId/status",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/actions.ts",
+      "name": "uploadProjectFileAction",
+      "target": "backend/src/services/admin/projects/mutations.ts",
+      "symbol": "uploadProjectFileAction",
+      "endpoint": "POST /api/admin/projects/:projectId/files",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/auth/actions.ts",
+      "name": "signOutAction",
+      "target": "backend/src/services/auth/session.ts",
+      "symbol": "logout",
+      "endpoint": "POST /api/auth/logout",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/auth/actions.ts",
+      "name": "demoLoginAction",
+      "target": "backend/src/services/auth/session.ts",
+      "symbol": "demoLogin",
+      "endpoint": "POST /api/auth/demo",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/auth/actions.ts",
+      "name": "createOwnerSignupAction",
+      "target": "backend/src/services/auth/session.ts",
+      "symbol": "signup",
+      "endpoint": "POST /api/auth/signup",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/actions.ts",
+      "name": "sendClientFeedbackAction",
+      "target": "backend/src/services/client/portal/mutations.ts",
+      "symbol": "sendClientFeedbackAction",
+      "endpoint": "POST /api/client/projects/:projectId/feedback",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/actions.ts",
+      "name": "approveMilestoneAction",
+      "target": "backend/src/services/client/portal/mutations.ts",
+      "symbol": "approveMilestoneAction",
+      "endpoint": "POST /api/client/projects/:projectId/approvals/:approvalId/response",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/actions.ts",
+      "name": "requestChangesAction",
+      "target": "backend/src/services/client/portal/mutations.ts",
+      "symbol": "requestChangesAction",
+      "endpoint": "POST /api/client/projects/:projectId/approvals/:approvalId/response",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/invitations/actions.ts",
+      "name": "acceptInviteAction",
+      "target": "backend/src/services/invitations/api.ts",
+      "symbol": "register",
+      "endpoint": "POST /api/invitations/:token/register",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/invitations/actions.ts",
+      "name": "acceptSignedInInviteAction",
+      "target": "backend/src/services/invitations/api.ts",
+      "symbol": "accept",
+      "endpoint": "POST /api/invitations/:token/accept",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/notifications/actions.ts",
+      "name": "markNotificationAsReadAction",
+      "target": "backend/src/services/notifications/mutations.ts",
+      "symbol": "markNotificationAsReadAction",
+      "endpoint": "POST /api/notifications/:notificationId/read",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/notifications/actions.ts",
+      "name": "markAllNotificationsAsReadAction",
+      "target": "backend/src/services/notifications/mutations.ts",
+      "symbol": "markAllNotificationsAsReadAction",
+      "endpoint": "POST /api/notifications/read-all",
+      "status": "Implemented"
+    }
+  ],
+  "queries": [
+    {
+      "source": "src/app/api/admin/files/[fileId]/download/route.ts",
+      "name": "GET",
+      "target": "backend/src/services/files/admin-download.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/app/api/client/files/[fileId]/download/route.ts",
+      "name": "GET",
+      "target": "backend/src/services/files/client-download.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/app/login/login-form.tsx",
+      "name": "LoginForm",
+      "target": "backend/src/services/auth/session.ts",
+      "endpoint": null,
+      "status": "Implemented",
+      "note": "Password login service implemented; original form migration remains Phase 3."
+    },
+    {
+      "source": "src/components/layouts/client-project-controls.tsx",
+      "name": "buildAllProjectsHref",
+      "target": "frontend/src/routes (Phase 3 URL helper; no database operation)",
+      "endpoint": null,
+      "status": "Pending",
+      "note": "Inventory heuristic counted URLSearchParams.set; browser URL helper, no server query."
+    },
+    {
+      "source": "src/db/reset-demo.ts",
+      "name": "main",
+      "target": "src/db/reset-demo.ts",
+      "endpoint": null,
+      "status": "Implemented",
+      "note": "Retained administration CLI; no Next runtime imports."
+    },
+    {
+      "source": "src/db/seed-screenshot-account.ts",
+      "name": "main",
+      "target": "src/db/seed-screenshot-account.ts",
+      "endpoint": null,
+      "status": "Implemented",
+      "note": "Retained administration CLI; no Next runtime imports."
+    },
+    {
+      "source": "src/db/seed.ts",
+      "name": "main",
+      "target": "src/db/seed.ts",
+      "endpoint": null,
+      "status": "Implemented",
+      "note": "Retained administration CLI; no Next runtime imports."
+    },
+    {
+      "source": "src/features/admin/analytics/analytics-data.ts",
+      "name": "getAnalyticsPageData",
+      "target": "backend/src/services/admin/analytics/analytics-data.ts",
+      "endpoint": "/api/admin/analytics?range=:range",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/clients/clients-data.ts",
+      "name": "getClientProjects",
+      "target": "backend/src/services/admin/clients/clients-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/clients/clients-data.ts",
+      "name": "getAdminClients",
+      "target": "backend/src/services/admin/clients/clients-data.ts",
+      "endpoint": "/api/admin/clients",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/clients/clients-data.ts",
+      "name": "getAdminClientById",
+      "target": "backend/src/services/admin/clients/clients-data.ts",
+      "endpoint": "/api/admin/clients/:clientId",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/clients/clients-data.ts",
+      "name": "createAdminClient",
+      "target": "backend/src/services/admin/clients/clients-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/clients/clients-data.ts",
+      "name": "updateAdminClient",
+      "target": "backend/src/services/admin/clients/clients-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/clients/clients-data.ts",
+      "name": "archiveAdminClient",
+      "target": "backend/src/services/admin/clients/clients-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/clients/clients-data.ts",
+      "name": "deleteAdminClient",
+      "target": "backend/src/services/admin/clients/clients-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/clients/invite-data.ts",
+      "name": "getAdminClientInvites",
+      "target": "backend/src/services/admin/clients/invite-data.ts",
+      "endpoint": "/api/admin/invitations",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/clients/invite-data.ts",
+      "name": "createClientInvite",
+      "target": "backend/src/services/admin/clients/invite-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/clients/invite-data.ts",
+      "name": "expirePendingClientInvites",
+      "target": "backend/src/services/admin/clients/invite-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/dashboard/admin-dashboard-data.ts",
+      "name": "getProjectSupportMaps",
+      "target": "backend/src/services/admin/dashboard/admin-dashboard-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/dashboard/admin-dashboard-data.ts",
+      "name": "getAdminDashboardData",
+      "target": "backend/src/services/admin/dashboard/admin-dashboard-data.ts",
+      "endpoint": "/api/admin/dashboard",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/notes/notes-data.ts",
+      "name": "getAdminNotes",
+      "target": "backend/src/services/admin/notes/notes-data.ts",
+      "endpoint": "/api/admin/notes",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/admin-operations-data.ts",
+      "name": "getProjectClientMap",
+      "target": "backend/src/services/admin/operations/admin-operations-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/admin-operations-data.ts",
+      "name": "getAdminMilestonesPageData",
+      "target": "backend/src/services/admin/operations/admin-operations-data.ts",
+      "endpoint": "/api/admin/milestones",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/admin-operations-data.ts",
+      "name": "getAdminTasksPageData",
+      "target": "backend/src/services/admin/operations/admin-operations-data.ts",
+      "endpoint": "/api/admin/tasks",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/admin-operations-data.ts",
+      "name": "getAdminFeedbackPageData",
+      "target": "backend/src/services/admin/operations/admin-operations-data.ts",
+      "endpoint": "/api/admin/feedback",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/admin-operations-data.ts",
+      "name": "getAdminPaymentsPageData",
+      "target": "backend/src/services/admin/operations/admin-operations-data.ts",
+      "endpoint": "/api/admin/payments",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/admin-operations-data.ts",
+      "name": "getAdminFilesPageData",
+      "target": "backend/src/services/admin/operations/admin-operations-data.ts",
+      "endpoint": "/api/admin/files",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/admin-operations-data.ts",
+      "name": "getAdminApprovalsPageData",
+      "target": "backend/src/services/admin/operations/admin-operations-data.ts",
+      "endpoint": "/api/admin/approvals",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/admin-operations-data.ts",
+      "name": "getAdminSettingsData",
+      "target": "backend/src/services/admin/operations/admin-operations-data.ts",
+      "endpoint": "/api/admin/settings",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/admin-operations-data.ts",
+      "name": "getAdminWorkspaceSettingsData",
+      "target": "backend/src/services/admin/operations/admin-operations-data.ts",
+      "endpoint": "/api/admin/settings/workspace",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/operations/admin-operations-data.ts",
+      "name": "getAdminTeamSettingsData",
+      "target": "backend/src/services/admin/operations/admin-operations-data.ts",
+      "endpoint": "/api/admin/settings/team",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/projects-data.ts",
+      "name": "getProjectClient",
+      "target": "backend/src/services/admin/projects/projects-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/projects-data.ts",
+      "name": "getProjectParts",
+      "target": "backend/src/services/admin/projects/projects-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/projects-data.ts",
+      "name": "getAdminProjects",
+      "target": "backend/src/services/admin/projects/projects-data.ts",
+      "endpoint": "/api/admin/projects",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/projects-data.ts",
+      "name": "getAdminProjectById",
+      "target": "backend/src/services/admin/projects/projects-data.ts",
+      "endpoint": "/api/admin/projects/:projectId",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/projects-data.ts",
+      "name": "getProjectClientOptions",
+      "target": "backend/src/services/admin/projects/projects-data.ts",
+      "endpoint": "/api/admin/projects/client-options",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/projects-data.ts",
+      "name": "getAdminQuickActionProjects",
+      "target": "backend/src/services/admin/projects/projects-data.ts",
+      "endpoint": "/api/admin/projects/quick-actions",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/projects-data.ts",
+      "name": "replaceProjectPaymentSummary",
+      "target": "backend/src/services/admin/projects/projects-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/projects-data.ts",
+      "name": "createAdminProject",
+      "target": "backend/src/services/admin/projects/projects-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/projects-data.ts",
+      "name": "updateAdminProject",
+      "target": "backend/src/services/admin/projects/projects-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/projects-data.ts",
+      "name": "updateProjectProgress",
+      "target": "backend/src/services/admin/projects/projects-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/projects-data.ts",
+      "name": "addProjectTask",
+      "target": "backend/src/services/admin/projects/projects-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/projects-data.ts",
+      "name": "markProjectTaskComplete",
+      "target": "backend/src/services/admin/projects/projects-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/projects-data.ts",
+      "name": "addProjectMilestone",
+      "target": "backend/src/services/admin/projects/projects-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/projects-data.ts",
+      "name": "markProjectMilestoneComplete",
+      "target": "backend/src/services/admin/projects/projects-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/projects-data.ts",
+      "name": "addProjectUpdate",
+      "target": "backend/src/services/admin/projects/projects-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/projects-data.ts",
+      "name": "archiveAdminProject",
+      "target": "backend/src/services/admin/projects/projects-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/admin/projects/projects-data.ts",
+      "name": "deleteAdminProject",
+      "target": "backend/src/services/admin/projects/projects-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/portal-data.ts",
+      "name": "getClientPortalAssignments",
+      "target": "backend/src/services/client/portal/portal-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/portal-data.ts",
+      "name": "getClientAssignedProjects",
+      "target": "backend/src/services/client/portal/portal-data.ts",
+      "endpoint": "/api/client/projects",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/portal-data.ts",
+      "name": "getSelectedClientProject",
+      "target": "backend/src/services/client/portal/portal-data.ts",
+      "endpoint": "/api/client/projects?projectId=:projectId",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/portal-data.ts",
+      "name": "getClientPortalAssignmentById",
+      "target": "backend/src/services/client/portal/portal-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/portal-data.ts",
+      "name": "buildClientPortalProject",
+      "target": "backend/src/services/client/portal/portal-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/portal-data.ts",
+      "name": "buildClientPortalDashboardProjects",
+      "target": "backend/src/services/client/portal/portal-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/portal-data.ts",
+      "name": "getClientPortalDashboardState",
+      "target": "backend/src/services/client/portal/portal-data.ts",
+      "endpoint": "/api/client/overview",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/portal-data.ts",
+      "name": "getClientPortalState",
+      "target": "backend/src/services/client/portal/portal-data.ts",
+      "endpoint": "/api/client/overview",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/portal-data.ts",
+      "name": "getClientPortalProjects",
+      "target": "backend/src/services/client/portal/portal-data.ts",
+      "endpoint": "/api/client/projects",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/portal-data.ts",
+      "name": "getLatestClientPortalProject",
+      "target": "backend/src/services/client/portal/portal-data.ts",
+      "endpoint": "/api/client/overview",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/portal-data.ts",
+      "name": "getLatestClientPortalProjectId",
+      "target": "backend/src/services/client/portal/portal-data.ts",
+      "endpoint": "/api/client/projects",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/portal-data.ts",
+      "name": "getClientPortalProjectById",
+      "target": "backend/src/services/client/portal/portal-data.ts",
+      "endpoint": "/api/client/projects/:projectId",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/portal-data.ts",
+      "name": "getClientPortalProjectFilesById",
+      "target": "backend/src/services/client/portal/portal-data.ts",
+      "endpoint": "/api/client/projects/:projectId/files",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/portal-data.ts",
+      "name": "getClientPortalProjectFeedbackById",
+      "target": "backend/src/services/client/portal/portal-data.ts",
+      "endpoint": "/api/client/projects/:projectId/feedback",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/portal-data.ts",
+      "name": "getClientPortalProjectApprovalsById",
+      "target": "backend/src/services/client/portal/portal-data.ts",
+      "endpoint": "/api/client/projects/:projectId/approvals",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/portal-data.ts",
+      "name": "getClientPortalProjectPaymentsById",
+      "target": "backend/src/services/client/portal/portal-data.ts",
+      "endpoint": "/api/client/projects/:projectId/payments",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/portal-data.ts",
+      "name": "getClientPortalProject",
+      "target": "backend/src/services/client/portal/portal-data.ts",
+      "endpoint": "/api/client/overview",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/portal-data.ts",
+      "name": "addClientFeedback",
+      "target": "backend/src/services/client/portal/portal-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/client/portal/portal-data.ts",
+      "name": "respondToClientApproval",
+      "target": "backend/src/services/client/portal/portal-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/invitations/invite-data.ts",
+      "name": "getInvitePreview",
+      "target": "backend/src/services/invitations/invite-data.ts",
+      "endpoint": "/api/invitations/:token",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/invitations/invite-data.ts",
+      "name": "acceptClientInvite",
+      "target": "backend/src/services/invitations/invite-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/invitations/invite-data.ts",
+      "name": "acceptClientInviteWithPassword",
+      "target": "backend/src/services/invitations/invite-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/invitations/invite-data.ts",
+      "name": "getInviteByToken",
+      "target": "backend/src/services/invitations/invite-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/invitations/invite-data.ts",
+      "name": "markInviteExpired",
+      "target": "backend/src/services/invitations/invite-data.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/invitations/token.ts",
+      "name": "hashInviteToken",
+      "target": "backend/src/services/invitations/token.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/notifications/notification-service.ts",
+      "name": "verifyProjectWorkspace",
+      "target": "backend/src/services/notifications/notification-service.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/notifications/notification-service.ts",
+      "name": "getVerifiedRecipientProfileIds",
+      "target": "backend/src/services/notifications/notification-service.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/notifications/notification-service.ts",
+      "name": "verifyActorProfile",
+      "target": "backend/src/services/notifications/notification-service.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/notifications/notification-service.ts",
+      "name": "createNotification",
+      "target": "backend/src/services/notifications/notification-service.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/notifications/notification-service.ts",
+      "name": "createNotificationsForRecipients",
+      "target": "backend/src/services/notifications/notification-service.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/notifications/notification-service.ts",
+      "name": "getAssignedClientRecipientProfileIds",
+      "target": "backend/src/services/notifications/notification-service.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/notifications/notification-service.ts",
+      "name": "getWorkspaceOwnerRecipientProfileIds",
+      "target": "backend/src/services/notifications/notification-service.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/notifications/notification-service.ts",
+      "name": "listNotificationsForCurrentUser",
+      "target": "backend/src/services/notifications/notification-service.ts",
+      "endpoint": "/api/notifications",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/notifications/notification-service.ts",
+      "name": "countUnreadNotificationsForCurrentUser",
+      "target": "backend/src/services/notifications/notification-service.ts",
+      "endpoint": "/api/notifications/count",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/notifications/notification-service.ts",
+      "name": "getNotificationCenterState",
+      "target": "backend/src/services/notifications/notification-service.ts",
+      "endpoint": "/api/notifications/center",
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/notifications/notification-service.ts",
+      "name": "markNotificationAsReadForCurrentUser",
+      "target": "backend/src/services/notifications/notification-service.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/notifications/notification-service.ts",
+      "name": "markAllNotificationsAsReadForCurrentUser",
+      "target": "backend/src/services/notifications/notification-service.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/notifications/payment-notifications.ts",
+      "name": "getPaymentNotificationCandidates",
+      "target": "backend/src/services/notifications/payment-notifications.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/projects/activity.ts",
+      "name": "getProjectWorkspaceId",
+      "target": "backend/src/services/projects/activity.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/projects/activity.ts",
+      "name": "logProjectActivity",
+      "target": "backend/src/services/projects/activity.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/projects/activity.ts",
+      "name": "recordClientViewEvent",
+      "target": "backend/src/services/projects/activity.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/projects/file-security.server.ts",
+      "name": "createProjectFileChecksum",
+      "target": "backend/src/services/projects/file-security.server.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/projects/project-files.server.ts",
+      "name": "reserveWorkspaceStorageBytes",
+      "target": "backend/src/services/projects/project-files.server.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/projects/project-files.server.ts",
+      "name": "releaseWorkspaceStorageBytes",
+      "target": "backend/src/services/projects/project-files.server.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/projects/project-files.server.ts",
+      "name": "queueProjectFileCleanupJob",
+      "target": "backend/src/services/projects/project-files.server.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/features/projects/project-files.server.ts",
+      "name": "notifyProjectFileAvailable",
+      "target": "backend/src/services/projects/project-files.server.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/lib/supabase/auth.ts",
+      "name": "getAuthState",
+      "target": "backend/src/services/auth/identity.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/lib/supabase/auth.ts",
+      "name": "requireAdminWorkspace",
+      "target": "backend/src/services/auth/identity.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    },
+    {
+      "source": "src/lib/supabase/middleware.ts",
+      "name": "updateSession",
+      "target": "backend/src/middleware/authentication.ts",
+      "endpoint": null,
+      "status": "Implemented"
+    }
+  ]
+}

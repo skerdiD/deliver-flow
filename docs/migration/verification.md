@@ -1,4 +1,6 @@
-# Phase 1 verification
+# Migration verification
+
+## Phase 1 (historical)
 
 All results below are from local execution on December 26, 2026, Windows/PowerShell, Node 22.14.0 and npm 10.9.2. No production credentials/data, remote database, deployment, commit or push was used. Original Git commit: `9da3818d20eb0671e17c7bb7b9ae467d2bcb182b`; initial Git status only ` M AGENTS.md`.
 
@@ -93,3 +95,37 @@ The dedicated Supabase stack was stopped **with backup** using the pinned CLI, a
 - Original dependency advisories remain: 28 moderate, 13 high and 4 critical across retained legacy/transitive dependencies. The Node Arcjet adapter inherits advisories also present in the old Arcjet stack; newer releases require Node ≥22.21. Review as a separate supported-runtime/security update.
 - Vite warns about a >500kB chunk; later feature routing should introduce intentional code splitting. Original analytics logs Recharts initial container-size warnings; no baseline assertions were weakened to suppress them.
 - Chromium was tested; Firefox/WebKit were not. Authenticated capture is baseline evidence, not a comprehensive accessibility or pixel-parity certification.
+
+## Phase 2 ? December 28, 2026
+
+Windows/PowerShell, Node 22.14.0, npm 10.9.2. All database/Auth/Storage actions used the guarded local deliver-flow-e2e stack at 127.0.0.1:55421/55422 with its disposable marker. No production database, external app mutation, deployment, commit or push was used. Source baseline remains 9da3818d20eb0671e17c7bb7b9ae467d2bcb182b.
+
+| Command / check           | Actual result                                                                                                                                                                                                               |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| npm run e2e:db            | Started dedicated local Supabase; existing E2E environment backed up without printing credentials.                                                                                                                          |
+| npm run verify:backend    | Passed: 82 endpoints (35 GET / 29 POST / 9 PATCH / 1 PUT / 8 DELETE), all 50 original actions, all 97 query/helper entries accounted for. One catalog heuristic entry is a browser URLSearchParams helper awaiting Phase 3. |
+| npm test                  | Passed: 117 original unit tests, 10 frontend tests, initially 64 backend tests. Final backend run after configuration coverage: **68 passed / 15 suites**; total current unit coverage **195**.                             |
+| npm run e2e:backend       | **42 real integration tests passed**, with no Auth or database mocks.                                                                                                                                                       |
+| npm run e2e:integration   | **35 original integration tests passed / 3 suites**.                                                                                                                                                                        |
+| npm run e2e:verify-rls    | Passed: 18 application tables, 33 policies, 12 functions, grants and private Storage; role owns all 18 tables and bypasses RLS.                                                                                             |
+| npm run typecheck         | Passed strict frontend/backend/shared checks.                                                                                                                                                                               |
+| npm run lint              | Passed frontend/backend/shared lint.                                                                                                                                                                                        |
+| npm run legacy:lint       | Passed; an initially unused script import warning was removed.                                                                                                                                                              |
+| npm run build             | Passed frontend Vite and standalone Express production builds; existing frontend chunk-size warning remains. Final backend rebuild also passed after empty-config default fix.                                              |
+| npm run test:e2e          | **6 Chromium journeys passed**, including fresh original production build and its TypeScript check.                                                                                                                         |
+| npm run verify:foundation | Passed independent built Node startup/health, Vite preview, browser mount, same-origin proxy, tokens/logo and exact favicon. See evidence/phase2-foundation-smoke.json.                                                     |
+| npm audit --json          | Completed: **45 inherited findings** (28 moderate, 13 high, 4 critical), unchanged from Phase 1; evidence/phase2-dependency-audit.json. No broad dependency upgrade applied.                                                |
+
+The REST suite verifies trusted login/session/signup/demo/logout; unlinked-client invite acceptance; owner-role conversion and email-mismatch rejection; expired/reused/pending invitation behavior; active-client eligibility; all owner read DTOs; cross-workspace/client/unassigned-project denial; field validation and ignored actor/workspace overrides; client/project CRUD and assignment/payment summaries; task/milestone/update/activity workflows; feedback response/status/archive/delete; approval races, response/milestone/notification effects and real database rollback; private notes; notification recipient isolation/read/count/center; workspace settings; extension/MIME/signature/size/multiple-file/quota rejection; real private signed download, visibility, replacement/deletion and quota deltas; metadata-insert failure compensation; cents/analytics and cron deduplication; concurrent cookie refresh, cookie conversion and revoked refresh denial; real seeded demo logins and destructive guards.
+
+Database failure tests create fixture-scoped temporary triggers only after verifying the disposable marker, then remove them in finally blocks. All service/database authorization remains real. Read DTOs pass exact shared runtime schemas; dashboard iconKey values retain the original icon identities. Ten baseline business/validation test suites also run against the migrated backend/shared modules with their original assertions.
+
+Implementation failures were resolved rather than bypassed: Vitest initially needed canonical-schema alias resolution; an analytics assertion initially omitted the original retained historical revenue of a soft-deleted fixture project; startup smoke exposed empty optional numeric values being coerced to zero. Alias resolution, source-correct expectations and default preprocessing were fixed, with added configuration regression tests. An audit-output decoding issue on Windows was resolved by reading its actual UTF-16 encoding; the advisory findings were retained.
+
+Full React product/visual parity is not claimed. No product UI was migrated in Phase 2. Browser tests exercise the preserved original app, while REST integration tests exercise the replacement backend. Not every provider/network failure permutation is exercised. Storage cleanup-job persistence remains implemented, but there is no new cleanup scheduler; outbound invitation email remains unconfigured as in baseline.
+
+External verification gaps: live Arcjet decisions and Sentry delivery, production HTTPS/proxy/cookie topology, scheduler provisioning, remote CI, Firefox/WebKit and real POSIX shutdown remain Pending. Access-token behavior follows Supabase JWT expiration; the passing revocation check forces expiration and verifies the revoked refresh credential is rejected, without claiming immediate revocation of an already-issued JWT. Existing dependency advisories remain explicitly unresolved.
+
+Phase 3 must wire the existing React components to typed feature APIs/TanStack Query, identity-specific cache clearing and invalidation, protected/canonical route behavior, public SEO/prerendering and the saved desktop/tablet/mobile visual baselines.
+
+Final preservation check: all 325 cataloged original source/schema/migration/asset files match their baseline hashes. Lockfile dry-run, formatting and git diff --check passed. Fixture cleanup additionally checks trigger-created invitation workspaces, cleanup jobs and failure triggers, while preserving the pre-existing all-zero legacy workspace; see evidence/phase2-fixture-cleanup.json and evidence/phase2-verification.json. The guarded stack is stopped with a backup and the pre-existing ignored E2E environment restored after verification.

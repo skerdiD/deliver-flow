@@ -3,9 +3,17 @@ import arcjet, { detectBot, shield, tokenBucket } from "@arcjet/node";
 import type { Environment } from "../config/env.js";
 import { AppError } from "../lib/app-error.js";
 
-export function csrfProtection(origins: string[]): RequestHandler {
+export function csrfProtection(
+  origins: string[],
+  authenticatedMachinePath?: string,
+): RequestHandler {
   return (request, _response, next) => {
     if (["GET", "HEAD", "OPTIONS"].includes(request.method)) {
+      next();
+      return;
+    }
+    // This exact route has already passed dedicated secret middleware in app.ts.
+    if (authenticatedMachinePath && request.path === authenticatedMachinePath) {
       next();
       return;
     }

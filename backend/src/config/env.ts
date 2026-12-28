@@ -9,6 +9,8 @@ const optionalUrl = z.preprocess(
   (value) => (value === "" ? undefined : value),
   z.url().optional(),
 );
+const defaultedNumber = (schema: z.ZodType<number>) =>
+  z.preprocess((value) => (value === "" ? undefined : value), schema);
 const envSchema = z
   .object({
     NODE_ENV: z
@@ -45,6 +47,21 @@ const envSchema = z
     SUPABASE_URL: optionalUrl,
     SUPABASE_ANON_KEY: optionalText,
     SUPABASE_SERVICE_ROLE_KEY: optionalText,
+    APP_URL: optionalUrl,
+    NOTIFICATIONS_CRON_SECRET: optionalText,
+    CRON_SECRET: optionalText,
+    NOTIFICATION_PAYMENT_DUE_WINDOW_DAYS: defaultedNumber(
+      z.coerce.number().int().min(1).max(30).default(3),
+    ),
+    PROJECT_FILE_MAX_UPLOAD_BYTES: defaultedNumber(
+      z.coerce.number().int().positive().default(26214400),
+    ),
+    PROJECT_FILE_SIGNED_URL_TTL_SECONDS: defaultedNumber(
+      z.coerce.number().int().min(60).max(300).default(120),
+    ),
+    PROJECT_FILE_WORKSPACE_QUOTA_BYTES: defaultedNumber(
+      z.coerce.number().int().positive().default(1073741824),
+    ),
     ARCJET_KEY: optionalText,
     SENTRY_DSN: optionalUrl,
   })
@@ -74,6 +91,17 @@ const envSchema = z
         code: "custom",
         path: ["SUPABASE_URL"],
         message: "HTTP Supabase URL required",
+      });
+    }
+    if (
+      env.APP_URL &&
+      (!env.FRONTEND_ORIGINS.includes(env.APP_URL) ||
+        new URL(env.APP_URL).origin !== env.APP_URL)
+    ) {
+      context.addIssue({
+        code: "custom",
+        path: ["APP_URL"],
+        message: "App URL must be an allowed exact frontend origin",
       });
     }
     if (env.NODE_ENV === "production") {

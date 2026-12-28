@@ -1,6 +1,6 @@
 # Migration progress
 
-Phase 1 implementation is complete. Product migration and external/production verification remain explicitly Pending below.
+Phase 2 backend implementation is complete. Phase 1 records below remain historical evidence; the current backend status is recorded in the Phase 2 section at the end. Frontend migration and external/production verification remain Pending.
 
 ## Baseline and phase boundary
 
@@ -77,3 +77,19 @@ Final build, typecheck, lint, formatting, unit/integration/browser and source-pr
 4. Port the payment notification cron with its secret and dedupe behavior. Do not invent a file-cleanup worker or email integration absent from baseline.
 5. Add endpoint contract and cross-workspace/client/integration tests while retaining all original assertions. Validate exact DTOs and dashboard icon-key serialization before frontend consumers switch.
 6. Continue inventory/status updates; later page migration must reuse existing components, preserve URLs/query behavior, add prerendered public SEO before cutover, and compare against captured desktop/tablet/mobile baselines. Remove Next only in the final verified cleanup phase.
+
+## Phase 2 ? complete Express backend (December 28, 2026)
+
+Implemented all 50 baseline actions and the required server data operations across **82 endpoints**: 35 GET, 29 POST, 9 PATCH, 1 PUT and 8 DELETE. [backend-coverage.json](backend-coverage.json) contains every method/path/controller and the full action/query mapping. Modules cover Auth/session/signup/demo/logout, invitations, workspace/profile/team reads, clients, projects/assignment/progress, tasks, milestones, updates, files, payments, feedback, approvals, personal notes, notifications, view/activity auditing, dashboards/analytics and the payment cron. No required product business operation depends on Next. Original source remains available for comparison; React product migration was not started.
+
+Named Express controllers handle HTTP and validated inputs; services preserve existing scoped Drizzle queries, DTO mapping, messages, lifecycle predicates, status translations, timestamps, transactions, activity, notifications and demo restrictions. Shared browser-safe schemas/types include 22 exact response DTO validators, auth DTOs, form validation and file policy. A repeatable schema generator checks concrete types and refuses unknown/circular shapes. No React/Next runtime imports remain in backend or shared code.
+
+Sessions use the Phase 1 same-origin HttpOnly cookie architecture. Real local tests cover password login, trusted profile/role resolution, inactive-client denial, owner signup, demo identities, logout, expired-session refresh, concurrent refresh and invitation completion. Old cookie names are rewritten with HttpOnly/security flags. Services receive database/session/config through a Node AsyncLocalStorage request scope; memoization is per-request and cleared after identity changes, never global. This replaces React cache without passing Express objects into services.
+
+Storage uses Busboy with one bounded file, bounded fields/parts/headers/total request bytes, the original extension/MIME/signature validator, randomized managed paths, checksums, private storage, 120-second signed downloads, quota reservations/deltas, rollback and persistent cleanup compensation. Conditional file transitions prevent concurrent replacement/deletion from releasing quota twice; project deletion locks the existing project. Notification failures after a committed replacement no longer remove its active object. Missing storage credentials fail before reserving quota.
+
+Source/contract discrepancies resolved at the new REST boundary: accepted legacy non-UUID route strings return safe 404s; duplicate client email returns 409; invitation errors are allowlisted instead of exposing raw DB errors; conflicting approval requests serialize on the project row; signed-in invite updates are conditional on client role/email, block cross-workspace linked clients, lock pending invitations and roll back partial acceptance. These strengthen the documented boundaries without changing product design, schema or migrations. Historical paid revenue on soft-deleted projects remains as in baseline analytics; project payment-summary replacement remains a separate operation as in the actual source.
+
+Local checks: 195 unit tests (117 legacy, 10 frontend, 68 backend); 42 real REST integration tests; 35 original DB/Auth/RLS/Storage integration tests. Typecheck, lint and standalone production build passed. RLS catalog passed: 18 tables, 33 policies, 12 functions; the local Drizzle role bypasses RLS, so service authorization remains mandatory. See verification.md for final command results, browser/startup checks and limits.
+
+No commits, pushes, deployments, production database access or schema changes. Phase 3: consume these APIs through feature adapters/TanStack Query, wire identity cache invalidation and role/query redirects, reuse existing React components, preserve metadata/prerendering, and compare against the retained screenshots. Live Arcjet/Sentry delivery, production cookie/proxy/scheduler configuration and remote CI remain external verification gaps. Invitation email and a scheduled file-cleanup worker were absent in baseline and were not invented.

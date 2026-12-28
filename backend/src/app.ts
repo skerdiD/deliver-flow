@@ -12,12 +12,31 @@ import {
 import { errorHandler, notFound } from "./middleware/errors.js";
 import { arcjetProtection, csrfProtection } from "./middleware/security.js";
 import { createRoutes } from "./routes/index.js";
+import { createDatabase, type Database } from "./db/index.js";
+import { serviceContext } from "./middleware/service-context.js";
+import { paymentCronPath, requireCron } from "./middleware/cron.js";
 
 export function createApp(
   env: Environment,
   logger: (entry: RequestLog) => void = writeRequestLog,
+  database?: Database,
 ) {
   const app = express();
+  let ownedDatabase: ReturnType<typeof createDatabase> | undefined;
+  function resolveDatabase() {
+    if (database) return database;
+    if (!env.DATABASE_URL)
+      throw new AppError(
+        503,
+        "DATABASE_UNAVAILABLE",
+        "This service is temporarily unavailable.",
+      );
+    ownedDatabase ??= createDatabase(env.DATABASE_URL);
+    return ownedDatabase.db;
+  }
+  app.locals.closeDatabase = async () => {
+    await ownedDatabase?.close();
+  };
   app.disable("x-powered-by");
   app.set("trust proxy", env.TRUST_PROXY_HOPS);
   app.use(requestContext(logger));
@@ -74,9 +93,11 @@ export function createApp(
       },
     }),
   );
-  app.use(csrfProtection(env.FRONTEND_ORIGINS));
+  app.all(paymentCronPath, requireCron(env));
+  app.use(csrfProtection(env.FRONTEND_ORIGINS, paymentCronPath));
   app.use(express.json({ limit: env.JSON_BODY_LIMIT_BYTES }));
   app.use(arcjetProtection(env));
+  app.use(serviceContext(env, resolveDatabase));
   app.use("/api", createRoutes());
   app.use(notFound);
   app.use(errorHandler);

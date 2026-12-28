@@ -4,6 +4,8 @@ declare global {
       requestId: string;
       userId?: string;
       identity?: import("../services/identity.js").Identity;
+      validatedInput?: unknown;
+      upload?: FormData;
     }
   }
 }

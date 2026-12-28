@@ -1,8 +1,8 @@
 # DeliverFlow
 
-Phase 1 of the React/Vite + Express migration adds independent npm workspaces
-alongside the original Next.js application. Product pages and business endpoints
-remain in the legacy app until their parity migration. See
+Phase 2 of the React/Vite + Express migration implements the standalone backend
+alongside the preserved Next.js application: 82 REST endpoints cover every
+original backend operation. React product pages are next in Phase 3. See
 [migration progress](docs/migration/progress.md),
 [architecture](docs/migration/architecture.md), and
 [verification](docs/migration/verification.md).
@@ -11,13 +11,21 @@ Use Node 22 LTS (22.13 or newer) and `npm install`. Run `npm run dev` for Vite
 (127.0.0.1:5173) and Express (127.0.0.1:4000), or `dev:frontend` / `dev:backend`
 separately. Copy `frontend/.env.example` to `frontend/.env` and
 `backend/.env.example` to `backend/.env` when configuration is needed. The
-health-only foundation starts without external credentials; its React root is
-an empty mount point for later page migration. API health is `/api/health`.
+backend starts without external credentials for `/api/health`; business endpoints
+require the configured PostgreSQL and Supabase services. The React root remains
+an empty mount point for Phase 3. The [API contract](docs/migration/api-contract.md)
+describes cookie authentication, inputs, responses and authorization.
 
 `npm run build`, `typecheck`, and `lint` cover the new workspaces. `npm test`
 runs both existing unit tests and foundation tests. `npm run verify:foundation`
 checks built servers, Chromium startup, the proxy, CSS tokens and assets (install
 Chromium with `npx playwright install chromium` first).
+
+`npm run verify:backend` checks the 50 original actions, 97 cataloged query/helper
+entries and 82 endpoints against the migration inventory. With the guarded local
+stack running, `npm run e2e:backend` executes real Express/Auth/DB/Storage tests.
+Shared browser-safe DTO schemas are available through `@deliverflow/shared/schemas/*`;
+run `node scripts/generate-api-response-schemas.mjs` after changing their types.
 
 Use `npm run legacy:dev` for the complete original application and
 `legacy:build`, `legacy:start`, `legacy:typecheck`, `legacy:lint`, and

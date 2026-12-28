@@ -98,86 +98,114 @@
     {
       "path": "drizzle/0000_famous_enchantress.sql",
       "sha256": "5aafc2a186c1d754231965c32e3306eaafc7899e0ac4f8b13bf1662aeb90a099",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "drizzle/0000_famous_enchantress.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "drizzle/0001_handy_black_queen.sql",
       "sha256": "d1f9609242294ec61e3590ce1fb7bf574535c5bdef28153e4e7e894ddae15e46",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "drizzle/0001_handy_black_queen.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "drizzle/0002_magenta_caretaker.sql",
       "sha256": "ed9591851e30c6333762b9fc96d92049df5d71d4537e3839d4e5b0418414396f",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "drizzle/0002_magenta_caretaker.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "drizzle/0003_glorious_morg.sql",
       "sha256": "ebca1c49c1cc4801143462e9b114f30588e69dc5eecee47fdc1828dd8eebec1c",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "drizzle/0003_glorious_morg.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "drizzle/0004_tired_shiva.sql",
       "sha256": "6af435b2cff7a09866f39f71629fb703153e272b476a3553c87c2e2f16892932",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "drizzle/0004_tired_shiva.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "drizzle/0005_harsh_titanium_man.sql",
       "sha256": "4894186958b94396ea6736c16feeb76ce684f4695c9bb80d76d710faa4190b1c",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "drizzle/0005_harsh_titanium_man.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "drizzle/0006_spotty_bulldozer.sql",
       "sha256": "9a0380f885921a3268826d39ee3ecc82fe96d3db9ec9b32c2ff53d829dede19e",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "drizzle/0006_spotty_bulldozer.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "drizzle/0007_worthless_kate_bishop.sql",
       "sha256": "2e2d7e16b771e6d2e6b178aeee266a01517cbedc2f4d16770aea2bd41936edef",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "drizzle/0007_worthless_kate_bishop.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "drizzle/0008_clean_maverick.sql",
       "sha256": "ded53bd6111e862f975a1ab80c53a38a60e7d025ecf979425be042aa071d850b",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "drizzle/0008_clean_maverick.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "drizzle/0009_owner_client_roles.sql",
       "sha256": "2878f12b4fe9f33e906125b90ede2603fc760fc228b399544c4ed34af791e049",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "drizzle/0009_owner_client_roles.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "drizzle/0010_petite_corsair.sql",
       "sha256": "9843996c9891163a34a5c237172ce78c4ba6a038b9cb11567d7320c5d50e4f4e",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "drizzle/0010_petite_corsair.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "drizzle/0011_absurd_quentin_quire.sql",
       "sha256": "8194e4bc92a208e5c2c8fdf5f36734dca96e206d40ca7c66c9d533fee0ed3067",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "drizzle/0011_absurd_quentin_quire.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "drizzle/0012_majestic_mentallo.sql",
       "sha256": "9ee816e826163fc89a53042e2f76e7287f997a89761476cfae75b45ff6fd8527",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "drizzle/0012_majestic_mentallo.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "drizzle/0013_project_assignment_workspace_integrity.sql",
       "sha256": "2ad0fa885de7e12984d7388a4ed8ffae1e87e12be169aa65302ab29472b764be",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "drizzle/0013_project_assignment_workspace_integrity.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "e2e/journeys.e2e.ts",
@@ -2213,7 +2241,7 @@
     {
       "path": "src/app/api/admin/files/[fileId]/download/route.ts",
       "sha256": "f1f31068d61b35367dfebcbc66b03e573874276f2d67ecaebaea8ab1a1be9502",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -2293,7 +2321,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/files/admin-download.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/app/api/client/files/[fileId]/download/access-policy.test.ts",
@@ -2364,7 +2394,7 @@
     {
       "path": "src/app/api/client/files/[fileId]/download/route.ts",
       "sha256": "fbc8b13d6f866a3511fdb4cc7c868656c33b494ab23ae83942b41dfa3b1bbff1",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -2452,7 +2482,9 @@
           "redirects": []
         }
       ],
-      "testCases": ["."]
+      "testCases": ["."],
+      "target": "backend/src/services/files/client-download.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/app/api/internal/notifications/payments/route.test.ts",
@@ -2484,7 +2516,7 @@
     {
       "path": "src/app/api/internal/notifications/payments/route.ts",
       "sha256": "d8402bb02d90d0b8397bc1a2b8c35bddf1e772b2f1688a86e469e7a5ff481705",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -2566,7 +2598,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/controllers/cron.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/app/client/approvals/page.tsx",
@@ -6976,7 +7010,7 @@
     {
       "path": "src/config/routes.ts",
       "sha256": "03ffab5f991d643f2c490fd7a6ac789ddbae3e9d5e1dc627629df03b33854d93",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -6995,7 +7029,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "shared/src/domain/config/routes.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/config/site.ts",
@@ -7024,7 +7060,7 @@
     {
       "path": "src/db/index.ts",
       "sha256": "b2555b1ce037554433870548b323538062ed8d6b18d6950f366791c388b0a6c7",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -7082,12 +7118,14 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/db/index.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/db/relations.ts",
       "sha256": "e25ae46e21179df85a214f69e516cc4b43baa1545f52b29ed9c66e7390cbbee5",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -7282,12 +7320,14 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "src/db/relations.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/db/reset-demo.ts",
       "sha256": "8de8b2d93e874a45540612a70f1a981a08032b93b6c85f796f81f4444f316a55",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -7425,12 +7465,14 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "src/db/reset-demo.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/db/schema.ts",
       "sha256": "30f0ded61e53fbd1d37e387c1b9419742f85123f0a5ced3b16b51dbdb68277b5",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -8379,12 +8421,14 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "src/db/schema.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/db/seed-screenshot-account.ts",
       "sha256": "ba3faddfc4f1693aeca1413e90b03db63e7baf93eac30b456bbd4b47cdd53ce0",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -8512,12 +8556,14 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "src/db/seed-screenshot-account.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/db/seed.ts",
       "sha256": "c88292b1a55fd7ad3604191090568276126fda6e80dbaaeba57089463fc5ef22",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -8694,7 +8740,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "src/db/seed.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/analytics/analytics-calculations.test.ts",
@@ -8722,7 +8770,7 @@
     {
       "path": "src/features/admin/analytics/analytics-calculations.ts",
       "sha256": "c7d699babd81ca85b60d959a94a8534495d6e5e35e63615a377b09cc386cd16d",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -8879,12 +8927,14 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/admin/analytics/analytics-calculations.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/analytics/analytics-data.ts",
       "sha256": "075de8faccf19a2493f0e66e6115a370c5829f23f925a5522656e5709f5c185d",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -9025,7 +9075,9 @@
           "target": "GET /api/admin/analytics?range=:range"
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/admin/analytics/analytics-data.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/analytics/analytics-metrics.tsx",
@@ -9403,7 +9455,7 @@
     {
       "path": "src/features/admin/analytics/types.ts",
       "sha256": "fba474356f68f8a4615577c7ce7d50db25417ff854c5324c5c14ba1006a902dc",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -9488,12 +9540,14 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "shared/src/domain/features/admin/analytics/types.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/clients/actions.ts",
       "sha256": "206d6b4f36216d1a1a8a12a36713a58b15adaa4ea971eea1b72701f6830d13a7",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": true,
@@ -9610,7 +9664,9 @@
           "target": "DELETE /api/admin/clients/:clientId"
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/admin/clients/mutations.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/clients/client-detail-card.tsx",
@@ -9947,7 +10003,7 @@
     {
       "path": "src/features/admin/clients/client-validation.ts",
       "sha256": "9c665a6e0e53e8f4487cef046f960144e55fa129cda2a584a3e2f72c64c61ab6",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -10010,12 +10066,14 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "shared/src/domain/features/admin/clients/client-validation.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/clients/clients-data.ts",
       "sha256": "22ad2af4b9e5422e99deed473f2cd8500fbb5927fc59005eb64b1a1c3ac22bd6",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -10294,7 +10352,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/admin/clients/clients-data.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/clients/clients-table.tsx",
@@ -10414,7 +10474,7 @@
     {
       "path": "src/features/admin/clients/invite-actions.ts",
       "sha256": "34d6c904eba1f47f2598851f2bfa9cf4278eaa0bfa2baa504477d58af03272f9",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": true,
@@ -10457,12 +10517,14 @@
           "target": "POST /api/admin/invitations"
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/admin/clients/invite-mutations.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/clients/invite-data.ts",
       "sha256": "9c89ac532595b188c0cdf387d0e1f6e5ddca6e3851eb55b6263e7af738dec2c0",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -10616,12 +10678,14 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/admin/clients/invite-data.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/clients/invite-validation.ts",
       "sha256": "e34d048d06115c65051bdb7e6aec7506f29c7404a2b6da4a3451c41b29f87dbe",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -10651,12 +10715,14 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "shared/src/domain/features/admin/clients/invite-validation.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/clients/types.ts",
       "sha256": "131d0d2d0a055807a809a1d15001dac9ca718d562c436c0886cd607b34fdbe52",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -10708,7 +10774,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "shared/src/domain/features/admin/clients/types.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/dashboard/activity-timeline.tsx",
@@ -10786,7 +10854,7 @@
     {
       "path": "src/features/admin/dashboard/admin-dashboard-data.ts",
       "sha256": "73a31fd01deb19098e347b65368ff9ffe9122de5a041b246536261ed2d8e2b0a",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -11078,7 +11146,9 @@
           "target": "GET /api/admin/dashboard"
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/admin/dashboard/admin-dashboard-data.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/dashboard/admin-dashboard-stats.tsx",
@@ -11488,7 +11558,7 @@
     {
       "path": "src/features/admin/dashboard/types.ts",
       "sha256": "f0b47b53f998cfdc3f1160bd3ee4d3bc6a1e52a934c9a10fc21d56519798677f",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -11661,12 +11731,14 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "shared/src/domain/features/admin/dashboard/types.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/notes/actions.ts",
       "sha256": "aed7aff71c68772dba4dcdff09a88204088b5f37f1a89bedf83429fdf468a969",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": true,
@@ -11758,7 +11830,9 @@
           "target": "DELETE /api/admin/notes/:noteId"
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/admin/notes/mutations.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/notes/admin-notes-page.tsx",
@@ -11836,7 +11910,7 @@
     {
       "path": "src/features/admin/notes/notes-data.ts",
       "sha256": "400693cd594ad626c2caae7d1eec54f58a7fa847da6795d658b7755e22884b9e",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -11897,12 +11971,14 @@
           "target": "GET /api/admin/notes"
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/admin/notes/notes-data.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/notes/types.ts",
       "sha256": "d2d7344d389d7395346cf4b601120c523074795025b87ae692afc622feae9873",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -11921,12 +11997,14 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "shared/src/domain/features/admin/notes/types.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/operations/actions.ts",
       "sha256": "2916c41a79737dc40cb992e5fb87921fd40ecbac3f5219a2321c940294ab22bb",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": true,
@@ -12588,7 +12666,9 @@
           "target": "DELETE /api/admin/approvals/:approvalId"
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/admin/operations/mutations.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/operations/admin-approvals-page.tsx",
@@ -12901,7 +12981,7 @@
     {
       "path": "src/features/admin/operations/admin-operations-data.ts",
       "sha256": "4e10fdd65ebb9c3a8617360da0fed6ef784ba0f037483d7fb1b43d4656c728d3",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -13178,7 +13258,9 @@
           "target": "GET /api/admin/settings/team"
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/admin/operations/admin-operations-data.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/operations/admin-payments-page.tsx",
@@ -13725,7 +13807,7 @@
     {
       "path": "src/features/admin/operations/types.ts",
       "sha256": "7babb7a9efe51f725d15a4d685a46544044f10cdac4b54d09c7330e59997b720",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -14117,12 +14199,14 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "shared/src/domain/features/admin/operations/types.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/projects/actions.ts",
       "sha256": "4a6ab4de653254a8405f1625cabd9a47c522f218129523c3baaaf14a45e814d9",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": true,
@@ -14665,7 +14749,9 @@
           "target": "POST /api/admin/projects/:projectId/files"
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/admin/projects/mutations.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/projects/approval-status-card.tsx",
@@ -15726,7 +15812,7 @@
     {
       "path": "src/features/admin/projects/project-validation.ts",
       "sha256": "1238621ae85775dd391b26015ba6d72d70d22ccbedae66c99c41564effede072",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -15932,12 +16018,14 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "shared/src/domain/features/admin/projects/project-validation.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/projects/projects-data.ts",
       "sha256": "7a804572988d2216eb46916caf4dcb019da8479acc9b785be7e30d88314e7321",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -16512,7 +16600,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/admin/projects/projects-data.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/projects/projects-table.tsx",
@@ -16633,7 +16723,7 @@
     {
       "path": "src/features/admin/projects/types.ts",
       "sha256": "6d6320d816a39151181ac3ce1e2696a4b155713f92dd691ade85a991ae9130fc",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -16817,7 +16907,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "shared/src/domain/features/admin/projects/types.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/admin/settings/team-settings-page.tsx",
@@ -16945,7 +17037,7 @@
     {
       "path": "src/features/auth/actions.ts",
       "sha256": "454f0f2730ffa5a7e837b9a45c8f34760e6d727c378a29ebcc8a8786007ee75e",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": true,
@@ -17087,7 +17179,9 @@
           "target": "POST /api/auth/signup"
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/auth/session.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/auth/auth-validation.test.ts",
@@ -17107,7 +17201,7 @@
     {
       "path": "src/features/auth/auth-validation.ts",
       "sha256": "a667799e3fa1e010140c6a70d1815d6d9829da838d2de75cea46f7e98a5c8901",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -17159,12 +17253,14 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "shared/src/domain/features/auth/auth-validation.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/client/portal/actions.ts",
       "sha256": "9bcd2b3c0968029fbc79591d9542afb560763945b0ecd2a9210c0685efcc69bb",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": true,
@@ -17257,7 +17353,9 @@
           "target": "POST /api/client/projects/:projectId/approvals/:approvalId/response"
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/client/portal/mutations.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/client/portal/approval-actions-card.tsx",
@@ -18293,7 +18391,7 @@
     {
       "path": "src/features/client/portal/portal-data.ts",
       "sha256": "1ec27c84056c7499ac2ee96a09ba80d3df2b250b9e2abe84ce7731bf61207a0c",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -19164,7 +19262,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/client/portal/portal-data.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/client/portal/portal-validation.test.ts",
@@ -19186,7 +19286,7 @@
     {
       "path": "src/features/client/portal/portal-validation.ts",
       "sha256": "5e967cc65c1565b6b3f73bbc9387122c207e226012835e9c9749c5ee23b4b65e",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -19297,12 +19397,14 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "shared/src/domain/features/client/portal/portal-validation.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/client/portal/types.ts",
       "sha256": "5f1718d32a10d09b75137772cd33d1575d8d477ae3d6f40e25dfea6082bfb499",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -19475,7 +19577,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "shared/src/domain/features/client/portal/types.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/invitations/accept-invite-card.tsx",
@@ -19623,7 +19727,7 @@
     {
       "path": "src/features/invitations/actions.ts",
       "sha256": "e070d1583a23048a7e0803588645259eafa0990c214473ca26f7a4adbf907e5a",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": true,
@@ -19694,12 +19798,14 @@
           "target": "POST /api/invitations/:token/accept"
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/invitations/api.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/invitations/invite-data.ts",
       "sha256": "453d8aaa1b68f4cca481118d8c4b076274af45489b1b3c0650b592aa1d9a43f4",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -19898,7 +20004,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/invitations/invite-data.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/invitations/token.test.ts",
@@ -19918,7 +20026,7 @@
     {
       "path": "src/features/invitations/token.ts",
       "sha256": "9a0a9b1e68156e41d109602211c01f4d06b90259838757af4ac4717bbe6090df",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -19950,7 +20058,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/invitations/token.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/invitations/validation.test.ts",
@@ -19978,7 +20088,7 @@
     {
       "path": "src/features/invitations/validation.ts",
       "sha256": "2f3a28914ac53c9d8757784f80b013082a41b2df87057cfd064cf3d5d3184478",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -20030,7 +20140,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "shared/src/domain/features/invitations/validation.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/marketing/final-cta-section.tsx",
@@ -20760,7 +20872,7 @@
     {
       "path": "src/features/notifications/actions.ts",
       "sha256": "a0583c3ab612269962d22d30cc5a05b0ca19a8554a152f09075547d05912535e",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": true,
@@ -20840,7 +20952,9 @@
           "target": "POST /api/notifications/read-all"
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/notifications/mutations.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/notifications/notification-center.tsx",
@@ -20939,7 +21053,7 @@
     {
       "path": "src/features/notifications/notification-links.ts",
       "sha256": "19109bb1871f300308f3459c955ef3b7e8ae21aac3b1aa4e411f9ccd3ce56c96",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -21043,7 +21157,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/notifications/notification-links.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/notifications/notification-meta.tsx",
@@ -21201,7 +21317,7 @@
     {
       "path": "src/features/notifications/notification-service.ts",
       "sha256": "9776ff5ab2b656d776febff382d773000f7598c21aa4c195de77c50608638486",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -21527,7 +21643,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/notifications/notification-service.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/notifications/notification-ui.test.ts",
@@ -21739,7 +21857,7 @@
     {
       "path": "src/features/notifications/payment-notifications.ts",
       "sha256": "8f82db3bd82e2b1b121a7744700b8a39a2f1dc69a5189bdbb8a095792fb6f5ea",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -21961,12 +22079,14 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/notifications/payment-notifications.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/notifications/types.ts",
       "sha256": "30fa280f0c323780246f3b1619416cb8334fdf70f5ee217cbf21e8dd8218f898",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -21996,7 +22116,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "shared/src/domain/features/notifications/types.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/projects/activity.test.ts",
@@ -22017,7 +22139,7 @@
     {
       "path": "src/features/projects/activity.ts",
       "sha256": "9d2e75f147762591d377770657f8d14e43aeacef3e0fc140dbfb22c075251dfd",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -22179,7 +22301,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/projects/activity.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/projects/file-security.server.test.ts",
@@ -22199,7 +22323,7 @@
     {
       "path": "src/features/projects/file-security.server.ts",
       "sha256": "bb756e2d834563e9f1fefdd55bff8abdba50f0188330b6a8c2e15e2b3392b6fd",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -22270,7 +22394,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/projects/file-security.server.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/projects/file-security.test.ts",
@@ -22321,7 +22447,7 @@
     {
       "path": "src/features/projects/file-security.ts",
       "sha256": "5f70570e38d51387a65ab77d9e63bf524367e193c753aea00a869d4039610ce5",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -22773,7 +22899,9 @@
           "redirects": []
         }
       ],
-      "testCases": ["."]
+      "testCases": ["."],
+      "target": "shared/src/domain/features/projects/file-security.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/features/projects/file-storage.test.ts",
@@ -22845,7 +22973,7 @@
     {
       "path": "src/features/projects/project-files.server.ts",
       "sha256": "344c835fdc6ca3d108a615097172bddcb8107ed95de5a051e53e75e76b6408d7",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -23003,12 +23131,14 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/services/projects/project-files.server.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/lib/app-url.ts",
       "sha256": "d50d6eb8761b169f5b8a859c6027b5745003df322e897e15b132c3c13858f7ce",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -23032,7 +23162,9 @@
           "redirects": []
         }
       ],
-      "testCases": [",", ","]
+      "testCases": [",", ","],
+      "target": "backend/src/lib/app-url.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/lib/arcjet.ts",
@@ -23061,7 +23193,7 @@
     {
       "path": "src/lib/demo.ts",
       "sha256": "d34d5296ec6329d2b7199deda216e6a4683d97aed2e686f2167623c06c0bdd82",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -23171,7 +23303,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/lib/demo.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/lib/env.ts",
@@ -23274,7 +23408,7 @@
     {
       "path": "src/lib/format.ts",
       "sha256": "979bf23d579a973dbc6982a2281ced2e0183e7d329d171b88095e90e2fb29d3a",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -23324,7 +23458,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/lib/format.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/lib/sentry-privacy.ts",
@@ -23424,7 +23560,7 @@
     {
       "path": "src/lib/supabase/admin-client.ts",
       "sha256": "8b14a6bb1283dcf964f9748b4c6566de9d675fbb619e3ba83ad9e76c3fbbbb8f",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -23444,24 +23580,28 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/lib/supabase.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/lib/supabase/admin.ts",
       "sha256": "b93d6220b212a662af3694161b804deec10ca0ac66254d3e103d712a7fd1afe6",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
       "imports": ["server-only"],
       "environmentKeys": [],
       "symbols": [],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/lib/supabase.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/lib/supabase/auth.ts",
       "sha256": "a7946f3bebf04342dcdb7ae1f7e7a741a247a0f6510cf0ff42b583796b36fb22",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -23681,7 +23821,9 @@
           ]
         }
       ],
-      "testCases": ["@"]
+      "testCases": ["@"],
+      "target": "backend/src/services/auth/identity.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/lib/supabase/browser.ts",
@@ -23775,7 +23917,7 @@
     {
       "path": "src/lib/supabase/middleware.ts",
       "sha256": "e1426a1ab2c9eb2c098376ac8a2e62b21876f41f780313a18e505ec2929b084a",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -23846,7 +23988,9 @@
           "redirects": []
         }
       ],
-      "testCases": ["?"]
+      "testCases": ["?"],
+      "target": "backend/src/middleware/authentication.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/lib/supabase/rls-baseline.test.ts",
@@ -23946,7 +24090,7 @@
     {
       "path": "src/lib/supabase/route-protection.ts",
       "sha256": "b2bd91daf4492b3f4ba584a9de61b29ee3a1e98c7a5250d7c6e1488f1371bbce",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -24091,7 +24235,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "shared/src/domain/lib/supabase/route-protection.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/lib/supabase/security-boundary.test.ts",
@@ -24210,7 +24356,7 @@
     {
       "path": "src/lib/supabase/server.ts",
       "sha256": "711d443ad73b6f906b922d5fec67be6ad9cb5cbe34145d8bf9a2b3591157e061",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -24243,7 +24389,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "backend/src/middleware/authentication.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/lib/theme.test.ts",
@@ -24381,7 +24529,7 @@
     {
       "path": "src/types/database.ts",
       "sha256": "8a513b6f984c524627f31cb68d745607c0af5f812325e83f992d9e4755b78e1d",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -24752,7 +24900,9 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "shared/src/domain/types/database.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "src/types/domain.ts",
@@ -24848,7 +24998,7 @@
     {
       "path": "src/types/roles.ts",
       "sha256": "2eea6cc637816725507ffa23e947d1f6ad378bc2edb8ed8a348513119d8ddc6f",
-      "migrationStatus": "Pending",
+      "migrationStatus": "Implemented",
       "verificationStatus": "Pending",
       "client": false,
       "serverActions": false,
@@ -24878,61 +25028,81 @@
           "redirects": []
         }
       ],
-      "testCases": []
+      "testCases": [],
+      "target": "shared/src/domain/types/roles.ts",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "supabase/config.toml",
       "sha256": "baebbd5f41a3fe4c7b652bd0a24ab62b1a8fb6aaae5b427e46d2d5f58b69fc57",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "supabase/config.toml",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "supabase/migrations/0001_security_rls_storage.sql",
       "sha256": "9dfb2661617225357545cb20c8e6b1d88aa975a0e540014acfbc8bf52c540b91",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "supabase/migrations/0001_security_rls_storage.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "supabase/migrations/0002_activity_invitation_rls.sql",
       "sha256": "a5d3d83b3226cf329d251667e9466d8a3bb736ffc6a0b78a5765af04b8b0dcb6",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "supabase/migrations/0002_activity_invitation_rls.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "supabase/migrations/0003_workspace_rls.sql",
       "sha256": "8f31248691990b8d060fc654ee61960df43ba52b469a7b0cd1ec0027d72eb711",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "supabase/migrations/0003_workspace_rls.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "supabase/migrations/0004_owner_client_roles.sql",
       "sha256": "911915bea8027107eab1c5c505aa6c28bfd25470e28fa68631e33d0a0cdb203d",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "supabase/migrations/0004_owner_client_roles.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "supabase/migrations/0005_file_security_hardening.sql",
       "sha256": "dfa24806ef74e6159e9f10fe35e49486d64f763a208e4d54c67052e263cc2fc1",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "supabase/migrations/0005_file_security_hardening.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "supabase/migrations/0006_notifications_rls.sql",
       "sha256": "560973760e86caf98b7635cfcc7d62ce3deb49109e8a9fff9afc0d3beb2d977e",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "supabase/migrations/0006_notifications_rls.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "supabase/migrations/0007_current_security_baseline.sql",
       "sha256": "c6eb2f5c37e44d418a85e6d5ff0632ef450f2f6d2aac8f31530c77f48d580c6e",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "supabase/migrations/0007_current_security_baseline.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "supabase/migrations/0008_rls_file_access_cleanup.sql",
       "sha256": "faa2deecefc6018ddb532dc6e5318400dfc3ea6d8a83c7dd7ce3b60ecc4200bf",
-      "migrationStatus": "Pending",
-      "verificationStatus": "Pending"
+      "migrationStatus": "Implemented",
+      "verificationStatus": "Pending",
+      "target": "supabase/migrations/0008_rls_file_access_cleanup.sql",
+      "verificationEvidence": "docs/migration/verification.md (Phase 2: automated checks; full product parity awaits Phase 3)"
     },
     {
       "path": "tests/e2e-environment.test.ts",

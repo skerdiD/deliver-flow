@@ -1,6 +1,6 @@
 # Workflow, permission and integration inventory
 
-This supplements the per-file and per-operation [inventory](inventory.md). All 34 product workflows below have migration status **Pending** and parity verification **Pending**. Baseline-only evidence does not verify the replacement product.
+This supplements the per-file and per-operation [inventory](inventory.md). The backend portions of workflows W02?W30 and W32?W34 are **Implemented** in Phase 2. Frontend portions of all workflows, including W01/W31, remain **Pending**. Full product parity verification remains **Pending**; scoped backend evidence is recorded in verification.md. Baseline-only evidence does not verify the replacement product.
 
 | ID  | Existing workflow / implementation                                                               | Required target behavior                                                                                                                                                                                                                    |
 | --- | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- | --------------------------------------------------------------------------------------------------------------------- |
@@ -41,7 +41,7 @@ This supplements the per-file and per-operation [inventory](inventory.md). All 3
 
 ## Authorization rules
 
-Each rule remains Pending for migrated service verification. Legacy RLS tests remain unchanged; passing static tests is not a deployed database catalog verification.
+Each rule is implemented in migrated services. Executed local isolation, demo, invitation, signed-file and RLS tests are recorded in verification.md; external/production verification remains Pending. Legacy RLS tests remain unchanged; passing static tests is not a deployed database catalog verification.
 
 | Rule                            | Actual source                                                       | Target enforcement                                                                                                             |
 | ------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
@@ -81,3 +81,9 @@ Each rule remains Pending for migrated service verification. Legacy RLS tests re
 - The declared Arcjet client is currently unused. The foundation's Node middleware is additional wired protection, with a local limiter even without credentials; production requires an Arcjet key.
 - Existing checked-in product screenshots are reference assets, not newly verified parity evidence. The initial baseline screenshots are anonymous. Authenticated owner/client/file/payment/dialog/theme/empty states were also captured with the disposable local stack; see baseline/authenticated/capture.json. Migrated visual parity remains Pending.
 - Personal `.env.local` and `.env.e2e.local` contents were not printed or used to access services. Safe baseline scripts explicitly replace every example variable and constrain requests to loopback.
+
+## Phase 2 workflow targets
+
+Backend targets are enumerated per operation in backend-coverage.json: Auth/invitations ? services/auth and services/invitations; owner product operations ? services/admin; client assignment/portal/view logic ? services/client/portal; private files ? services/files and services/projects; notification/cron behavior ? services/notifications. Browser-facing components, query canonicalization, navigation, themes, SEO and remote-state adapters remain the original implementation until Phase 3.
+
+The old integration table above records the Phase 1 snapshot. Current integration status: PostgreSQL/Drizzle/Supabase Auth/Storage and RLS are Implemented, with passing local verification; Arcjet Node and Sentry Node are Implemented with unit/configuration checks and live delivery Pending; daily scheduler deployment remains Pending. Invitation email remains intentionally unconfigured and no cleanup worker is added.

@@ -9,9 +9,13 @@ initializeMonitoring(env);
 const database = env.DATABASE_URL
   ? createDatabase(env.DATABASE_URL)
   : undefined;
-const server = createApp(env).listen(env.PORT, env.HOST, () => {
-  console.info(`DeliverFlow API listening on ${env.HOST}:${env.PORT}`);
-});
+const server = createApp(env, undefined, database?.db).listen(
+  env.PORT,
+  env.HOST,
+  () => {
+    console.info(`DeliverFlow API listening on ${env.HOST}:${env.PORT}`);
+  },
+);
 server.requestTimeout = 30000;
 server.headersTimeout = 15000;
 server.on("error", () => {

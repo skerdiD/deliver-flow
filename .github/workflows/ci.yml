@@ -112,6 +112,8 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Prepare dedicated disposable E2E Supabase
         run: npm run e2e:db
+      - name: Verify Express API against real local Auth, PostgreSQL and Storage
+        run: npm run e2e:backend
       - name: Run browser journeys against a fresh production build
         run: npm run test:e2e
       - name: Save browser failure artifacts

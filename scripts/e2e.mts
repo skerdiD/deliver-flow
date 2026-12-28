@@ -134,13 +134,35 @@ async function main() {
     await run(["run", "legacy:build"], env);
     if (command === "serve")
       await run(
-        ["run", "legacy:start", "--", "--hostname", "127.0.0.1", "--port", "3210"],
+        [
+          "run",
+          "legacy:start",
+          "--",
+          "--hostname",
+          "127.0.0.1",
+          "--port",
+          "3210",
+        ],
         env,
       );
     return;
   }
   if (command === "integration") {
     await run(["run", "test:integration"], env);
+    return;
+  }
+  if (command === "backend-integration") {
+    const config = getE2EConfig();
+    await run(
+      ["run", "test:integration", "--workspace", "@deliverflow/backend"],
+      {
+        ...env,
+        E2E_SUPABASE_URL: config.supabaseUrl,
+        E2E_SUPABASE_ANON_KEY: config.anonKey,
+        E2E_SUPABASE_SERVICE_ROLE_KEY: config.serviceRoleKey,
+        E2E_DATABASE_URL: config.databaseUrl,
+      },
+    );
     return;
   }
   if (command === "rls") {

@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-28",
+  "baseline": "9da3818d20eb0671e17c7bb7b9ae467d2bcb182b",
+  "branch": "refactor/react-express-migration",
+  "endpointCoverage": {
+    "endpoints": 82,
+    "methods": {
+      "GET": 35,
+      "POST": 29,
+      "PATCH": 9,
+      "PUT": 1,
+      "DELETE": 8
+    },
+    "actions": 50,
+    "queryEntries": 97
+  },
+  "checks": {
+    "preservedSourceFiles": 325,
+    "changedBaselineFiles": [],
+    "unit": {
+      "legacy": 117,
+      "frontend": 10,
+      "backend": 68,
+      "total": 195
+    },
+    "integration": {
+      "rest": 42,
+      "originalDatabaseAuthRlsStorage": 35
+    },
+    "chromiumJourneys": 6,
+    "rls": {
+      "tables": 18,
+      "policies": 33,
+      "functions": 12,
+      "privilegedRoleBypassesRls": true
+    },
+    "typecheck": "passed",
+    "lint": "passed",
+    "build": "passed",
+    "standaloneStartup": "passed",
+    "lockfileDryRun": "passed",
+    "dependencyAudit": {
+      "moderate": 28,
+      "high": 13,
+      "critical": 4,
+      "total": 45
+    },
+    "fixtureCleanup": {
+      "auth_users": 0,
+      "clients": 0,
+      "projects": 0,
+      "invitations": 0,
+      "files": 0,
+      "cleanup_jobs": 0,
+      "stored_files": 0,
+      "test_workspaces": 0,
+      "failure_triggers": 0
+    },
+    "localStackStoppedWithBackup": true,
+    "preExistingE2EEnvironmentRestored": true
+  },
+  "limits": [
+    "Live Arcjet decisions and Sentry delivery",
+    "Production HTTPS/proxy/cookie and scheduler configuration",
+    "Remote GitHub Actions",
+    "POSIX shutdown on Linux",
+    "Complete migrated React functional/visual parity",
+    "Inherited dependency advisories remain unresolved"
+  ]
+}
