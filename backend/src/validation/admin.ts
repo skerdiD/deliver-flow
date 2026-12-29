@@ -56,7 +56,7 @@ export const completeTaskSchema = z
     projectId: projectRouteIdSchema,
     taskId: projectItemRouteIdSchema,
   })
-  .describe("Task request is invalid.");
+  .describe("Task id is invalid.");
 export const updateTaskSchema = os.taskUpdateSchema.describe(
   "Task details are invalid.",
 );

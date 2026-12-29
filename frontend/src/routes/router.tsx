@@ -88,8 +88,8 @@ const ownerRoutes = ownerPaths.map((p) => {
   return route;
 });
 ownerRoutes.push(
-  { index: true, Component: NotFound },
-  { path: "*", Component: NotFound },
+  { index: true, Component: NotFound, handle: { notFound: true } },
+  { path: "*", Component: NotFound, handle: { notFound: true } },
 );
 ownerRoutes.push({
   path: "tasks",
@@ -101,8 +101,8 @@ const clientRoutes = clientPaths.map((p) => {
   return route;
 });
 clientRoutes.push(
-  { index: true, Component: NotFound },
-  { path: "*", Component: NotFound },
+  { index: true, Component: NotFound, handle: { notFound: true } },
+  { path: "*", Component: NotFound, handle: { notFound: true } },
 );
 clientRoutes.push({
   path: "dashboard",
@@ -149,7 +149,7 @@ export const router = createBrowserRouter([
         loader: clientLoader,
         children: clientRoutes,
       },
-      { path: "*", Component: NotFound },
+      { path: "*", Component: NotFound, handle: { notFound: true } },
     ],
   },
 ]);

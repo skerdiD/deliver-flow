@@ -38,6 +38,18 @@ for (const [
   await mkdir(directory, { recursive: true });
   await writeFile(`${directory}/index.html`, html);
 }
+await writeFile(
+  "frontend/dist/404.html",
+  shell
+    .replace(
+      "</head>",
+      '<title data-prerender>DeliverFlow</title><meta data-prerender name="robots" content="noindex"></head>',
+    )
+    .replace(
+      '<div id="root"></div>',
+      `<div id="root">${renderPublic("/404")}</div>`,
+    ),
+);
 console.log(
-  "Prerendered /, /login and /signup with original content and metadata.",
+  "Prerendered /, /login, /signup and the 404 fallback with original content and metadata.",
 );

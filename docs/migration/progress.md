@@ -1,6 +1,6 @@
 # Migration progress
 
-Phase 3 frontend implementation is complete: all 38 baseline page files have React Router equivalents, 126 original components are reused, and all 50 actions have REST adapters. Scoped checks and remaining parity/external verification are recorded in the Phase 3 section below. Earlier sections are historical phase records.
+Phase 4 integration and parity verification is underway. All 38 baseline page files, 126 reused components, 50 action adapters, 97 query/helper entries and 82 REST endpoints remain implemented. Boundary regressions are corrected directly; the gap register and current evidence are linked below. Earlier sections are historical phase records.
 
 ## Baseline and phase boundary
 
@@ -113,3 +113,17 @@ Implementation and baseline coverage checks pass. Verification includes all orig
 Screenshot evidence covers all original 103 authenticated baseline captures at desktop/tablet/mobile, plus public/auth captures. All authenticated dimensions match. Raw pixel comparison preserves dates and fixture IDs: the old empty-state desktop/mobile captures contain loading skeletons, and workspace IDs/slugs and creation dates differ. These limitations are recorded; universal pixel or interaction parity is not claimed.
 
 Phase 4 should perform deterministic paired captures with the same fixture IDs/time, broaden interaction/error/loading/keyboard verification, compare all state variants and run additional browser engines. Live Arcjet/Sentry, production HTTPS/cookie/proxy topology, scheduler provisioning, remote CI and POSIX shutdown remain external verification gaps. Phase 5 retains responsibility for removal of Next files/dependencies only after comparison is accepted.
+
+## Phase 4 - integration, security and parity (December 29, 2026)
+
+The branch remains `refactor/react-express-migration`, with original baseline `9da3818d20eb0671e17c7bb7b9ae467d2bcb182b`. The working tree was clean at phase start. No original application source, schema, migration, policy, asset or test was removed or changed. No commit, push, deployment or production service mutation was performed.
+
+[gaps.md](gaps.md) records corrections for dashboard scroll preservation, redundant mutation refreshes, interrupted response bodies, original validation copy, layout cancellation and safe Express path errors. A fresh Git-tree audit also accounts for all Drizzle snapshot/journal JSON files omitted from the generated catalog. Original whole-dollar display formatting and dormant task components were checked against source before writing assertions.
+
+Verification uses guarded loopback Supabase resources and real Auth/PostgreSQL/Storage. The expanded browser journeys check UI outcomes and stored data; ordinary successful journeys do not substitute mock APIs. Cross-browser and paired original/React evidence is recorded in [verification.md](verification.md). CI now includes three browser engines, independent development startup, source/secret auditing and paired captures.
+
+Final Next removal remains a Phase 5 decision. Live providers, deployment topology and the pre-existing original delayed-hydration failure remain explicitly scoped verification limitations.
+
+Phase 4 additionally corrected the build-time public-environment allowlist and restored original 404 rendering/status. The paired original/React comparison now covers 194 image pairs at desktop, tablet and mobile, with identical dimensions and zero pixels exceeding the retained RGB threshold. These are scoped passing comparisons; Next prefetch/streaming prevented a stable additional loading-only capture without changing the baseline. Existing loading components remain reused and loading/error behavior has separate component/browser coverage.
+
+Local Phase 4 implementation and available checks are complete. Final evidence records 213 unit/component tests, 47 REST tests, 35 original integration tests, RLS checks, 54 distinct supported engine/journey combinations across suites/reruns, 194 paired visual comparisons, builds and development/production startup. The inherited original Next browser failure, native Windows WebKit limitation and unverified transient/external cases are retained in verification.md. Phase 5 must retain these qualifications when deciding removal; no complete production parity claim is made.

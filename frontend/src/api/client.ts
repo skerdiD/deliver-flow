@@ -62,7 +62,17 @@ export function createApiClient(
     }
     // Backend owns cookie refresh. Never replay a mutation after an auth error.
     if (response.status === 401) onSessionExpired();
-    const text = response.status === 204 ? "" : await response.text();
+    let text: string;
+    try {
+      text = response.status === 204 ? "" : await response.text();
+    } catch (error) {
+      if (options.signal?.aborted) throw error;
+      throw new ApiError(
+        0,
+        "NETWORK_ERROR",
+        "We could not connect. Please try again.",
+      );
+    }
     let payload: unknown;
     try {
       payload = text ? JSON.parse(text) : undefined;

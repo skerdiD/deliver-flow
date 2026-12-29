@@ -1,5 +1,4 @@
 import { useActionMutation } from "@/hooks/use-action-mutation";
-import { useAppNavigation } from "@/lib/navigation";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { CheckCircle2, Flag, Loader2 } from "lucide-react";
 import { useState, useTransition } from "react";
@@ -45,7 +44,6 @@ export function ProjectMilestonesCard({
     markMilestoneCompleteActionRequest,
   );
 
-  const router = useAppNavigation();
   const [isPending, startTransition] = useTransition();
   const [statusMessage, setStatusMessage] = useState("");
   const [statusIsSuccess, setStatusIsSuccess] = useState(false);
@@ -74,14 +72,12 @@ export function ProjectMilestonesCard({
       setStatusIsSuccess(true);
       setStatusMessage(result.message);
       form.reset();
-      router.refresh();
     });
   }
 
   function handleComplete(milestoneId: string) {
     startTransition(async () => {
       await markMilestoneCompleteAction(projectId, milestoneId);
-      router.refresh();
     });
   }
 

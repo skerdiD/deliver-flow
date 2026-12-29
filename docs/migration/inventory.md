@@ -77,7 +77,7 @@ All original pages remain available through `legacy:dev`/`legacy:start`. Next's 
 
 ## Server Actions (every exported async action)
 
-Target endpoints below are a design contract, not implemented business endpoints. Preserve each action's messages, side effects, validation and cache invalidation.
+Target endpoints below are implemented in Express. Preserve each action's messages, side effects, validation and cache invalidation; current executed evidence is recorded in the Phase 4 section and verification.md.
 
 | Original / operation                                                                                                                | Current responsibility / calls                                                                                                                                                                                                                                                                                                                                                                                                                                               | Target endpoint                                                      | Migration   | Verification |
 | ----------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- | ----------- | ------------ |
@@ -838,3 +838,33 @@ All **50 original actions** and all required backend operations have standalone 
 All 38 baseline page files have implemented React Router equivalents, including six compatibility redirects. All 126 original feature/shared/UI/layout components are reused, and all 50 action entry points have Fetch adapters. See [frontend-coverage.json](frontend-coverage.json) for per-item paths, statuses and exact AST class checks. The source catalog includes frontendTarget and frontendMigrationStatus for every ported file. Original files and migration history remain available.
 
 Migration: **Implemented**. Exhaustive functional/visual verification: **Pending**, with passing scoped checks recorded in [verification.md](verification.md). Backend-only operations, policies, jobs and integrations retain their Phase 2 targets; no fake frontend equivalents are introduced.
+
+## Phase 4 source and verification register
+
+[Source audit](evidence/phase4/source-audit.json) reads every inventory table row, records its location and hash, resolves original source links to implementation targets, checks target existence and rescans the recorded Git tree. All 38 page equivalents, 126 components, 50 actions, 97 query/helper entries and 82 endpoints remain Implemented. Scoped behavior and screenshot results are recorded in [verification.md](verification.md); mappings alone do not mark full parity Verified. [gaps.md](gaps.md) tracks corrections and outstanding external verification.
+
+The following metadata files were preserved but omitted from the original generated JSON catalog. Each remains its own target and is **Implemented**; content preservation is **Verified** by direct Git-blob comparison in the source audit:
+
+| Original / target                 | Migration   | Verification                   |
+| --------------------------------- | ----------- | ------------------------------ |
+| `drizzle/meta/0000_snapshot.json` | Implemented | Verified: baseline Git content |
+| `drizzle/meta/0001_snapshot.json` | Implemented | Verified: baseline Git content |
+| `drizzle/meta/0002_snapshot.json` | Implemented | Verified: baseline Git content |
+| `drizzle/meta/0003_snapshot.json` | Implemented | Verified: baseline Git content |
+| `drizzle/meta/0004_snapshot.json` | Implemented | Verified: baseline Git content |
+| `drizzle/meta/0005_snapshot.json` | Implemented | Verified: baseline Git content |
+| `drizzle/meta/0006_snapshot.json` | Implemented | Verified: baseline Git content |
+| `drizzle/meta/0007_snapshot.json` | Implemented | Verified: baseline Git content |
+| `drizzle/meta/0008_snapshot.json` | Implemented | Verified: baseline Git content |
+| `drizzle/meta/0009_snapshot.json` | Implemented | Verified: baseline Git content |
+| `drizzle/meta/0010_snapshot.json` | Implemented | Verified: baseline Git content |
+| `drizzle/meta/0011_snapshot.json` | Implemented | Verified: baseline Git content |
+| `drizzle/meta/0012_snapshot.json` | Implemented | Verified: baseline Git content |
+| `drizzle/meta/0013_snapshot.json` | Implemented | Verified: baseline Git content |
+| `drizzle/meta/_journal.json`      | Implemented | Verified: baseline Git content |
+
+The fresh audit also checks the already-tracked Supabase CLI version cache without treating it as a product feature. Existing 325-file hashes remain unchanged; additional text-only CRLF/LF checkout differences against Git are reported explicitly. The original task card and task-list components are retained but are not mounted by an original page. Task operations remain implemented and tested through authenticated REST; the existing `/admin/tasks` redirect is preserved.
+
+### Phase 4 verification overlay
+
+The fresh source audit accounts for every baseline page, component, action, query/helper and migration metadata file. Existing per-item Implemented/Pending markers are retained where a workflow or dynamic state lacks direct evidence. The paired capture manifests identify the exact screens/dialogs/forms and viewport coverage; the browser reports identify successful real operations. This does not upgrade every possible state to Verified. Unknown public page handling now targets the original-styled NotFound component plus prerendered `404.html` with HTTP 404. See the Phase 4 section in [verification.md](verification.md) for authoritative executed counts and remaining gaps.

@@ -135,11 +135,17 @@ test("cookie restoration, logout across tabs, role redirects and safe next navig
   expect(
     cookies.filter((c) => c.name.startsWith("sb-")).length,
   ).toBeGreaterThan(0);
-  expect(
-    cookies
-      .filter((c) => c.name.startsWith("sb-"))
-      .every((c) => c.httpOnly && c.sameSite === "Lax"),
-  ).toBe(true);
+  const sessionCookieFlags = cookies
+    .filter((cookie) => cookie.name.startsWith("sb-"))
+    .map(({ name, httpOnly, sameSite }) => ({ name, httpOnly, sameSite }));
+  // A failed policy check still fails the test while the lifecycle can finish.
+  expect.soft(sessionCookieFlags).toEqual(
+    sessionCookieFlags.map((cookie) => ({
+      ...cookie,
+      httpOnly: true,
+      sameSite: "Lax",
+    })),
+  );
   expect(
     await page.evaluate(() =>
       Object.keys(localStorage).some((key) => key.startsWith("sb-")),
@@ -232,6 +238,12 @@ test("public prerendering preserves content without scripts, unknown routes and 
     await expect(staticPage.getByLabel("Email address")).toBeVisible();
     await staticPage.goto("/signup");
     await expect(staticPage.getByLabel("Workspace name")).toBeVisible();
+    const missing = await staticPage.goto("/unknown-route");
+    expect(missing?.status()).toBe(404);
+    await expect(
+      staticPage.getByRole("heading", { name: "404", exact: true }),
+    ).toBeVisible();
+    await expect(staticPage).toHaveTitle("DeliverFlow");
   } finally {
     await context.close();
   }

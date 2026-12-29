@@ -1,5 +1,4 @@
 import { useActionMutation } from "@/hooks/use-action-mutation";
-import { useAppNavigation } from "@/lib/navigation";
 import { CheckCircle2, ListTodo, Search } from "lucide-react";
 import { useMemo, useState, useTransition } from "react";
 import { Link } from "react-router";
@@ -57,7 +56,6 @@ export function AdminTasksPage({ data }: AdminTasksPageProps) {
     markAdminTaskCompleteActionRequest,
   );
 
-  const router = useAppNavigation();
   const [isPending, startTransition] = useTransition();
   const [search, setSearch] = useState("");
   const [statusFilter, setStatusFilter] = useState("all");
@@ -99,7 +97,6 @@ export function AdminTasksPage({ data }: AdminTasksPageProps) {
   function handleMarkComplete(taskId: string, projectId: string) {
     startTransition(async () => {
       await markAdminTaskCompleteAction({ taskId, projectId });
-      router.refresh();
     });
   }
 

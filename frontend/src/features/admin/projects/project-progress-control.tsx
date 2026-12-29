@@ -1,5 +1,4 @@
 import { useActionMutation } from "@/hooks/use-action-mutation";
-import { useAppNavigation } from "@/lib/navigation";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { Loader2 } from "lucide-react";
 import { useState, useTransition } from "react";
@@ -51,7 +50,6 @@ export function ProjectProgressControl({
     updateProjectProgressActionRequest,
   );
 
-  const router = useAppNavigation();
   const [isPending, startTransition] = useTransition();
   const [statusMessage, setStatusMessage] = useState("");
   const [statusIsSuccess, setStatusIsSuccess] = useState(false);
@@ -80,7 +78,6 @@ export function ProjectProgressControl({
 
       setStatusIsSuccess(true);
       setStatusMessage(result.message);
-      router.refresh();
     });
   }
 

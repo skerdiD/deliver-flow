@@ -309,6 +309,62 @@ describe("real REST identity and isolation", () => {
       (await owner.agent.get("/api/notifications?limit=1000000")).status,
     ).toBe(422);
   });
+  it.each([
+    {
+      role: "client",
+      path: "feedback",
+      body: { message: "no" },
+      message: "Please write a short feedback message first.",
+    },
+    {
+      role: "client",
+      path: "approval",
+      body: { status: "changes_requested", responseNote: "" },
+      message: "Please check your change request.",
+    },
+    {
+      role: "client",
+      path: "approval",
+      body: { status: "approved", responseNote: "x".repeat(801) },
+      message: "Please check your approval note.",
+    },
+    {
+      role: "owner",
+      path: "notes",
+      body: { content: "" },
+      message: "Write a note first.",
+    },
+    {
+      role: "owner",
+      path: "notification",
+      body: {},
+      message: "Notification request is invalid.",
+    },
+  ])(
+    "preserves original validation copy for $role $path",
+    async ({ role, path, body, message }) => {
+      const endpoint =
+        path === "feedback"
+          ? `/api/client/projects/${projectId}/feedback`
+          : path === "approval"
+            ? `/api/client/projects/${projectId}/approvals/${randomUUID()}/response`
+            : path === "notes"
+              ? "/api/admin/notes"
+              : "/api/notifications/invalid/read";
+      const response = await mutate(
+        role === "client" ? client.agent : owner.agent,
+        "post",
+        endpoint,
+        body,
+      );
+      expect(response.status).toBe(422);
+      expect(response.body.error).toMatchObject({
+        code: "VALIDATION_FAILED",
+        message,
+      });
+      expect(response.body.error.fields).toBeDefined();
+    },
+  );
   it("revokes active-client eligibility when its client is archived", async () => {
     await sql`update public.clients set archived_at=now() where id=${client.clientId!}`;
     try {

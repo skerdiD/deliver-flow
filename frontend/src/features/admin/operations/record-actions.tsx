@@ -1,6 +1,5 @@
 import { useActionMutation } from "@/hooks/use-action-mutation";
 import { apiHref } from "@/api/client";
-import { useAppNavigation } from "@/lib/navigation";
 import {
   Archive,
   CheckCircle2,
@@ -75,7 +74,6 @@ type DialogKind =
   | null;
 
 function useActionRunner() {
-  const router = useAppNavigation();
   const [result, setResult] = useState<AdminOperationActionResult | null>(null);
   const [isPending, startTransition] = useTransition();
 
@@ -87,10 +85,6 @@ function useActionRunner() {
     startTransition(async () => {
       const actionResult = await action();
       setResult(actionResult);
-
-      if (actionResult.success || actionResult.didMutate) {
-        router.refresh();
-      }
 
       if (actionResult.success) {
         onSuccess?.();

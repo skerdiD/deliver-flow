@@ -1,11 +1,11 @@
 {
   "baseline": "9da3818d20eb0671e17c7bb7b9ae467d2bcb182b",
-  "verifiedAt": "2026-12-28T15:49:02.781Z",
+  "verifiedAt": "2026-12-29T11:13:13.886Z",
   "counts": {
     "pages": 38,
     "reusedComponents": 126,
     "actions": 50,
-    "browserFiles": 240,
+    "browserFiles": 246,
     "preservedOriginalFiles": 325,
     "frameworkStates": 12
   },

@@ -1,5 +1,4 @@
 import { useActionMutation } from "@/hooks/use-action-mutation";
-import { useAppNavigation } from "@/lib/navigation";
 import { Archive, Loader2, MoreHorizontal, Search, Trash2 } from "lucide-react";
 import { useMemo, useState, useTransition } from "react";
 import { Link } from "react-router";
@@ -67,7 +66,6 @@ function ProjectRowActions({ project }: ProjectRowActionsProps) {
   const archiveProjectAction = useActionMutation(archiveProjectActionRequest);
   const deleteProjectAction = useActionMutation(deleteProjectActionRequest);
 
-  const router = useAppNavigation();
   const [archiveOpen, setArchiveOpen] = useState(false);
   const [deleteOpen, setDeleteOpen] = useState(false);
   const [deleteConfirmation, setDeleteConfirmation] = useState("");
@@ -88,7 +86,6 @@ function ProjectRowActions({ project }: ProjectRowActionsProps) {
       setArchiveOpen(false);
       setDeleteOpen(false);
       setDeleteConfirmation("");
-      router.refresh();
     });
   }
 

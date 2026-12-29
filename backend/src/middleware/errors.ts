@@ -29,6 +29,12 @@ export const errorHandler: ErrorRequestHandler = (
       "Request body is too large.",
     );
   } else if (
+    error instanceof URIError &&
+    "status" in error &&
+    error.status === 400
+  ) {
+    appError = new AppError(400, "INVALID_PATH", "Request path is invalid.");
+  } else if (
     error instanceof SyntaxError &&
     "type" in error &&
     error.type === "entity.parse.failed"

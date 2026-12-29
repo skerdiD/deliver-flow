@@ -14,12 +14,16 @@ export function useAppNavigation() {
   return useMemo(
     () => ({
       push: (to: string, options?: { scroll?: boolean }) => {
-        void navigate(to, { preventScrollReset: options?.scroll === false });
+        void navigate(to, {
+          preventScrollReset: options?.scroll === false,
+          state: { preserveDashboardScroll: options?.scroll === false },
+        });
       },
       replace: (to: string, options?: { scroll?: boolean }) => {
         void navigate(to, {
           replace: true,
           preventScrollReset: options?.scroll === false,
+          state: { preserveDashboardScroll: options?.scroll === false },
         });
       },
       refresh: () => {

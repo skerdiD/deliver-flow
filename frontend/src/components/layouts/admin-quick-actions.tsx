@@ -1,5 +1,4 @@
 import { useActionMutation } from "@/hooks/use-action-mutation";
-import { useAppNavigation } from "@/lib/navigation";
 import {
   BadgeCheck,
   FolderPlus,
@@ -8,13 +7,7 @@ import {
   UploadCloud,
   UserPlus,
 } from "lucide-react";
-import {
-  useActionState,
-  useEffect,
-  useMemo,
-  useState,
-  useTransition,
-} from "react";
+import { useActionState, useMemo, useState, useTransition } from "react";
 import { Link } from "react-router";
 
 import { Button } from "@/components/ui/button";
@@ -162,18 +155,11 @@ function UploadDeliverableDialog({
     uploadProjectFileActionRequest,
   );
 
-  const router = useAppNavigation();
   const [projectId, setProjectId] = useState(projects[0]?.id ?? "");
   const [uploadState, uploadAction, isUploading] = useActionState(
     uploadProjectFileAction,
     initialUploadState,
   );
-
-  useEffect(() => {
-    if (uploadState.success) {
-      router.refresh();
-    }
-  }, [router, uploadState.success]);
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
@@ -292,7 +278,6 @@ function RequestApprovalDialog({
     requestProjectApprovalActionRequest,
   );
 
-  const router = useAppNavigation();
   const [projectId, setProjectId] = useState(projects[0]?.id ?? "");
   const [milestoneId, setMilestoneId] = useState("none");
   const [title, setTitle] = useState("");
@@ -320,7 +305,6 @@ function RequestApprovalDialog({
         setTitle("");
         setDescription("");
         setMilestoneId("none");
-        router.refresh();
       }
     });
   }

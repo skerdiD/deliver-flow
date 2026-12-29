@@ -21,8 +21,8 @@ import ClientLoading from "@/pages/client/loading";
 export async function ownerLoader({ request }: LoaderFunctionArgs) {
   const profile = await requireRole("owner", request.url);
   const [quickActionProjects, notificationCenterState] = await Promise.all([
-    getAdminQuickActionProjects(),
-    getNotificationCenterState({ limit: 8 }),
+    getAdminQuickActionProjects(request.signal),
+    getNotificationCenterState({ limit: 8 }, request.signal),
   ]);
   return { profile, quickActionProjects, notificationCenterState };
 }
@@ -52,8 +52,8 @@ export function OwnerLayout() {
 export async function clientLoader({ request }: LoaderFunctionArgs) {
   const profile = await requireRole("client", request.url);
   const [selection, notificationCenterState] = await Promise.all([
-    getSelectedClientProject(null),
-    getNotificationCenterState({ limit: 8 }),
+    getSelectedClientProject(null, request.signal),
+    getNotificationCenterState({ limit: 8 }, request.signal),
   ]);
   return { profile, projects: selection.projects, notificationCenterState };
 }

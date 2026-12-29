@@ -40,4 +40,12 @@ export function parsePublicEnvironment(input: Record<string, unknown>) {
     );
   return result.data;
 }
-export const env = parsePublicEnvironment(import.meta.env);
+// Refer to public keys individually: passing import.meta.env as a whole makes
+// Vite embed unknown VITE_ values before the runtime schema can discard them.
+export const env = parsePublicEnvironment({
+  VITE_API_BASE_URL: import.meta.env.VITE_API_BASE_URL,
+  VITE_SITE_URL: import.meta.env.VITE_SITE_URL,
+  VITE_SUPABASE_URL: import.meta.env.VITE_SUPABASE_URL,
+  VITE_SUPABASE_ANON_KEY: import.meta.env.VITE_SUPABASE_ANON_KEY,
+  VITE_SENTRY_DSN: import.meta.env.VITE_SENTRY_DSN,
+});

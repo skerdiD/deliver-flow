@@ -35,6 +35,22 @@ describe("Express boundary", () => {
     expect(response.body.error.code).toBe("NOT_FOUND");
     expect(JSON.stringify(response.body)).not.toMatch(/private-token|hidden/);
   });
+  it("rejects malformed encoded route parameters with a safe client error", async () => {
+    const server = express();
+    server.get("/resource/:id", (_request, response) =>
+      response.json({ ok: true }),
+    );
+    server.use(errorHandler);
+    const response = await request(server).get("/resource/%E0%A4%A");
+    expect(response.status).toBe(400);
+    expect(response.body.error).toMatchObject({
+      code: "INVALID_PATH",
+      message: "Request path is invalid.",
+    });
+    expect(JSON.stringify(response.body)).not.toMatch(
+      /decode|URIError|%E0|stack/,
+    );
+  });
   it("allows only exact configured origins, with credentials", async () => {
     const response = await request(app())
       .get("/api/health")

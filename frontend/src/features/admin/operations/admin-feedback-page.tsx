@@ -1,5 +1,4 @@
 import { useActionMutation } from "@/hooks/use-action-mutation";
-import { useAppNavigation } from "@/lib/navigation";
 import { MessageSquare, Search } from "lucide-react";
 import { useMemo, useState, useTransition } from "react";
 
@@ -47,7 +46,6 @@ export function AdminFeedbackPage({ data }: AdminFeedbackPageProps) {
     updateAdminFeedbackStatusActionRequest,
   );
 
-  const router = useAppNavigation();
   const [isPending, startTransition] = useTransition();
   const [search, setSearch] = useState("");
   const [statusFilter, setStatusFilter] = useState("all");
@@ -71,7 +69,6 @@ export function AdminFeedbackPage({ data }: AdminFeedbackPageProps) {
   function updateStatus(feedbackId: string, status: "reviewed" | "resolved") {
     startTransition(async () => {
       await updateAdminFeedbackStatusAction({ feedbackId, status });
-      router.refresh();
     });
   }
 

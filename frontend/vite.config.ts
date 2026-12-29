@@ -19,7 +19,7 @@ export default defineConfig({
         });
       },
       configurePreviewServer(server) {
-        server.middlewares.use((request, _response, next) => {
+        server.middlewares.use((request, response, next) => {
           const pathname = new URL(request.url ?? "/", "http://localhost")
             .pathname;
           if (
@@ -37,9 +37,22 @@ export default defineConfig({
             !/\.(?:ico|svg|png|jpe?g|webp|js|css|woff2?|map|json|html)$/i.test(
               pathname,
             ) &&
-            !pathname.startsWith("/api/")
-          )
+            !pathname.startsWith("/api/") &&
+            pathname !== "/api"
+          ) {
+            const applicationPath =
+              /^\/(?:admin|client)(?:\/|$)/.test(pathname) ||
+              /^\/invite\/[^/]+\/?$/.test(pathname);
+            if (!applicationPath) {
+              response.statusCode = 404;
+              response.setHeader("Content-Type", "text/html; charset=utf-8");
+              response.end(
+                readFileSync(new URL("./dist/404.html", import.meta.url)),
+              );
+              return;
+            }
             request.url = "/app.html";
+          }
           next();
         });
       },

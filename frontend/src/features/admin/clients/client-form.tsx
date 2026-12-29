@@ -81,12 +81,11 @@ export function ClientForm({
 
       if (mode === "edit" && result.clientId) {
         router.push(`/admin/clients/${result.clientId}`);
-        router.refresh();
+
         return;
       }
 
       router.push("/admin/clients");
-      router.refresh();
     });
   }
 

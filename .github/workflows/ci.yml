@@ -100,7 +100,7 @@ jobs:
 
   e2e:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -108,20 +108,35 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Install Chromium and system dependencies
-        run: npx playwright install --with-deps chromium
+      - name: Install Chromium, Firefox, WebKit and system dependencies
+        run: npx playwright install --with-deps chromium firefox webkit
       - name: Prepare dedicated disposable E2E Supabase
         run: npm run e2e:db
       - name: Verify Express API against real local Auth, PostgreSQL and Storage
         run: npm run e2e:backend
       - name: Build standalone React and Express applications
         run: npm run build
-      - name: Verify frontend route, component and source preservation coverage
-        run: npm run verify:frontend
-      - name: Run migrated React browser journeys
-        run: npm run test:e2e:react
+      - name: Verify browser configuration is allowlisted at build time
+        run: npm run verify:browser-env
+      - name: Verify routes, operations, baseline source and browser secret boundaries
+        run: npm run verify:migration
+      - name: Run migrated React browser journeys in three browser engines
+        run: npm run test:e2e:react:all
+      - name: Verify independent TypeScript API and Vite development startup
+        run: npm run verify:development
+      - name: Capture deterministic paired original and React screens
+        run: npm run capture:parity
+      - name: Compare paired screenshots without masks
+        run: npm run compare:parity
       - name: Run browser journeys against a fresh production build
         run: npm run test:e2e
+      - name: Save migration comparison evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: migration-evidence
+          path: docs/migration/evidence/phase4/
+          retention-days: 7
       - name: Save browser failure artifacts
         if: failure()
         uses: actions/upload-artifact@v4

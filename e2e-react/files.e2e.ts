@@ -8,7 +8,7 @@ test("owner uploads a private file and owner/client download links reach signed 
   page,
   browser,
   data,
-}) => {
+}, testInfo) => {
   const project = await data.project(data.client, "File handoff");
   const config = getE2EConfig();
   const storage = createClient(config.supabaseUrl, config.serviceRoleKey, {
@@ -36,7 +36,9 @@ test("owner uploads a private file and owner/client download links reach signed 
     await page.getByRole("menuitem", { name: "Download", exact: true }).click();
     const downloaded = await ownerDownload;
     expect(downloaded.suggestedFilename()).toBe("handoff.txt");
-    expect(await readFile((await downloaded.path())!, "utf8")).toBe(
+    const ownerFile = testInfo.outputPath("owner-handoff.txt");
+    await downloaded.saveAs(ownerFile);
+    expect(await readFile(ownerFile, "utf8")).toBe(
       "DeliverFlow private handoff.\n",
     );
     const context = await browser.newContext({ baseURL: appUrl });
@@ -50,7 +52,9 @@ test("owner uploads a private file and owner/client download links reach signed 
         .click();
       const file = await clientDownload;
       expect(file.suggestedFilename()).toBe("handoff.txt");
-      expect(await readFile((await file.path())!, "utf8")).toBe(
+      const clientFile = testInfo.outputPath("client-handoff.txt");
+      await file.saveAs(clientFile);
+      expect(await readFile(clientFile, "utf8")).toBe(
         "DeliverFlow private handoff.\n",
       );
     } finally {

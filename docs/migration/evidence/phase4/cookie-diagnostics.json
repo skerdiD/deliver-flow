@@ -1,0 +1,75 @@
+{
+  "verifiedAt": "2026-12-29T10:35:34.815Z",
+  "realSecretsUsed": false,
+  "header": "HttpOnly; SameSite=Lax",
+  "results": [
+    {
+      "browser": "chromium",
+      "flags": [
+        {
+          "httpOnly": true,
+          "sameSite": "Lax",
+          "secure": false
+        }
+      ],
+      "events": [
+        {
+          "method": "POST",
+          "sent": false
+        },
+        {
+          "method": "GET",
+          "sent": true
+        }
+      ]
+    },
+    {
+      "browser": "firefox",
+      "flags": [
+        {
+          "httpOnly": true,
+          "sameSite": "Lax",
+          "secure": false
+        }
+      ],
+      "events": [
+        {
+          "method": "GET",
+          "sent": true
+        },
+        {
+          "method": "GET",
+          "sent": false
+        },
+        {
+          "method": "POST",
+          "sent": false
+        },
+        {
+          "method": "GET",
+          "sent": true
+        }
+      ]
+    },
+    {
+      "browser": "webkit",
+      "flags": [
+        {
+          "httpOnly": true,
+          "sameSite": "None",
+          "secure": false
+        }
+      ],
+      "events": [
+        {
+          "method": "POST",
+          "sent": true
+        },
+        {
+          "method": "GET",
+          "sent": true
+        }
+      ]
+    }
+  ]
+}

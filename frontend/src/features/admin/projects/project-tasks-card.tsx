@@ -1,5 +1,4 @@
 import { useActionMutation } from "@/hooks/use-action-mutation";
-import { useAppNavigation } from "@/lib/navigation";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { CheckCircle2, Loader2, Plus } from "lucide-react";
 import { useState, useTransition } from "react";
@@ -43,7 +42,6 @@ export function ProjectTasksCard({ projectId, tasks }: ProjectTasksCardProps) {
     markTaskCompleteActionRequest,
   );
 
-  const router = useAppNavigation();
   const [isPending, startTransition] = useTransition();
   const [statusMessage, setStatusMessage] = useState("");
   const [statusIsSuccess, setStatusIsSuccess] = useState(false);
@@ -72,14 +70,12 @@ export function ProjectTasksCard({ projectId, tasks }: ProjectTasksCardProps) {
       setStatusIsSuccess(true);
       setStatusMessage(result.message);
       form.reset();
-      router.refresh();
     });
   }
 
   function handleMarkComplete(taskId: string) {
     startTransition(async () => {
       await markTaskCompleteAction(projectId, taskId);
-      router.refresh();
     });
   }
 

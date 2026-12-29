@@ -5,13 +5,18 @@ import { AppError } from "../lib/app-error.js";
 export function validateInput(
   schema: z.ZodType,
   source: "body" | "query" = "body",
+  validationMessage?: (
+    error: z.ZodError,
+    input: Record<string, unknown>,
+  ) => string,
 ): RequestHandler {
   return (request, response, next) => {
     const raw: unknown = source === "query" ? request.query : request.body;
-    const result = schema.safeParse({
+    const input = {
       ...(typeof raw === "object" && raw !== null ? raw : {}),
       ...request.params,
-    });
+    };
+    const result = schema.safeParse(input);
     if (!result.success) {
       const fields: Record<string, string[]> = {};
       for (const issue of result.error.issues)
@@ -19,7 +24,9 @@ export function validateInput(
       throw new AppError(
         422,
         "VALIDATION_FAILED",
-        schema.description ?? "Please check the form fields.",
+        validationMessage?.(result.error, input) ??
+          schema.description ??
+          "Please check the form fields.",
         fields,
       );
     }

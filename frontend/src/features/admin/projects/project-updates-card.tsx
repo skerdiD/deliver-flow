@@ -1,5 +1,4 @@
 import { useActionMutation } from "@/hooks/use-action-mutation";
-import { useAppNavigation } from "@/lib/navigation";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { Loader2, Send } from "lucide-react";
 import { useState, useTransition } from "react";
@@ -39,7 +38,6 @@ export function ProjectUpdatesCard({
 }: ProjectUpdatesCardProps) {
   const addUpdateAction = useActionMutation(addUpdateActionRequest);
 
-  const router = useAppNavigation();
   const [isPending, startTransition] = useTransition();
   const [statusMessage, setStatusMessage] = useState("");
   const [statusIsSuccess, setStatusIsSuccess] = useState(false);
@@ -67,7 +65,6 @@ export function ProjectUpdatesCard({
       setStatusIsSuccess(true);
       setStatusMessage(result.message);
       form.reset();
-      router.refresh();
     });
   }
 

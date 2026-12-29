@@ -1,0 +1,2827 @@
+{
+  "capturedAt": "2026-12-29T10:42:09.788Z",
+  "baseline": "9da3818d20eb0671e17c7bb7b9ae467d2bcb182b",
+  "sameFixture": true,
+  "fixedBrowserTime": "2026-12-29T10:36:14.117Z",
+  "captures": [
+    {
+      "app": "original",
+      "file": "landing-desktop-original.png",
+      "label": "landing",
+      "viewport": "desktop",
+      "path": "/",
+      "title": "Client delivery, made clear"
+    },
+    {
+      "app": "react",
+      "file": "landing-desktop-react.png",
+      "label": "landing",
+      "viewport": "desktop",
+      "path": "/",
+      "title": "Client delivery, made clear | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "login-desktop-original.png",
+      "label": "login",
+      "viewport": "desktop",
+      "path": "/login",
+      "title": "Sign in | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "login-desktop-react.png",
+      "label": "login",
+      "viewport": "desktop",
+      "path": "/login",
+      "title": "Sign in | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "signup-desktop-original.png",
+      "label": "signup",
+      "viewport": "desktop",
+      "path": "/signup",
+      "title": "Create workspace | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "signup-desktop-react.png",
+      "label": "signup",
+      "viewport": "desktop",
+      "path": "/signup",
+      "title": "Create workspace | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "invite-invalid-desktop-original.png",
+      "label": "invite-invalid",
+      "viewport": "desktop",
+      "path": "/invite/invalid-token",
+      "title": "Accept invite | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "invite-invalid-desktop-react.png",
+      "label": "invite-invalid",
+      "viewport": "desktop",
+      "path": "/invite/invalid-token",
+      "title": "Accept invite | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-dashboard-desktop-original.png",
+      "label": "owner-dashboard",
+      "viewport": "desktop",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-dashboard-desktop-react.png",
+      "label": "owner-dashboard",
+      "viewport": "desktop",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-analytics-desktop-original.png",
+      "label": "owner-analytics",
+      "viewport": "desktop",
+      "path": "/admin/analytics?range=6m",
+      "title": "Analytics | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-analytics-desktop-react.png",
+      "label": "owner-analytics",
+      "viewport": "desktop",
+      "path": "/admin/analytics?range=6m",
+      "title": "Analytics | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-clients-desktop-original.png",
+      "label": "owner-clients",
+      "viewport": "desktop",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-clients-desktop-react.png",
+      "label": "owner-clients",
+      "viewport": "desktop",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-client-new-desktop-original.png",
+      "label": "owner-client-new",
+      "viewport": "desktop",
+      "path": "/admin/clients/new",
+      "title": "Add Client | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-client-new-desktop-react.png",
+      "label": "owner-client-new",
+      "viewport": "desktop",
+      "path": "/admin/clients/new",
+      "title": "Add Client | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-client-detail-desktop-original.png",
+      "label": "owner-client-detail",
+      "viewport": "desktop",
+      "path": "/admin/clients/bda9d575-9159-4d02-8a4f-4361b9349f7f",
+      "title": "Client Profile | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-client-detail-desktop-react.png",
+      "label": "owner-client-detail",
+      "viewport": "desktop",
+      "path": "/admin/clients/bda9d575-9159-4d02-8a4f-4361b9349f7f",
+      "title": "Client Profile | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-client-edit-desktop-original.png",
+      "label": "owner-client-edit",
+      "viewport": "desktop",
+      "path": "/admin/clients/bda9d575-9159-4d02-8a4f-4361b9349f7f/edit",
+      "title": "Edit Client | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-client-edit-desktop-react.png",
+      "label": "owner-client-edit",
+      "viewport": "desktop",
+      "path": "/admin/clients/bda9d575-9159-4d02-8a4f-4361b9349f7f/edit",
+      "title": "Edit Client | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-projects-desktop-original.png",
+      "label": "owner-projects",
+      "viewport": "desktop",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-projects-desktop-react.png",
+      "label": "owner-projects",
+      "viewport": "desktop",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-project-new-desktop-original.png",
+      "label": "owner-project-new",
+      "viewport": "desktop",
+      "path": "/admin/projects/new",
+      "title": "New Project | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-project-new-desktop-react.png",
+      "label": "owner-project-new",
+      "viewport": "desktop",
+      "path": "/admin/projects/new",
+      "title": "New Project | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-project-detail-desktop-original.png",
+      "label": "owner-project-detail",
+      "viewport": "desktop",
+      "path": "/admin/projects/e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Project Detail | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-project-detail-desktop-react.png",
+      "label": "owner-project-detail",
+      "viewport": "desktop",
+      "path": "/admin/projects/e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Project Detail | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-project-edit-desktop-original.png",
+      "label": "owner-project-edit",
+      "viewport": "desktop",
+      "path": "/admin/projects/e87d94ba-1c0a-4286-ba09-d77248b680f0/edit",
+      "title": "Edit Project | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-project-edit-desktop-react.png",
+      "label": "owner-project-edit",
+      "viewport": "desktop",
+      "path": "/admin/projects/e87d94ba-1c0a-4286-ba09-d77248b680f0/edit",
+      "title": "Edit Project | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-milestones-desktop-original.png",
+      "label": "owner-milestones",
+      "viewport": "desktop",
+      "path": "/admin/milestones",
+      "title": "Milestones | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-milestones-desktop-react.png",
+      "label": "owner-milestones",
+      "viewport": "desktop",
+      "path": "/admin/milestones",
+      "title": "Milestones | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-feedback-desktop-original.png",
+      "label": "owner-feedback",
+      "viewport": "desktop",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-feedback-desktop-react.png",
+      "label": "owner-feedback",
+      "viewport": "desktop",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-files-desktop-original.png",
+      "label": "owner-files",
+      "viewport": "desktop",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-files-desktop-react.png",
+      "label": "owner-files",
+      "viewport": "desktop",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-payments-desktop-original.png",
+      "label": "owner-payments",
+      "viewport": "desktop",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-payments-desktop-react.png",
+      "label": "owner-payments",
+      "viewport": "desktop",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-approvals-desktop-original.png",
+      "label": "owner-approvals",
+      "viewport": "desktop",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-approvals-desktop-react.png",
+      "label": "owner-approvals",
+      "viewport": "desktop",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-notes-desktop-original.png",
+      "label": "owner-notes",
+      "viewport": "desktop",
+      "path": "/admin/notes",
+      "title": "Notes | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-notes-desktop-react.png",
+      "label": "owner-notes",
+      "viewport": "desktop",
+      "path": "/admin/notes",
+      "title": "Notes | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-notifications-desktop-original.png",
+      "label": "owner-notifications",
+      "viewport": "desktop",
+      "path": "/admin/notifications",
+      "title": "Notifications | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-notifications-desktop-react.png",
+      "label": "owner-notifications",
+      "viewport": "desktop",
+      "path": "/admin/notifications",
+      "title": "Notifications | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-settings-desktop-original.png",
+      "label": "owner-settings",
+      "viewport": "desktop",
+      "path": "/admin/settings",
+      "title": "Settings | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-settings-desktop-react.png",
+      "label": "owner-settings",
+      "viewport": "desktop",
+      "path": "/admin/settings",
+      "title": "Settings | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-settings-workspace-desktop-original.png",
+      "label": "owner-settings-workspace",
+      "viewport": "desktop",
+      "path": "/admin/settings/workspace",
+      "title": "Workspace settings | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-settings-workspace-desktop-react.png",
+      "label": "owner-settings-workspace",
+      "viewport": "desktop",
+      "path": "/admin/settings/workspace",
+      "title": "Workspace settings | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-settings-team-desktop-original.png",
+      "label": "owner-settings-team",
+      "viewport": "desktop",
+      "path": "/admin/settings/team",
+      "title": "Team settings | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-settings-team-desktop-react.png",
+      "label": "owner-settings-team",
+      "viewport": "desktop",
+      "path": "/admin/settings/team",
+      "title": "Team settings | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-clients-actions-desktop-original.png",
+      "label": "owner-clients-actions",
+      "viewport": "desktop",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-clients-actions-desktop-react.png",
+      "label": "owner-clients-actions",
+      "viewport": "desktop",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-clients-archive-client-desktop-original.png",
+      "label": "owner-clients-archive-client",
+      "viewport": "desktop",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-clients-archive-client-desktop-react.png",
+      "label": "owner-clients-archive-client",
+      "viewport": "desktop",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-clients-delete-client-desktop-original.png",
+      "label": "owner-clients-delete-client",
+      "viewport": "desktop",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-clients-delete-client-desktop-react.png",
+      "label": "owner-clients-delete-client",
+      "viewport": "desktop",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-projects-actions-desktop-original.png",
+      "label": "owner-projects-actions",
+      "viewport": "desktop",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-projects-actions-desktop-react.png",
+      "label": "owner-projects-actions",
+      "viewport": "desktop",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-projects-archive-project-desktop-original.png",
+      "label": "owner-projects-archive-project",
+      "viewport": "desktop",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-projects-archive-project-desktop-react.png",
+      "label": "owner-projects-archive-project",
+      "viewport": "desktop",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-projects-delete-project-desktop-original.png",
+      "label": "owner-projects-delete-project",
+      "viewport": "desktop",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-projects-delete-project-desktop-react.png",
+      "label": "owner-projects-delete-project",
+      "viewport": "desktop",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-files-actions-desktop-original.png",
+      "label": "owner-files-actions",
+      "viewport": "desktop",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-files-actions-desktop-react.png",
+      "label": "owner-files-actions",
+      "viewport": "desktop",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-files-rename-desktop-original.png",
+      "label": "owner-files-rename",
+      "viewport": "desktop",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-files-rename-desktop-react.png",
+      "label": "owner-files-rename",
+      "viewport": "desktop",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-files-replace-file-desktop-original.png",
+      "label": "owner-files-replace-file",
+      "viewport": "desktop",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-files-replace-file-desktop-react.png",
+      "label": "owner-files-replace-file",
+      "viewport": "desktop",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-files-delete-file-desktop-original.png",
+      "label": "owner-files-delete-file",
+      "viewport": "desktop",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-files-delete-file-desktop-react.png",
+      "label": "owner-files-delete-file",
+      "viewport": "desktop",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-payments-actions-desktop-original.png",
+      "label": "owner-payments-actions",
+      "viewport": "desktop",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-payments-actions-desktop-react.png",
+      "label": "owner-payments-actions",
+      "viewport": "desktop",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-payments-void-payment-desktop-original.png",
+      "label": "owner-payments-void-payment",
+      "viewport": "desktop",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-payments-void-payment-desktop-react.png",
+      "label": "owner-payments-void-payment",
+      "viewport": "desktop",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-payments-delete-payment-desktop-original.png",
+      "label": "owner-payments-delete-payment",
+      "viewport": "desktop",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-payments-delete-payment-desktop-react.png",
+      "label": "owner-payments-delete-payment",
+      "viewport": "desktop",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-feedback-actions-desktop-original.png",
+      "label": "owner-feedback-actions",
+      "viewport": "desktop",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-feedback-actions-desktop-react.png",
+      "label": "owner-feedback-actions",
+      "viewport": "desktop",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-feedback-respond-desktop-original.png",
+      "label": "owner-feedback-respond",
+      "viewport": "desktop",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-feedback-respond-desktop-react.png",
+      "label": "owner-feedback-respond",
+      "viewport": "desktop",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-feedback-archive-feedback-desktop-original.png",
+      "label": "owner-feedback-archive-feedback",
+      "viewport": "desktop",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-feedback-archive-feedback-desktop-react.png",
+      "label": "owner-feedback-archive-feedback",
+      "viewport": "desktop",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-feedback-delete-feedback-desktop-original.png",
+      "label": "owner-feedback-delete-feedback",
+      "viewport": "desktop",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-feedback-delete-feedback-desktop-react.png",
+      "label": "owner-feedback-delete-feedback",
+      "viewport": "desktop",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-approvals-actions-desktop-original.png",
+      "label": "owner-approvals-actions",
+      "viewport": "desktop",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-approvals-actions-desktop-react.png",
+      "label": "owner-approvals-actions",
+      "viewport": "desktop",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-approvals-cancel-request-desktop-original.png",
+      "label": "owner-approvals-cancel-request",
+      "viewport": "desktop",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-approvals-cancel-request-desktop-react.png",
+      "label": "owner-approvals-cancel-request",
+      "viewport": "desktop",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-approvals-delete-approval-desktop-original.png",
+      "label": "owner-approvals-delete-approval",
+      "viewport": "desktop",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-approvals-delete-approval-desktop-react.png",
+      "label": "owner-approvals-delete-approval",
+      "viewport": "desktop",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-dashboard-dark-desktop-original.png",
+      "label": "owner-dashboard-dark",
+      "viewport": "desktop",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-dashboard-dark-desktop-react.png",
+      "label": "owner-dashboard-dark",
+      "viewport": "desktop",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-upload-dialog-desktop-original.png",
+      "label": "owner-upload-dialog",
+      "viewport": "desktop",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-upload-dialog-desktop-react.png",
+      "label": "owner-upload-dialog",
+      "viewport": "desktop",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-approval-dialog-desktop-original.png",
+      "label": "owner-approval-dialog",
+      "viewport": "desktop",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-approval-dialog-desktop-react.png",
+      "label": "owner-approval-dialog",
+      "viewport": "desktop",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "invite-valid-desktop-original.png",
+      "label": "invite-valid",
+      "viewport": "desktop",
+      "path": "/invite/EAJptR7CXKePWiM-k6Ld3CEnZNLJo9yT5NOf_gCtvlc",
+      "title": "Accept invite | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "invite-valid-desktop-react.png",
+      "label": "invite-valid",
+      "viewport": "desktop",
+      "path": "/invite/EAJptR7CXKePWiM-k6Ld3CEnZNLJo9yT5NOf_gCtvlc",
+      "title": "Accept invite | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-overview-desktop-original.png",
+      "label": "client-overview",
+      "viewport": "desktop",
+      "path": "/client/overview?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Overview | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-overview-desktop-react.png",
+      "label": "client-overview",
+      "viewport": "desktop",
+      "path": "/client/overview?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Overview | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-project-desktop-original.png",
+      "label": "client-project",
+      "viewport": "desktop",
+      "path": "/client/project?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Project | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-project-desktop-react.png",
+      "label": "client-project",
+      "viewport": "desktop",
+      "path": "/client/project?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Project | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-files-desktop-original.png",
+      "label": "client-files",
+      "viewport": "desktop",
+      "path": "/client/files?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-files-desktop-react.png",
+      "label": "client-files",
+      "viewport": "desktop",
+      "path": "/client/files?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-feedback-desktop-original.png",
+      "label": "client-feedback",
+      "viewport": "desktop",
+      "path": "/client/feedback?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-feedback-desktop-react.png",
+      "label": "client-feedback",
+      "viewport": "desktop",
+      "path": "/client/feedback?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-payments-desktop-original.png",
+      "label": "client-payments",
+      "viewport": "desktop",
+      "path": "/client/payments?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-payments-desktop-react.png",
+      "label": "client-payments",
+      "viewport": "desktop",
+      "path": "/client/payments?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-approvals-desktop-original.png",
+      "label": "client-approvals",
+      "viewport": "desktop",
+      "path": "/client/approvals?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-approvals-desktop-react.png",
+      "label": "client-approvals",
+      "viewport": "desktop",
+      "path": "/client/approvals?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-notifications-desktop-original.png",
+      "label": "client-notifications",
+      "viewport": "desktop",
+      "path": "/client/notifications?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Notifications | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-notifications-desktop-react.png",
+      "label": "client-notifications",
+      "viewport": "desktop",
+      "path": "/client/notifications?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Notifications | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-settings-desktop-original.png",
+      "label": "client-settings",
+      "viewport": "desktop",
+      "path": "/client/settings?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Settings | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-settings-desktop-react.png",
+      "label": "client-settings",
+      "viewport": "desktop",
+      "path": "/client/settings?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Settings | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-quick-actions-desktop-original.png",
+      "label": "client-quick-actions",
+      "viewport": "desktop",
+      "path": "/client/project?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Project | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-quick-actions-desktop-react.png",
+      "label": "client-quick-actions",
+      "viewport": "desktop",
+      "path": "/client/project?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Project | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-empty-desktop-original.png",
+      "label": "client-empty",
+      "viewport": "desktop",
+      "path": "/client/overview",
+      "title": "Overview | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-empty-desktop-react.png",
+      "label": "client-empty",
+      "viewport": "desktop",
+      "path": "/client/overview",
+      "title": "Overview | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "landing-tablet-original.png",
+      "label": "landing",
+      "viewport": "tablet",
+      "path": "/",
+      "title": "Client delivery, made clear"
+    },
+    {
+      "app": "react",
+      "file": "landing-tablet-react.png",
+      "label": "landing",
+      "viewport": "tablet",
+      "path": "/",
+      "title": "Client delivery, made clear | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "login-tablet-original.png",
+      "label": "login",
+      "viewport": "tablet",
+      "path": "/login",
+      "title": "Sign in | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "login-tablet-react.png",
+      "label": "login",
+      "viewport": "tablet",
+      "path": "/login",
+      "title": "Sign in | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "signup-tablet-original.png",
+      "label": "signup",
+      "viewport": "tablet",
+      "path": "/signup",
+      "title": "Create workspace | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "signup-tablet-react.png",
+      "label": "signup",
+      "viewport": "tablet",
+      "path": "/signup",
+      "title": "Create workspace | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "invite-invalid-tablet-original.png",
+      "label": "invite-invalid",
+      "viewport": "tablet",
+      "path": "/invite/invalid-token",
+      "title": "Accept invite | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "invite-invalid-tablet-react.png",
+      "label": "invite-invalid",
+      "viewport": "tablet",
+      "path": "/invite/invalid-token",
+      "title": "Accept invite | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-dashboard-tablet-original.png",
+      "label": "owner-dashboard",
+      "viewport": "tablet",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-dashboard-tablet-react.png",
+      "label": "owner-dashboard",
+      "viewport": "tablet",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-analytics-tablet-original.png",
+      "label": "owner-analytics",
+      "viewport": "tablet",
+      "path": "/admin/analytics?range=6m",
+      "title": "Analytics | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-analytics-tablet-react.png",
+      "label": "owner-analytics",
+      "viewport": "tablet",
+      "path": "/admin/analytics?range=6m",
+      "title": "Analytics | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-clients-tablet-original.png",
+      "label": "owner-clients",
+      "viewport": "tablet",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-clients-tablet-react.png",
+      "label": "owner-clients",
+      "viewport": "tablet",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-client-new-tablet-original.png",
+      "label": "owner-client-new",
+      "viewport": "tablet",
+      "path": "/admin/clients/new",
+      "title": "Add Client | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-client-new-tablet-react.png",
+      "label": "owner-client-new",
+      "viewport": "tablet",
+      "path": "/admin/clients/new",
+      "title": "Add Client | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-client-detail-tablet-original.png",
+      "label": "owner-client-detail",
+      "viewport": "tablet",
+      "path": "/admin/clients/bda9d575-9159-4d02-8a4f-4361b9349f7f",
+      "title": "Client Profile | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-client-detail-tablet-react.png",
+      "label": "owner-client-detail",
+      "viewport": "tablet",
+      "path": "/admin/clients/bda9d575-9159-4d02-8a4f-4361b9349f7f",
+      "title": "Client Profile | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-client-edit-tablet-original.png",
+      "label": "owner-client-edit",
+      "viewport": "tablet",
+      "path": "/admin/clients/bda9d575-9159-4d02-8a4f-4361b9349f7f/edit",
+      "title": "Edit Client | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-client-edit-tablet-react.png",
+      "label": "owner-client-edit",
+      "viewport": "tablet",
+      "path": "/admin/clients/bda9d575-9159-4d02-8a4f-4361b9349f7f/edit",
+      "title": "Edit Client | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-projects-tablet-original.png",
+      "label": "owner-projects",
+      "viewport": "tablet",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-projects-tablet-react.png",
+      "label": "owner-projects",
+      "viewport": "tablet",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-project-new-tablet-original.png",
+      "label": "owner-project-new",
+      "viewport": "tablet",
+      "path": "/admin/projects/new",
+      "title": "New Project | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-project-new-tablet-react.png",
+      "label": "owner-project-new",
+      "viewport": "tablet",
+      "path": "/admin/projects/new",
+      "title": "New Project | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-project-detail-tablet-original.png",
+      "label": "owner-project-detail",
+      "viewport": "tablet",
+      "path": "/admin/projects/e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Project Detail | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-project-detail-tablet-react.png",
+      "label": "owner-project-detail",
+      "viewport": "tablet",
+      "path": "/admin/projects/e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Project Detail | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-project-edit-tablet-original.png",
+      "label": "owner-project-edit",
+      "viewport": "tablet",
+      "path": "/admin/projects/e87d94ba-1c0a-4286-ba09-d77248b680f0/edit",
+      "title": "Edit Project | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-project-edit-tablet-react.png",
+      "label": "owner-project-edit",
+      "viewport": "tablet",
+      "path": "/admin/projects/e87d94ba-1c0a-4286-ba09-d77248b680f0/edit",
+      "title": "Edit Project | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-milestones-tablet-original.png",
+      "label": "owner-milestones",
+      "viewport": "tablet",
+      "path": "/admin/milestones",
+      "title": "Milestones | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-milestones-tablet-react.png",
+      "label": "owner-milestones",
+      "viewport": "tablet",
+      "path": "/admin/milestones",
+      "title": "Milestones | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-feedback-tablet-original.png",
+      "label": "owner-feedback",
+      "viewport": "tablet",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-feedback-tablet-react.png",
+      "label": "owner-feedback",
+      "viewport": "tablet",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-files-tablet-original.png",
+      "label": "owner-files",
+      "viewport": "tablet",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-files-tablet-react.png",
+      "label": "owner-files",
+      "viewport": "tablet",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-payments-tablet-original.png",
+      "label": "owner-payments",
+      "viewport": "tablet",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-payments-tablet-react.png",
+      "label": "owner-payments",
+      "viewport": "tablet",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-approvals-tablet-original.png",
+      "label": "owner-approvals",
+      "viewport": "tablet",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-approvals-tablet-react.png",
+      "label": "owner-approvals",
+      "viewport": "tablet",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-notes-tablet-original.png",
+      "label": "owner-notes",
+      "viewport": "tablet",
+      "path": "/admin/notes",
+      "title": "Notes | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-notes-tablet-react.png",
+      "label": "owner-notes",
+      "viewport": "tablet",
+      "path": "/admin/notes",
+      "title": "Notes | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-notifications-tablet-original.png",
+      "label": "owner-notifications",
+      "viewport": "tablet",
+      "path": "/admin/notifications",
+      "title": "Notifications | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-notifications-tablet-react.png",
+      "label": "owner-notifications",
+      "viewport": "tablet",
+      "path": "/admin/notifications",
+      "title": "Notifications | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-settings-tablet-original.png",
+      "label": "owner-settings",
+      "viewport": "tablet",
+      "path": "/admin/settings",
+      "title": "Settings | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-settings-tablet-react.png",
+      "label": "owner-settings",
+      "viewport": "tablet",
+      "path": "/admin/settings",
+      "title": "Settings | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-settings-workspace-tablet-original.png",
+      "label": "owner-settings-workspace",
+      "viewport": "tablet",
+      "path": "/admin/settings/workspace",
+      "title": "Workspace settings | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-settings-workspace-tablet-react.png",
+      "label": "owner-settings-workspace",
+      "viewport": "tablet",
+      "path": "/admin/settings/workspace",
+      "title": "Workspace settings | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-settings-team-tablet-original.png",
+      "label": "owner-settings-team",
+      "viewport": "tablet",
+      "path": "/admin/settings/team",
+      "title": "Team settings | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-settings-team-tablet-react.png",
+      "label": "owner-settings-team",
+      "viewport": "tablet",
+      "path": "/admin/settings/team",
+      "title": "Team settings | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-clients-actions-tablet-original.png",
+      "label": "owner-clients-actions",
+      "viewport": "tablet",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-clients-actions-tablet-react.png",
+      "label": "owner-clients-actions",
+      "viewport": "tablet",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-clients-archive-client-tablet-original.png",
+      "label": "owner-clients-archive-client",
+      "viewport": "tablet",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-clients-archive-client-tablet-react.png",
+      "label": "owner-clients-archive-client",
+      "viewport": "tablet",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-clients-delete-client-tablet-original.png",
+      "label": "owner-clients-delete-client",
+      "viewport": "tablet",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-clients-delete-client-tablet-react.png",
+      "label": "owner-clients-delete-client",
+      "viewport": "tablet",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-projects-actions-tablet-original.png",
+      "label": "owner-projects-actions",
+      "viewport": "tablet",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-projects-actions-tablet-react.png",
+      "label": "owner-projects-actions",
+      "viewport": "tablet",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-projects-archive-project-tablet-original.png",
+      "label": "owner-projects-archive-project",
+      "viewport": "tablet",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-projects-archive-project-tablet-react.png",
+      "label": "owner-projects-archive-project",
+      "viewport": "tablet",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-projects-delete-project-tablet-original.png",
+      "label": "owner-projects-delete-project",
+      "viewport": "tablet",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-projects-delete-project-tablet-react.png",
+      "label": "owner-projects-delete-project",
+      "viewport": "tablet",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-files-actions-tablet-original.png",
+      "label": "owner-files-actions",
+      "viewport": "tablet",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-files-actions-tablet-react.png",
+      "label": "owner-files-actions",
+      "viewport": "tablet",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-files-rename-tablet-original.png",
+      "label": "owner-files-rename",
+      "viewport": "tablet",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-files-rename-tablet-react.png",
+      "label": "owner-files-rename",
+      "viewport": "tablet",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-files-replace-file-tablet-original.png",
+      "label": "owner-files-replace-file",
+      "viewport": "tablet",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-files-replace-file-tablet-react.png",
+      "label": "owner-files-replace-file",
+      "viewport": "tablet",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-files-delete-file-tablet-original.png",
+      "label": "owner-files-delete-file",
+      "viewport": "tablet",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-files-delete-file-tablet-react.png",
+      "label": "owner-files-delete-file",
+      "viewport": "tablet",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-payments-actions-tablet-original.png",
+      "label": "owner-payments-actions",
+      "viewport": "tablet",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-payments-actions-tablet-react.png",
+      "label": "owner-payments-actions",
+      "viewport": "tablet",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-payments-void-payment-tablet-original.png",
+      "label": "owner-payments-void-payment",
+      "viewport": "tablet",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-payments-void-payment-tablet-react.png",
+      "label": "owner-payments-void-payment",
+      "viewport": "tablet",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-payments-delete-payment-tablet-original.png",
+      "label": "owner-payments-delete-payment",
+      "viewport": "tablet",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-payments-delete-payment-tablet-react.png",
+      "label": "owner-payments-delete-payment",
+      "viewport": "tablet",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-feedback-actions-tablet-original.png",
+      "label": "owner-feedback-actions",
+      "viewport": "tablet",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-feedback-actions-tablet-react.png",
+      "label": "owner-feedback-actions",
+      "viewport": "tablet",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-feedback-respond-tablet-original.png",
+      "label": "owner-feedback-respond",
+      "viewport": "tablet",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-feedback-respond-tablet-react.png",
+      "label": "owner-feedback-respond",
+      "viewport": "tablet",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-feedback-archive-feedback-tablet-original.png",
+      "label": "owner-feedback-archive-feedback",
+      "viewport": "tablet",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-feedback-archive-feedback-tablet-react.png",
+      "label": "owner-feedback-archive-feedback",
+      "viewport": "tablet",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-feedback-delete-feedback-tablet-original.png",
+      "label": "owner-feedback-delete-feedback",
+      "viewport": "tablet",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-feedback-delete-feedback-tablet-react.png",
+      "label": "owner-feedback-delete-feedback",
+      "viewport": "tablet",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-approvals-actions-tablet-original.png",
+      "label": "owner-approvals-actions",
+      "viewport": "tablet",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-approvals-actions-tablet-react.png",
+      "label": "owner-approvals-actions",
+      "viewport": "tablet",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-approvals-cancel-request-tablet-original.png",
+      "label": "owner-approvals-cancel-request",
+      "viewport": "tablet",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-approvals-cancel-request-tablet-react.png",
+      "label": "owner-approvals-cancel-request",
+      "viewport": "tablet",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-approvals-delete-approval-tablet-original.png",
+      "label": "owner-approvals-delete-approval",
+      "viewport": "tablet",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-approvals-delete-approval-tablet-react.png",
+      "label": "owner-approvals-delete-approval",
+      "viewport": "tablet",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-dashboard-dark-tablet-original.png",
+      "label": "owner-dashboard-dark",
+      "viewport": "tablet",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-dashboard-dark-tablet-react.png",
+      "label": "owner-dashboard-dark",
+      "viewport": "tablet",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-upload-dialog-tablet-original.png",
+      "label": "owner-upload-dialog",
+      "viewport": "tablet",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-upload-dialog-tablet-react.png",
+      "label": "owner-upload-dialog",
+      "viewport": "tablet",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-approval-dialog-tablet-original.png",
+      "label": "owner-approval-dialog",
+      "viewport": "tablet",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-approval-dialog-tablet-react.png",
+      "label": "owner-approval-dialog",
+      "viewport": "tablet",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-mobile-navigation-tablet-original.png",
+      "label": "owner-mobile-navigation",
+      "viewport": "tablet",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-mobile-navigation-tablet-react.png",
+      "label": "owner-mobile-navigation",
+      "viewport": "tablet",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "invite-valid-tablet-original.png",
+      "label": "invite-valid",
+      "viewport": "tablet",
+      "path": "/invite/EAJptR7CXKePWiM-k6Ld3CEnZNLJo9yT5NOf_gCtvlc",
+      "title": "Accept invite | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "invite-valid-tablet-react.png",
+      "label": "invite-valid",
+      "viewport": "tablet",
+      "path": "/invite/EAJptR7CXKePWiM-k6Ld3CEnZNLJo9yT5NOf_gCtvlc",
+      "title": "Accept invite | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-overview-tablet-original.png",
+      "label": "client-overview",
+      "viewport": "tablet",
+      "path": "/client/overview?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Overview | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-overview-tablet-react.png",
+      "label": "client-overview",
+      "viewport": "tablet",
+      "path": "/client/overview?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Overview | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-project-tablet-original.png",
+      "label": "client-project",
+      "viewport": "tablet",
+      "path": "/client/project?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Project | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-project-tablet-react.png",
+      "label": "client-project",
+      "viewport": "tablet",
+      "path": "/client/project?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Project | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-files-tablet-original.png",
+      "label": "client-files",
+      "viewport": "tablet",
+      "path": "/client/files?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-files-tablet-react.png",
+      "label": "client-files",
+      "viewport": "tablet",
+      "path": "/client/files?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-feedback-tablet-original.png",
+      "label": "client-feedback",
+      "viewport": "tablet",
+      "path": "/client/feedback?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-feedback-tablet-react.png",
+      "label": "client-feedback",
+      "viewport": "tablet",
+      "path": "/client/feedback?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-payments-tablet-original.png",
+      "label": "client-payments",
+      "viewport": "tablet",
+      "path": "/client/payments?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-payments-tablet-react.png",
+      "label": "client-payments",
+      "viewport": "tablet",
+      "path": "/client/payments?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-approvals-tablet-original.png",
+      "label": "client-approvals",
+      "viewport": "tablet",
+      "path": "/client/approvals?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-approvals-tablet-react.png",
+      "label": "client-approvals",
+      "viewport": "tablet",
+      "path": "/client/approvals?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-notifications-tablet-original.png",
+      "label": "client-notifications",
+      "viewport": "tablet",
+      "path": "/client/notifications?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Notifications | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-notifications-tablet-react.png",
+      "label": "client-notifications",
+      "viewport": "tablet",
+      "path": "/client/notifications?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Notifications | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-settings-tablet-original.png",
+      "label": "client-settings",
+      "viewport": "tablet",
+      "path": "/client/settings?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Settings | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-settings-tablet-react.png",
+      "label": "client-settings",
+      "viewport": "tablet",
+      "path": "/client/settings?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Settings | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-quick-actions-tablet-original.png",
+      "label": "client-quick-actions",
+      "viewport": "tablet",
+      "path": "/client/project?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Project | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-quick-actions-tablet-react.png",
+      "label": "client-quick-actions",
+      "viewport": "tablet",
+      "path": "/client/project?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Project | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-empty-tablet-original.png",
+      "label": "client-empty",
+      "viewport": "tablet",
+      "path": "/client/overview",
+      "title": "Overview | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-empty-tablet-react.png",
+      "label": "client-empty",
+      "viewport": "tablet",
+      "path": "/client/overview",
+      "title": "Overview | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "landing-mobile-original.png",
+      "label": "landing",
+      "viewport": "mobile",
+      "path": "/",
+      "title": "Client delivery, made clear"
+    },
+    {
+      "app": "react",
+      "file": "landing-mobile-react.png",
+      "label": "landing",
+      "viewport": "mobile",
+      "path": "/",
+      "title": "Client delivery, made clear | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "login-mobile-original.png",
+      "label": "login",
+      "viewport": "mobile",
+      "path": "/login",
+      "title": "Sign in | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "login-mobile-react.png",
+      "label": "login",
+      "viewport": "mobile",
+      "path": "/login",
+      "title": "Sign in | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "signup-mobile-original.png",
+      "label": "signup",
+      "viewport": "mobile",
+      "path": "/signup",
+      "title": "Create workspace | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "signup-mobile-react.png",
+      "label": "signup",
+      "viewport": "mobile",
+      "path": "/signup",
+      "title": "Create workspace | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "invite-invalid-mobile-original.png",
+      "label": "invite-invalid",
+      "viewport": "mobile",
+      "path": "/invite/invalid-token",
+      "title": "Accept invite | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "invite-invalid-mobile-react.png",
+      "label": "invite-invalid",
+      "viewport": "mobile",
+      "path": "/invite/invalid-token",
+      "title": "Accept invite | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-dashboard-mobile-original.png",
+      "label": "owner-dashboard",
+      "viewport": "mobile",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-dashboard-mobile-react.png",
+      "label": "owner-dashboard",
+      "viewport": "mobile",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-analytics-mobile-original.png",
+      "label": "owner-analytics",
+      "viewport": "mobile",
+      "path": "/admin/analytics?range=6m",
+      "title": "Analytics | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-analytics-mobile-react.png",
+      "label": "owner-analytics",
+      "viewport": "mobile",
+      "path": "/admin/analytics?range=6m",
+      "title": "Analytics | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-clients-mobile-original.png",
+      "label": "owner-clients",
+      "viewport": "mobile",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-clients-mobile-react.png",
+      "label": "owner-clients",
+      "viewport": "mobile",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-client-new-mobile-original.png",
+      "label": "owner-client-new",
+      "viewport": "mobile",
+      "path": "/admin/clients/new",
+      "title": "Add Client | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-client-new-mobile-react.png",
+      "label": "owner-client-new",
+      "viewport": "mobile",
+      "path": "/admin/clients/new",
+      "title": "Add Client | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-client-detail-mobile-original.png",
+      "label": "owner-client-detail",
+      "viewport": "mobile",
+      "path": "/admin/clients/bda9d575-9159-4d02-8a4f-4361b9349f7f",
+      "title": "Client Profile | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-client-detail-mobile-react.png",
+      "label": "owner-client-detail",
+      "viewport": "mobile",
+      "path": "/admin/clients/bda9d575-9159-4d02-8a4f-4361b9349f7f",
+      "title": "Client Profile | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-client-edit-mobile-original.png",
+      "label": "owner-client-edit",
+      "viewport": "mobile",
+      "path": "/admin/clients/bda9d575-9159-4d02-8a4f-4361b9349f7f/edit",
+      "title": "Edit Client | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-client-edit-mobile-react.png",
+      "label": "owner-client-edit",
+      "viewport": "mobile",
+      "path": "/admin/clients/bda9d575-9159-4d02-8a4f-4361b9349f7f/edit",
+      "title": "Edit Client | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-projects-mobile-original.png",
+      "label": "owner-projects",
+      "viewport": "mobile",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-projects-mobile-react.png",
+      "label": "owner-projects",
+      "viewport": "mobile",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-project-new-mobile-original.png",
+      "label": "owner-project-new",
+      "viewport": "mobile",
+      "path": "/admin/projects/new",
+      "title": "New Project | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-project-new-mobile-react.png",
+      "label": "owner-project-new",
+      "viewport": "mobile",
+      "path": "/admin/projects/new",
+      "title": "New Project | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-project-detail-mobile-original.png",
+      "label": "owner-project-detail",
+      "viewport": "mobile",
+      "path": "/admin/projects/e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Project Detail | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-project-detail-mobile-react.png",
+      "label": "owner-project-detail",
+      "viewport": "mobile",
+      "path": "/admin/projects/e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Project Detail | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-project-edit-mobile-original.png",
+      "label": "owner-project-edit",
+      "viewport": "mobile",
+      "path": "/admin/projects/e87d94ba-1c0a-4286-ba09-d77248b680f0/edit",
+      "title": "Edit Project | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-project-edit-mobile-react.png",
+      "label": "owner-project-edit",
+      "viewport": "mobile",
+      "path": "/admin/projects/e87d94ba-1c0a-4286-ba09-d77248b680f0/edit",
+      "title": "Edit Project | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-milestones-mobile-original.png",
+      "label": "owner-milestones",
+      "viewport": "mobile",
+      "path": "/admin/milestones",
+      "title": "Milestones | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-milestones-mobile-react.png",
+      "label": "owner-milestones",
+      "viewport": "mobile",
+      "path": "/admin/milestones",
+      "title": "Milestones | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-feedback-mobile-original.png",
+      "label": "owner-feedback",
+      "viewport": "mobile",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-feedback-mobile-react.png",
+      "label": "owner-feedback",
+      "viewport": "mobile",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-files-mobile-original.png",
+      "label": "owner-files",
+      "viewport": "mobile",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-files-mobile-react.png",
+      "label": "owner-files",
+      "viewport": "mobile",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-payments-mobile-original.png",
+      "label": "owner-payments",
+      "viewport": "mobile",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-payments-mobile-react.png",
+      "label": "owner-payments",
+      "viewport": "mobile",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-approvals-mobile-original.png",
+      "label": "owner-approvals",
+      "viewport": "mobile",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-approvals-mobile-react.png",
+      "label": "owner-approvals",
+      "viewport": "mobile",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-notes-mobile-original.png",
+      "label": "owner-notes",
+      "viewport": "mobile",
+      "path": "/admin/notes",
+      "title": "Notes | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-notes-mobile-react.png",
+      "label": "owner-notes",
+      "viewport": "mobile",
+      "path": "/admin/notes",
+      "title": "Notes | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-notifications-mobile-original.png",
+      "label": "owner-notifications",
+      "viewport": "mobile",
+      "path": "/admin/notifications",
+      "title": "Notifications | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-notifications-mobile-react.png",
+      "label": "owner-notifications",
+      "viewport": "mobile",
+      "path": "/admin/notifications",
+      "title": "Notifications | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-settings-mobile-original.png",
+      "label": "owner-settings",
+      "viewport": "mobile",
+      "path": "/admin/settings",
+      "title": "Settings | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-settings-mobile-react.png",
+      "label": "owner-settings",
+      "viewport": "mobile",
+      "path": "/admin/settings",
+      "title": "Settings | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-settings-workspace-mobile-original.png",
+      "label": "owner-settings-workspace",
+      "viewport": "mobile",
+      "path": "/admin/settings/workspace",
+      "title": "Workspace settings | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-settings-workspace-mobile-react.png",
+      "label": "owner-settings-workspace",
+      "viewport": "mobile",
+      "path": "/admin/settings/workspace",
+      "title": "Workspace settings | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-settings-team-mobile-original.png",
+      "label": "owner-settings-team",
+      "viewport": "mobile",
+      "path": "/admin/settings/team",
+      "title": "Team settings | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-settings-team-mobile-react.png",
+      "label": "owner-settings-team",
+      "viewport": "mobile",
+      "path": "/admin/settings/team",
+      "title": "Team settings | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-clients-actions-mobile-original.png",
+      "label": "owner-clients-actions",
+      "viewport": "mobile",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-clients-actions-mobile-react.png",
+      "label": "owner-clients-actions",
+      "viewport": "mobile",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-clients-archive-client-mobile-original.png",
+      "label": "owner-clients-archive-client",
+      "viewport": "mobile",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-clients-archive-client-mobile-react.png",
+      "label": "owner-clients-archive-client",
+      "viewport": "mobile",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-clients-delete-client-mobile-original.png",
+      "label": "owner-clients-delete-client",
+      "viewport": "mobile",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-clients-delete-client-mobile-react.png",
+      "label": "owner-clients-delete-client",
+      "viewport": "mobile",
+      "path": "/admin/clients",
+      "title": "Clients | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-projects-actions-mobile-original.png",
+      "label": "owner-projects-actions",
+      "viewport": "mobile",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-projects-actions-mobile-react.png",
+      "label": "owner-projects-actions",
+      "viewport": "mobile",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-projects-archive-project-mobile-original.png",
+      "label": "owner-projects-archive-project",
+      "viewport": "mobile",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-projects-archive-project-mobile-react.png",
+      "label": "owner-projects-archive-project",
+      "viewport": "mobile",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-projects-delete-project-mobile-original.png",
+      "label": "owner-projects-delete-project",
+      "viewport": "mobile",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-projects-delete-project-mobile-react.png",
+      "label": "owner-projects-delete-project",
+      "viewport": "mobile",
+      "path": "/admin/projects",
+      "title": "Projects | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-files-actions-mobile-original.png",
+      "label": "owner-files-actions",
+      "viewport": "mobile",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-files-actions-mobile-react.png",
+      "label": "owner-files-actions",
+      "viewport": "mobile",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-files-rename-mobile-original.png",
+      "label": "owner-files-rename",
+      "viewport": "mobile",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-files-rename-mobile-react.png",
+      "label": "owner-files-rename",
+      "viewport": "mobile",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-files-replace-file-mobile-original.png",
+      "label": "owner-files-replace-file",
+      "viewport": "mobile",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-files-replace-file-mobile-react.png",
+      "label": "owner-files-replace-file",
+      "viewport": "mobile",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-files-delete-file-mobile-original.png",
+      "label": "owner-files-delete-file",
+      "viewport": "mobile",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-files-delete-file-mobile-react.png",
+      "label": "owner-files-delete-file",
+      "viewport": "mobile",
+      "path": "/admin/files",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-payments-actions-mobile-original.png",
+      "label": "owner-payments-actions",
+      "viewport": "mobile",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-payments-actions-mobile-react.png",
+      "label": "owner-payments-actions",
+      "viewport": "mobile",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-payments-void-payment-mobile-original.png",
+      "label": "owner-payments-void-payment",
+      "viewport": "mobile",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-payments-void-payment-mobile-react.png",
+      "label": "owner-payments-void-payment",
+      "viewport": "mobile",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-payments-delete-payment-mobile-original.png",
+      "label": "owner-payments-delete-payment",
+      "viewport": "mobile",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-payments-delete-payment-mobile-react.png",
+      "label": "owner-payments-delete-payment",
+      "viewport": "mobile",
+      "path": "/admin/payments",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-feedback-actions-mobile-original.png",
+      "label": "owner-feedback-actions",
+      "viewport": "mobile",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-feedback-actions-mobile-react.png",
+      "label": "owner-feedback-actions",
+      "viewport": "mobile",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-feedback-respond-mobile-original.png",
+      "label": "owner-feedback-respond",
+      "viewport": "mobile",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-feedback-respond-mobile-react.png",
+      "label": "owner-feedback-respond",
+      "viewport": "mobile",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-feedback-archive-feedback-mobile-original.png",
+      "label": "owner-feedback-archive-feedback",
+      "viewport": "mobile",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-feedback-archive-feedback-mobile-react.png",
+      "label": "owner-feedback-archive-feedback",
+      "viewport": "mobile",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-feedback-delete-feedback-mobile-original.png",
+      "label": "owner-feedback-delete-feedback",
+      "viewport": "mobile",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-feedback-delete-feedback-mobile-react.png",
+      "label": "owner-feedback-delete-feedback",
+      "viewport": "mobile",
+      "path": "/admin/feedback",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-approvals-actions-mobile-original.png",
+      "label": "owner-approvals-actions",
+      "viewport": "mobile",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-approvals-actions-mobile-react.png",
+      "label": "owner-approvals-actions",
+      "viewport": "mobile",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-approvals-cancel-request-mobile-original.png",
+      "label": "owner-approvals-cancel-request",
+      "viewport": "mobile",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-approvals-cancel-request-mobile-react.png",
+      "label": "owner-approvals-cancel-request",
+      "viewport": "mobile",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-approvals-delete-approval-mobile-original.png",
+      "label": "owner-approvals-delete-approval",
+      "viewport": "mobile",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-approvals-delete-approval-mobile-react.png",
+      "label": "owner-approvals-delete-approval",
+      "viewport": "mobile",
+      "path": "/admin/approvals",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-dashboard-dark-mobile-original.png",
+      "label": "owner-dashboard-dark",
+      "viewport": "mobile",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-dashboard-dark-mobile-react.png",
+      "label": "owner-dashboard-dark",
+      "viewport": "mobile",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-upload-dialog-mobile-original.png",
+      "label": "owner-upload-dialog",
+      "viewport": "mobile",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-upload-dialog-mobile-react.png",
+      "label": "owner-upload-dialog",
+      "viewport": "mobile",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-approval-dialog-mobile-original.png",
+      "label": "owner-approval-dialog",
+      "viewport": "mobile",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-approval-dialog-mobile-react.png",
+      "label": "owner-approval-dialog",
+      "viewport": "mobile",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "owner-mobile-navigation-mobile-original.png",
+      "label": "owner-mobile-navigation",
+      "viewport": "mobile",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "owner-mobile-navigation-mobile-react.png",
+      "label": "owner-mobile-navigation",
+      "viewport": "mobile",
+      "path": "/admin/dashboard",
+      "title": "Owner Dashboard | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "invite-valid-mobile-original.png",
+      "label": "invite-valid",
+      "viewport": "mobile",
+      "path": "/invite/EAJptR7CXKePWiM-k6Ld3CEnZNLJo9yT5NOf_gCtvlc",
+      "title": "Accept invite | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "invite-valid-mobile-react.png",
+      "label": "invite-valid",
+      "viewport": "mobile",
+      "path": "/invite/EAJptR7CXKePWiM-k6Ld3CEnZNLJo9yT5NOf_gCtvlc",
+      "title": "Accept invite | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-overview-mobile-original.png",
+      "label": "client-overview",
+      "viewport": "mobile",
+      "path": "/client/overview?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Overview | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-overview-mobile-react.png",
+      "label": "client-overview",
+      "viewport": "mobile",
+      "path": "/client/overview?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Overview | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-project-mobile-original.png",
+      "label": "client-project",
+      "viewport": "mobile",
+      "path": "/client/project?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Project | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-project-mobile-react.png",
+      "label": "client-project",
+      "viewport": "mobile",
+      "path": "/client/project?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Project | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-files-mobile-original.png",
+      "label": "client-files",
+      "viewport": "mobile",
+      "path": "/client/files?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-files-mobile-react.png",
+      "label": "client-files",
+      "viewport": "mobile",
+      "path": "/client/files?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Files | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-feedback-mobile-original.png",
+      "label": "client-feedback",
+      "viewport": "mobile",
+      "path": "/client/feedback?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-feedback-mobile-react.png",
+      "label": "client-feedback",
+      "viewport": "mobile",
+      "path": "/client/feedback?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Feedback | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-payments-mobile-original.png",
+      "label": "client-payments",
+      "viewport": "mobile",
+      "path": "/client/payments?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-payments-mobile-react.png",
+      "label": "client-payments",
+      "viewport": "mobile",
+      "path": "/client/payments?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Payments | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-approvals-mobile-original.png",
+      "label": "client-approvals",
+      "viewport": "mobile",
+      "path": "/client/approvals?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-approvals-mobile-react.png",
+      "label": "client-approvals",
+      "viewport": "mobile",
+      "path": "/client/approvals?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Approvals | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-notifications-mobile-original.png",
+      "label": "client-notifications",
+      "viewport": "mobile",
+      "path": "/client/notifications?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Notifications | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-notifications-mobile-react.png",
+      "label": "client-notifications",
+      "viewport": "mobile",
+      "path": "/client/notifications?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Notifications | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-settings-mobile-original.png",
+      "label": "client-settings",
+      "viewport": "mobile",
+      "path": "/client/settings?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Settings | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-settings-mobile-react.png",
+      "label": "client-settings",
+      "viewport": "mobile",
+      "path": "/client/settings?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Settings | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-quick-actions-mobile-original.png",
+      "label": "client-quick-actions",
+      "viewport": "mobile",
+      "path": "/client/project?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Project | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-quick-actions-mobile-react.png",
+      "label": "client-quick-actions",
+      "viewport": "mobile",
+      "path": "/client/project?projectId=e87d94ba-1c0a-4286-ba09-d77248b680f0",
+      "title": "Project | DeliverFlow"
+    },
+    {
+      "app": "original",
+      "file": "client-empty-mobile-original.png",
+      "label": "client-empty",
+      "viewport": "mobile",
+      "path": "/client/overview",
+      "title": "Overview | DeliverFlow"
+    },
+    {
+      "app": "react",
+      "file": "client-empty-mobile-react.png",
+      "label": "client-empty",
+      "viewport": "mobile",
+      "path": "/client/overview",
+      "title": "Overview | DeliverFlow"
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "failedRequests": []
+}

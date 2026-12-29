@@ -1,0 +1,258 @@
+{
+  "capturedAt": "2026-12-29T11:08:30.778Z",
+  "scope": "Real database invitation history, invalid forms and HTTP 404 using identical fixture rows",
+  "captures": [
+    {
+      "app": "original",
+      "file": "invite-expired-desktop-original.png",
+      "label": "invite-expired",
+      "viewport": "desktop",
+      "path": "/invite/xdzGUdayEEfNNab5s6x6TsvDLgBYx0BXCuk7zAW-ExU"
+    },
+    {
+      "app": "react",
+      "file": "invite-expired-desktop-react.png",
+      "label": "invite-expired",
+      "viewport": "desktop",
+      "path": "/invite/xdzGUdayEEfNNab5s6x6TsvDLgBYx0BXCuk7zAW-ExU"
+    },
+    {
+      "app": "original",
+      "file": "invite-accepted-desktop-original.png",
+      "label": "invite-accepted",
+      "viewport": "desktop",
+      "path": "/invite/h5rEYBIR9sIeow2XsUQJUB8hMxtvMozWFiZJw0yc9tw"
+    },
+    {
+      "app": "react",
+      "file": "invite-accepted-desktop-react.png",
+      "label": "invite-accepted",
+      "viewport": "desktop",
+      "path": "/invite/h5rEYBIR9sIeow2XsUQJUB8hMxtvMozWFiZJw0yc9tw"
+    },
+    {
+      "app": "original",
+      "file": "public-not-found-desktop-original.png",
+      "label": "public-not-found",
+      "viewport": "desktop",
+      "path": "/missing-parity-page"
+    },
+    {
+      "app": "react",
+      "file": "public-not-found-desktop-react.png",
+      "label": "public-not-found",
+      "viewport": "desktop",
+      "path": "/missing-parity-page"
+    },
+    {
+      "app": "original",
+      "file": "signup-validation-desktop-original.png",
+      "label": "signup-validation",
+      "viewport": "desktop",
+      "path": "/signup"
+    },
+    {
+      "app": "react",
+      "file": "signup-validation-desktop-react.png",
+      "label": "signup-validation",
+      "viewport": "desktop",
+      "path": "/signup"
+    },
+    {
+      "app": "original",
+      "file": "client-form-validation-desktop-original.png",
+      "label": "client-form-validation",
+      "viewport": "desktop",
+      "path": "/admin/clients/new"
+    },
+    {
+      "app": "react",
+      "file": "client-form-validation-desktop-react.png",
+      "label": "client-form-validation",
+      "viewport": "desktop",
+      "path": "/admin/clients/new"
+    },
+    {
+      "app": "original",
+      "file": "project-form-validation-desktop-original.png",
+      "label": "project-form-validation",
+      "viewport": "desktop",
+      "path": "/admin/projects/new"
+    },
+    {
+      "app": "react",
+      "file": "project-form-validation-desktop-react.png",
+      "label": "project-form-validation",
+      "viewport": "desktop",
+      "path": "/admin/projects/new"
+    },
+    {
+      "app": "original",
+      "file": "invite-expired-tablet-original.png",
+      "label": "invite-expired",
+      "viewport": "tablet",
+      "path": "/invite/xdzGUdayEEfNNab5s6x6TsvDLgBYx0BXCuk7zAW-ExU"
+    },
+    {
+      "app": "react",
+      "file": "invite-expired-tablet-react.png",
+      "label": "invite-expired",
+      "viewport": "tablet",
+      "path": "/invite/xdzGUdayEEfNNab5s6x6TsvDLgBYx0BXCuk7zAW-ExU"
+    },
+    {
+      "app": "original",
+      "file": "invite-accepted-tablet-original.png",
+      "label": "invite-accepted",
+      "viewport": "tablet",
+      "path": "/invite/h5rEYBIR9sIeow2XsUQJUB8hMxtvMozWFiZJw0yc9tw"
+    },
+    {
+      "app": "react",
+      "file": "invite-accepted-tablet-react.png",
+      "label": "invite-accepted",
+      "viewport": "tablet",
+      "path": "/invite/h5rEYBIR9sIeow2XsUQJUB8hMxtvMozWFiZJw0yc9tw"
+    },
+    {
+      "app": "original",
+      "file": "public-not-found-tablet-original.png",
+      "label": "public-not-found",
+      "viewport": "tablet",
+      "path": "/missing-parity-page"
+    },
+    {
+      "app": "react",
+      "file": "public-not-found-tablet-react.png",
+      "label": "public-not-found",
+      "viewport": "tablet",
+      "path": "/missing-parity-page"
+    },
+    {
+      "app": "original",
+      "file": "signup-validation-tablet-original.png",
+      "label": "signup-validation",
+      "viewport": "tablet",
+      "path": "/signup"
+    },
+    {
+      "app": "react",
+      "file": "signup-validation-tablet-react.png",
+      "label": "signup-validation",
+      "viewport": "tablet",
+      "path": "/signup"
+    },
+    {
+      "app": "original",
+      "file": "client-form-validation-tablet-original.png",
+      "label": "client-form-validation",
+      "viewport": "tablet",
+      "path": "/admin/clients/new"
+    },
+    {
+      "app": "react",
+      "file": "client-form-validation-tablet-react.png",
+      "label": "client-form-validation",
+      "viewport": "tablet",
+      "path": "/admin/clients/new"
+    },
+    {
+      "app": "original",
+      "file": "project-form-validation-tablet-original.png",
+      "label": "project-form-validation",
+      "viewport": "tablet",
+      "path": "/admin/projects/new"
+    },
+    {
+      "app": "react",
+      "file": "project-form-validation-tablet-react.png",
+      "label": "project-form-validation",
+      "viewport": "tablet",
+      "path": "/admin/projects/new"
+    },
+    {
+      "app": "original",
+      "file": "invite-expired-mobile-original.png",
+      "label": "invite-expired",
+      "viewport": "mobile",
+      "path": "/invite/xdzGUdayEEfNNab5s6x6TsvDLgBYx0BXCuk7zAW-ExU"
+    },
+    {
+      "app": "react",
+      "file": "invite-expired-mobile-react.png",
+      "label": "invite-expired",
+      "viewport": "mobile",
+      "path": "/invite/xdzGUdayEEfNNab5s6x6TsvDLgBYx0BXCuk7zAW-ExU"
+    },
+    {
+      "app": "original",
+      "file": "invite-accepted-mobile-original.png",
+      "label": "invite-accepted",
+      "viewport": "mobile",
+      "path": "/invite/h5rEYBIR9sIeow2XsUQJUB8hMxtvMozWFiZJw0yc9tw"
+    },
+    {
+      "app": "react",
+      "file": "invite-accepted-mobile-react.png",
+      "label": "invite-accepted",
+      "viewport": "mobile",
+      "path": "/invite/h5rEYBIR9sIeow2XsUQJUB8hMxtvMozWFiZJw0yc9tw"
+    },
+    {
+      "app": "original",
+      "file": "public-not-found-mobile-original.png",
+      "label": "public-not-found",
+      "viewport": "mobile",
+      "path": "/missing-parity-page"
+    },
+    {
+      "app": "react",
+      "file": "public-not-found-mobile-react.png",
+      "label": "public-not-found",
+      "viewport": "mobile",
+      "path": "/missing-parity-page"
+    },
+    {
+      "app": "original",
+      "file": "signup-validation-mobile-original.png",
+      "label": "signup-validation",
+      "viewport": "mobile",
+      "path": "/signup"
+    },
+    {
+      "app": "react",
+      "file": "signup-validation-mobile-react.png",
+      "label": "signup-validation",
+      "viewport": "mobile",
+      "path": "/signup"
+    },
+    {
+      "app": "original",
+      "file": "client-form-validation-mobile-original.png",
+      "label": "client-form-validation",
+      "viewport": "mobile",
+      "path": "/admin/clients/new"
+    },
+    {
+      "app": "react",
+      "file": "client-form-validation-mobile-react.png",
+      "label": "client-form-validation",
+      "viewport": "mobile",
+      "path": "/admin/clients/new"
+    },
+    {
+      "app": "original",
+      "file": "project-form-validation-mobile-original.png",
+      "label": "project-form-validation",
+      "viewport": "mobile",
+      "path": "/admin/projects/new"
+    },
+    {
+      "app": "react",
+      "file": "project-form-validation-mobile-react.png",
+      "label": "project-form-validation",
+      "viewport": "mobile",
+      "path": "/admin/projects/new"
+    }
+  ]
+}

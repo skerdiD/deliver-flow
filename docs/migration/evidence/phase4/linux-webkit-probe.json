@@ -1,0 +1,11 @@
+{
+  "verifiedAt": "2026-12-29T10:41:29.503Z",
+  "browser": "27.2",
+  "remotePlatform": "Linux Noble container",
+  "cookies": [
+    {
+      "httpOnly": true,
+      "sameSite": "Lax"
+    }
+  ]
+}

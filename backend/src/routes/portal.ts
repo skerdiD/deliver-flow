@@ -47,13 +47,13 @@ export function portalRoutes() {
   router.post(
     "/client/projects/:projectId/feedback",
     requireMember("client"),
-    validateInput(s.feedbackInput),
+    validateInput(s.feedbackInput, "body", s.feedbackValidationMessage),
     c.sendFeedback,
   );
   router.post(
     "/client/projects/:projectId/approvals/:approvalId/response",
     requireMember("client"),
-    validateInput(s.approvalInput),
+    validateInput(s.approvalInput, "body", s.approvalValidationMessage),
     c.respondApproval,
   );
   router.get(
@@ -72,7 +72,9 @@ export function portalRoutes() {
   router.post(
     "/notifications/:notificationId/read",
     requireMember(),
-    validateInput(notificationIdSchema),
+    validateInput(
+      notificationIdSchema.describe("Notification request is invalid."),
+    ),
     c.readNotification,
   );
   router.post("/notifications/read-all", requireMember(), c.readAll);

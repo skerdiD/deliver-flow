@@ -45,7 +45,7 @@
     "baseline:build": "node scripts/migration-baseline.mjs build",
     "baseline:capture": "node scripts/capture-migration-baseline.mjs",
     "migration:inventory": "node scripts/migration-inventory.mjs && node scripts/update-backend-inventory.mjs && node scripts/update-frontend-inventory.mjs",
-    "format:check": "prettier --check frontend backend shared docs/migration scripts/*migration*.* scripts/baseline playwright.baseline.config.ts eslint.workspaces.mjs scripts/phase3 scripts/prerender-frontend.mjs scripts/serve-react-e2e.mts scripts/verify-frontend-coverage.mjs scripts/update-frontend-inventory.mjs e2e-react playwright.react*.ts",
+    "format:check": "prettier --check frontend backend shared docs/migration scripts/*migration*.* scripts/baseline playwright.baseline.config.ts eslint.workspaces.mjs scripts/phase3 scripts/phase4 scripts/prerender-frontend.mjs scripts/serve-react-e2e.mts scripts/verify-frontend-coverage.mjs scripts/update-frontend-inventory.mjs e2e-react playwright.react*.ts playwright.parity.config.ts playwright.cross-browser.config.ts",
     "verify:foundation": "node scripts/verify-migration-foundation.mjs",
     "baseline:capture:authenticated": "playwright test --config playwright.baseline.config.ts",
     "e2e:verify-rls": "tsx scripts/e2e.mts rls",
@@ -55,7 +55,13 @@
     "test:e2e:react": "playwright test --config playwright.react.config.ts",
     "verify:frontend": "node scripts/verify-frontend-coverage.mjs",
     "capture:react": "playwright test --config playwright.react-capture.config.ts",
-    "compare:react": "node scripts/phase3/compare-captures.mjs"
+    "compare:react": "node scripts/phase3/compare-captures.mjs",
+    "verify:migration": "npm run verify:frontend && npm run verify:backend && node scripts/phase4/audit.mjs",
+    "test:e2e:react:all": "playwright test --config playwright.cross-browser.config.ts",
+    "capture:parity": "playwright test --config playwright.parity.config.ts",
+    "compare:parity": "node scripts/phase4/compare.mjs",
+    "verify:development": "tsx scripts/phase4/dev-smoke.mts",
+    "verify:browser-env": "node scripts/phase4/browser-env.mjs"
   },
   "dependencies": {
     "@arcjet/next": "^1.4.0",

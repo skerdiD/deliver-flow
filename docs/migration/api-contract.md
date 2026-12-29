@@ -184,3 +184,11 @@ A login that authenticates an unlinked client can return CLIENT_MISSING while re
 File upload/replacement retain native FormData, limits and validators. Owner/client download controls perform native navigation to the configured /api/admin/files/:fileId/download or /api/client/files/:fileId/download URL, preserving the signed redirect and existing download activity auditing. Client detail/files/payments GETs already record views in Express; the frontend does not duplicate those side effects.
 
 Frontend filtering, sorting and pagination remain exactly where they existed in the original components; no fabricated server pagination parameters are sent. range/projectId and compatibility redirects remain browser URL behavior. Query cancellation is consumer-aware so a superseded loader cannot poison a shared request needed by the next route.
+
+## Phase 4 contract verification
+
+Endpoint methods, paths and successful DTOs are unchanged. The real local REST suite has **47 passing tests**, including five additional message-parity cases. Auth, workspace/client assignment, visibility, signed Storage access, demo restrictions, transactions, quota compensation and concurrent refresh/approval behavior retain their existing integration assertions.
+
+Invalid change requests return `422 VALIDATION_FAILED` with `Please check your change request.`; invalid approval notes retain `Please check your approval note.`. Invalid feedback retains `Please write a short feedback message first.`. Note validation returns its original first schema message, including `Write a note first.`. Invalid notification IDs retain `Notification request is invalid.`. Field arrays and request identifiers remain available. Malformed encoded route parameters that reach the Express decoder return a sanitized `400 INVALID_PATH` response.
+
+The frontend additionally normalizes a failed response-body read to `NETWORK_ERROR`, preserves AbortSignal cancellation and does not replay the request. All original filtering, formatting and compatibility URL behavior remains in its existing layer. See [verification.md](verification.md) for executed browser and security evidence and external limits.

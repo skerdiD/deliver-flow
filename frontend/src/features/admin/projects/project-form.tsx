@@ -94,12 +94,11 @@ export function ProjectForm({
 
       if (result.projectId) {
         router.push(`/admin/projects/${result.projectId}`);
-        router.refresh();
+
         return;
       }
 
       router.push("/admin/projects");
-      router.refresh();
     });
   }
 

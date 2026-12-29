@@ -1,6 +1,7 @@
 import { ApiError } from "@/api/client";
 import { ErrorView } from "@/components/error-view";
 import SignupLoading from "@/pages/signup/loading";
+import { preserveDashboardScroll } from "@/lib/dashboard-scroll";
 import * as Sentry from "@sentry/react";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import {
@@ -32,7 +33,18 @@ export function RootLayout() {
     )
     .at(-1);
   const isPrivate = /^\/(admin|client|invite)(\/|$)/.test(location.pathname);
-  const title = handle?.title ? `${handle.title} | DeliverFlow` : "DeliverFlow";
+  const isNotFound = matches.some(
+    ({ handle }) =>
+      typeof handle === "object" &&
+      handle !== null &&
+      "notFound" in handle &&
+      handle.notFound === true,
+  );
+  const title = isNotFound
+    ? "DeliverFlow"
+    : handle?.title
+      ? `${handle.title} | DeliverFlow`
+      : "DeliverFlow";
   const description =
     location.pathname === "/"
       ? "DeliverFlow keeps projects, milestones, files, feedback, approvals, and payments connected in one shared client-delivery workspace."
@@ -61,18 +73,25 @@ export function RootLayout() {
     if (!main) return;
     const positions = scrollPositions.current;
     const saved = positions.get(location.key);
-    main.scrollTop = saved ?? 0;
+    if (saved !== undefined) main.scrollTop = saved;
+    else if (!preserveDashboardScroll(location.state)) main.scrollTop = 0;
     return () => {
       positions.set(location.key, main.scrollTop);
     };
-  }, [location.key]);
+  }, [location.key, location.state]);
   return (
     <>
       <title>{title}</title>
       <meta name="description" content={description} />
       <meta
         name="robots"
-        content={isPrivate ? "noindex, nofollow" : "index, follow"}
+        content={
+          isNotFound
+            ? "noindex"
+            : isPrivate
+              ? "noindex, nofollow"
+              : "index, follow"
+        }
       />
       <div
         aria-busy={navigation.state !== "idle"}
@@ -90,11 +109,12 @@ export function RootLayout() {
     </>
   );
 }
-export function NotFound() {
+export function NotFound({ standalone = false }: { standalone?: boolean }) {
   return (
     <div
       style={{
-        fontFamily: "system-ui,sans-serif",
+        fontFamily:
+          'system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji"',
         height: "100vh",
         textAlign: "center",
         display: "flex",
@@ -103,8 +123,20 @@ export function NotFound() {
         justifyContent: "center",
       }}
     >
+      {standalone ? (
+        <>
+          <title>DeliverFlow</title>
+          <meta name="robots" content="noindex" />
+        </>
+      ) : null}
+      <style>
+        {
+          "body{color:#000;background:#fff;margin:0}.not-found-divider{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.not-found-divider{border-right:1px solid rgba(255,255,255,.3)}}"
+        }
+      </style>
       <div>
         <h1
+          className="not-found-divider"
           style={{
             display: "inline-block",
             margin: "0 20px 0 0",
@@ -113,7 +145,6 @@ export function NotFound() {
             fontWeight: 500,
             verticalAlign: "top",
             lineHeight: "49px",
-            borderRight: "1px solid rgba(128,128,128,.3)",
           }}
         >
           404
@@ -147,6 +178,6 @@ export function RouteError() {
     (isRouteErrorResponse(error) && error.status === 404) ||
     (error instanceof ApiError && error.status === 404)
   )
-    return <NotFound />;
+    return <NotFound standalone />;
   return <ErrorView reset={() => window.location.reload()} />;
 }

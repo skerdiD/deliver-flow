@@ -6,6 +6,7 @@ import { ThemeProvider } from "@/components/theme/theme-provider";
 import Home from "@/pages/home";
 import Login from "@/pages/login/page";
 import Signup from "@/pages/signup/page";
+import { NotFound } from "@/routes/root";
 
 export function renderPublic(path: string) {
   const router = createMemoryRouter(
@@ -13,6 +14,7 @@ export function renderPublic(path: string) {
       { path: "/", Component: Home },
       { path: "/login", Component: Login },
       { path: "/signup", Component: Signup },
+      { path: "/404", Component: NotFound },
     ],
     { initialEntries: [path] },
   );

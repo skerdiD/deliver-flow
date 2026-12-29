@@ -157,7 +157,15 @@ export function adminMutationRoutes() {
     validateInput(s.deleteFeedbackSchema),
     c.deleteFeedback,
   );
-  router.post("/notes", validateInput(s.createNoteSchema), c.createNote);
+  router.post(
+    "/notes",
+    validateInput(
+      s.createNoteSchema,
+      "body",
+      (error) => error.issues[0]?.message ?? "Note content is invalid.",
+    ),
+    c.createNote,
+  );
   router.delete(
     "/notes/:noteId",
     validateInput(s.deleteNoteSchema),

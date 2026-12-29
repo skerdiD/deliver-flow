@@ -1,0 +1,11 @@
+{
+  "verifiedAt": "2026-12-29T11:11:52.829Z",
+  "checks": [
+    "Express TypeScript entrypoint starts independently",
+    "Vite development server starts independently",
+    "same-origin development API proxy",
+    "login renders without page errors",
+    "direct protected deep link preserves next"
+  ],
+  "pageErrors": []
+}

@@ -1,0 +1,98 @@
+{
+  "verifiedAt": "2026-12-29T11:15:32.858516+00:00",
+  "baseline": "9da3818d20eb0671e17c7bb7b9ae467d2bcb182b",
+  "checks": {
+    "workspaceTypecheck": "passed",
+    "originalTypecheck": "passed",
+    "workspaceLint": "passed",
+    "originalLint": "passed",
+    "format": "passed",
+    "gitDiffCheck": "passed",
+    "frontendBuild": "passed",
+    "backendBuild": "passed",
+    "originalBuild": "passed",
+    "developmentStartup": "passed",
+    "productionStartup": "passed",
+    "RlsCatalog": "passed",
+    "sourceAndSecretAudit": "passed",
+    "unknownViteCanary": "passed",
+    "lockfileDryRun": "passed"
+  },
+  "unitTests": {
+    "original": 117,
+    "frontend": 27,
+    "backend": 69,
+    "total": 213
+  },
+  "integrationTests": {
+    "realRestApi": 47,
+    "originalDatabaseAuthStorage": 35
+  },
+  "browserCoverage": {
+    "distinctJourneysPerSupportedEngine": 18,
+    "supportedEngines": [
+      "Chromium (Windows)",
+      "Firefox (Windows)",
+      "WebKit (Linux)"
+    ],
+    "uniquePassingEngineJourneyCombinations": 54,
+    "scope": "Combined initial and targeted final runs; not a single 54-test run",
+    "nativeWindowsInitial": {
+      "passed": 50,
+      "failed": 1
+    },
+    "linuxWebkitInitial": {
+      "passed": 17,
+      "failed": 1,
+      "failure": "Incorrect selector corrected against original UI; targeted rerun passes"
+    },
+    "chromiumFirefoxFinalSupplement": {
+      "passed": 4,
+      "failed": 0
+    },
+    "linuxWebkitFinalSupplement": {
+      "passed": 2,
+      "failed": 0
+    },
+    "originalNext": {
+      "passed": 5,
+      "failed": 1,
+      "failure": "Post-action approval UI assertion in existing delayed-hydration test"
+    }
+  },
+  "visualComparison": {
+    "pairs": 194,
+    "images": 388,
+    "matchingDimensions": 194,
+    "zeroPixelsOverRgb16": 194,
+    "masks": false
+  },
+  "inheritedDependencyAudit": {
+    "moderate": 28,
+    "high": 13,
+    "critical": 4,
+    "total": 45
+  },
+  "preservation": {
+    "originalFilesRetained": true,
+    "noCommits": true,
+    "noPushOrDeployment": true,
+    "noProductionDatabaseAccess": true
+  },
+  "cleanup": {
+    "fixtureAudit": "passed",
+    "legacyWorkspaceRetained": true,
+    "ownedLinuxBrowserStopped": true,
+    "supabaseStoppedWithBackup": true,
+    "priorIgnoredE2eEnvironmentRestored": true
+  },
+  "pending": [
+    "Production HTTPS/proxy/cookie/static-host verification",
+    "Live Arcjet/Sentry",
+    "External scheduler provisioning",
+    "Remote CI",
+    "Genuine POSIX shutdown",
+    "Every transient loading/error/focus/animation/data visual permutation"
+  ],
+  "nextRemoval": "Phase 5 review with documented qualifications; no universal production parity certification"
+}
